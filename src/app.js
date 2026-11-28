@@ -308,7 +308,7 @@ function applyFilter(){
   });
   tidyGroups();
 }
-function setView(v){ VIEW=v; document.querySelectorAll(".view").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v===v))); document.querySelector(".chips").hidden=v!=="all"; applyFilter(); }
+function setView(v){ VIEW=v; document.querySelectorAll(".view").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v===v))); document.querySelector(".chips").hidden=v==="oh"; applyFilter(); }
 document.querySelector(".views").addEventListener("click",e=>{ const b=e.target.closest(".view"); if(b) setView(b.dataset.v); });
 document.querySelector(".chips").addEventListener("click",e=>{
   const c=e.target.closest(".chip"); if(!c) return;
@@ -550,6 +550,16 @@ function buildTable(){
   const sel=(document.querySelector(".panel.show")||{}).dataset;
   let html="", n=0;
   if(VIEW==="oh"){ const t=dayTable(R,order,sel); html=t.html; n=t.n; }
+  else if(VIEW==="pipe"){
+    // Pipeline: stars move a listing from stage to stage. Offer-ready first.
+    const ST=[[3,"Offer: 3 stars"],[2,"Shortlist: 2 stars"],[1,"Considering: 1 star"],[0,"Not rated yet"]];
+    ST.forEach(([k,lab])=>{
+      const rs=R.filter(r=>Math.min(3,r.stars||0)===k).sort((a,b)=>(a.o?a.o[0]:Infinity)-(b.o?b.o[0]:Infinity)||a.addr.localeCompare(b.addr));
+      if(!rs.length) return;
+      html+=`<tr class="dayh"><th scope="rowgroup" colspan="7"><span>${lab} <span class="muted">· ${rs.length}</span></span></th></tr>`;
+      rs.forEach(r=>{ html+=rowHtml(r,r.o?`${esc(r.o[2])}, ${esc(r.o[3])}`:"—",true,sel); n++; });
+    });
+  }
   else {
     const byNb=SORT.col==="nbhd";
     R.sort((a,b)=>byNb?(order.indexOf(a.nbhd)-order.indexOf(b.nbhd))*SORT.dir||((a.o?a.o[0]:Infinity)-(b.o?b.o[0]:Infinity)):cmp(a,b)||a.addr.localeCompare(b.addr));
