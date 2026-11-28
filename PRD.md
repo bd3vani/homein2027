@@ -1,4 +1,4 @@
-# Listing check v8.16.0 — PRD
+# Listing check v8.16.1 — PRD
 
 Nov 22, 2026 · Exported from the Claude Doc "Listing check v8.2.0 — PRD"
 
@@ -293,6 +293,7 @@ Next builds go in order of value to the buyer; each is one 0.1.0 increment.
 
 | Version | What changed |
 | --- | --- |
+| v8.16.1 | Pages deploys straight from the Action (no index.html commits, one deploy per change); scan PRs that change only data/listings.json and build without WARN merge themselves |
 | v8.16.0 | Pipeline view; data/config.json as the single source of scan criteria; geocoder checks zips; CHANGELOG.md |
 | v8.15.0 | Open house view by day with a timed route through Fit homes from 90039 and Google Maps buttons; coordinates cached in data/geo.json |
 | v8.14.0 | Speed and cost: best-path results precomputed at build (browser recomputes only after an assumption changes); sheet polling only while visible, 30 s backing off to 5 min, checks a revision number first; scans research each fact once and refresh only price, status and open houses |

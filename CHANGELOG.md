@@ -2,6 +2,10 @@
 
 Newest first. Full history is in PRD.md under "Version history".
 
+## 8.16.1 (Nov 28, 2026)
+- Pages deploys straight from the build: one deploy per change, no index.html commits.
+- Scan pull requests that change only `data/listings.json` and build cleanly merge and deploy themselves.
+
 ## 8.16.0 (Nov 28, 2026)
 - New Pipeline view: Offer (3 stars), Shortlist (2), Considering (1), Not rated yet.
 - `data/config.json` is the single source for search areas and criteria; scans read it.
