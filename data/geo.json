@@ -89,6 +89,12 @@
   "q": "2018 W KENNETH RD, GLENDALE, CA, 91201",
   "src": "US Census geocoder"
  },
+ "2265-23rd": {
+  "lat": 34.019294,
+  "lng": -118.464986,
+  "q": "2265 23RD ST, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
  "2704-3rd": {
   "lat": 34.039633,
   "lng": -118.207411,
