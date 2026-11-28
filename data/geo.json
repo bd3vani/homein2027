@@ -89,12 +89,6 @@
   "q": "2018 W KENNETH RD, GLENDALE, CA, 91201",
   "src": "US Census geocoder"
  },
- "2265-23rd": {
-  "lat": 34.035118,
-  "lng": -118.293295,
-  "q": "2265 W 23RD ST, LOS ANGELES, CA, 90007",
-  "src": "US Census geocoder"
- },
  "2704-3rd": {
   "lat": 34.039633,
   "lng": -118.207411,
