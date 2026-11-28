@@ -2,6 +2,10 @@
 
 Newest first. Full history is in PRD.md under "Version history".
 
+## 8.17.0 (Nov 28, 2026)
+- Free GitHub Action writes `data/queue.json` every 3 hours: addresses to research and whether a refresh is due.
+- One lean scan prompt (`docs/scan-prompt.md`) reads the queue and stops at once when there is nothing to do.
+
 ## 8.16.1 (Nov 28, 2026)
 - Pages deploys straight from the build: one deploy per change, no index.html commits.
 - Scan pull requests that change only `data/listings.json` and build cleanly merge and deploy themselves.

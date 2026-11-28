@@ -1,4 +1,4 @@
-# Listing check v8.16.1 — PRD
+# Listing check v8.17.0 — PRD
 
 Nov 22, 2026 · Exported from the Claude Doc "Listing check v8.2.0 — PRD"
 
@@ -41,6 +41,8 @@ Read this section before changing Listing check. The rest of the PRD is the spec
 - MUST cite rules and rates from pages you actually opened, with the as-of date.
 
 **Standing scan step: cash-flow comps.** Every scheduled scan (daily and Thursday) also reads the Sheet's "stars" tab. For each starred listing (any rating, not removed) with no `cf` object in `data/listings.json`, research and add `cf`: city; units [{beds, baths, rent}] from rental comps; rent_src; adr (whole-home nightly rate for that size and area, from AirDNA, AirROI or BNBCalc); adr_src; cagr5 (neighborhood or city 5-year annual price growth from Zillow ZHVI or Redfin, as a decimal); cagr_src; pool_add {room, access, note} when there's no pool (true/false only when confirmed); hoa_mo; str_note; as_of. Cite only pages you opened and leave out what you can't find. List them in the PR under "Cash-flow comps added".
+
+**Scan queue (new in 8.17.0).** A free GitHub Action (`.github/workflows/queue.yml`, every 3 hours) runs `scripts/queue.py`: it reads the shared sheet and writes `data/queue.json` with `research` (added addresses not yet in listings.json and not rejected), `refresh_due` (Thursday Pacific if not refreshed today, or data 7+ days old) and `work`. Scans read the queue first and stop when `work` is false. One scan prompt, in `docs/scan-prompt.md`, replaces the daily and weekly prompts.
 
 **Single source of truth (new in 8.16.0).** `data/config.json` holds search areas, dropped areas, price range, beds, baths, the HOA rule, pool, school, grocery and office rules, fixed facts, refresh fields, comps rules and route settings. Scans read it; change criteria there. Where a scheduled task's own prompt disagrees with config.json, config.json wins.
 
@@ -293,6 +295,7 @@ Next builds go in order of value to the buyer; each is one 0.1.0 increment.
 
 | Version | What changed |
 | --- | --- |
+| v8.17.0 | Free queue Action decides when Claude runs; one lean scan prompt (docs/scan-prompt.md) |
 | v8.16.1 | Pages deploys straight from the Action (no index.html commits, one deploy per change); scan PRs that change only data/listings.json and build without WARN merge themselves |
 | v8.16.0 | Pipeline view; data/config.json as the single source of scan criteria; geocoder checks zips; CHANGELOG.md |
 | v8.15.0 | Open house view by day with a timed route through Fit homes from 90039 and Google Maps buttons; coordinates cached in data/geo.json |
