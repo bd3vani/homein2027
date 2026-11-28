@@ -1,0 +1,64 @@
+{
+  "_note": "Scan settings. Scheduled tasks read this first; it wins over their prompts. fixed_facts are researched once per listing; existing listings refresh only refresh_each_scan.",
+  "updated": "2026-11-28",
+  "search_areas": [
+    "Burbank",
+    "North Hollywood / Toluca Lake",
+    "Studio City",
+    "Glendale",
+    "La Crescenta",
+    "La Cañada Flintridge",
+    "Pasadena",
+    "Eagle Rock",
+    "Larchmont / Hancock Park",
+    "Silver Lake",
+    "Los Feliz",
+    "Fairfax / Melrose",
+    "Mar Vista",
+    "Palms"
+  ],
+  "dropped_areas": {
+    "Valley Village": "2026-11-26",
+    "Sherman Oaks": "2026-11-27",
+    "Van Nuys": "2026-11-27",
+    "Cheviot Hills": "2026-11-27"
+  },
+  "criteria": {
+    "price_min": 1300000,
+    "price_max": 2750000,
+    "beds_min": 3,
+    "baths_min": 2,
+    "type": "single-family",
+    "hoa": "none",
+    "pool": "existing in-ground, or confirmed room for 18x20 (lot size and yard layout known); else check",
+    "school": "assigned elementary within 2 mi; GreatSchools 8+ pass, <8 fail; SchoolDigger only: 85th pct+ pass, lower check; Ivanhoe counts as highly rated",
+    "grocery": "named full grocery within 1 mi pass; nearest farther than 1 mi fail; unknown check",
+    "office_proxy": "2,400+ sf living or 7,000+ sf lot (build.py, from sf and lot_sf)",
+    "fixer": "set fixer true when marketed as fixer, as-is, or development/teardown"
+  },
+  "ignore_added": {
+    "805-crest": "Duplicate partial entry for 805 Crestmoore Pl; buyer said ignore (Nov 28, 2026)"
+  },
+  "refresh_each_scan": [
+    "price",
+    "status",
+    "price_history",
+    "open_houses"
+  ],
+  "fixed_facts": [
+    "beds",
+    "baths",
+    "sf",
+    "lot_sf",
+    "year_built",
+    "pool",
+    "school",
+    "grocery",
+    "terrain",
+    "va",
+    "str_",
+    "hoa",
+    "zip",
+    "fixer"
+  ]
+}
