@@ -16,5 +16,6 @@
  "fixed_facts": ["address", "zip", "beds", "baths", "sf", "lot_sf", "year_built", "property_type", "pool", "terrain", "school", "grocery", "cf", "val"],
  "refresh_each_scan": ["price", "status", "price_history", "open_houses"],
  "comps": {"sold_window_months": 24, "beds_tolerance": 1, "size_ratio": [0.6, 1.6], "share_by_zip": true},
- "route": {"origin": "90039", "minutes_per_house": 20, "route_only": "Fit", "start": "first open window"}
+ "route": {"origin": "90039", "minutes_per_house": 20, "route_only": "Fit", "start": "first open window"},
+ "ignore_added": {"805-crest": "Duplicate partial entry for 805 Crestmoore Pl; buyer said ignore (Nov 28, 2026)"}
 }
