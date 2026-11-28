@@ -11,6 +11,12 @@
   "q": "112 E AVE 41, LOS ANGELES, CA, 90031",
   "src": "US Census geocoder"
  },
+ "11400-laurelcrest": {
+  "lat": 34.134835,
+  "lng": -118.380793,
+  "q": "11400 LAURELCREST DR, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
  "1163-geneva": {
   "lat": 34.162453,
   "lng": -118.246606,
@@ -39,6 +45,12 @@
   "lat": 34.006847,
   "lng": -118.441989,
   "q": "12701 WESTMINSTER AVE, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "1356-journeys": {
+  "lat": 34.219493,
+  "lng": -118.208224,
+  "q": "1356 JOURNEYS END DR, LA CANADA FLINTRIDGE, CA, 91011",
   "src": "US Census geocoder"
  },
  "1417-ardmore": {
@@ -155,6 +167,12 @@
   "q": "3755 S BENTLEY AVE, LOS ANGELES, CA, 90034",
   "src": "US Census geocoder"
  },
+ "3830-buena": {
+  "lat": 34.139363,
+  "lng": -118.389327,
+  "q": "3830 BUENA PARK DR, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
  "3835-shadow": {
   "lat": 34.158124,
   "lng": -118.069645,
@@ -165,6 +183,12 @@
   "lat": 34.178158,
   "lng": -118.192094,
   "q": "3851 KAREN LYNN DR, GLENDALE, CA, 91206",
+  "src": "US Census geocoder"
+ },
+ "387-santa": {
+  "lat": 34.205853,
+  "lng": -118.186239,
+  "q": "387 SANTA INEZ WAY, LA CANADA FLINTRIDGE, CA, 91011",
   "src": "US Census geocoder"
  },
  "3929-el": {
@@ -183,6 +207,18 @@
   "lat": 34.241682,
   "lng": -118.266314,
   "q": "4026 VISTA CT, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
+ "404-randolph": {
+  "lat": 34.165154,
+  "lng": -118.251049,
+  "q": "404 E RANDOLPH ST, GLENDALE, CA, 91207",
+  "src": "US Census geocoder"
+ },
+ "4139-wilkinson": {
+  "lat": 34.145853,
+  "lng": -118.404208,
+  "q": "4139 WILKINSON AVE, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
  "4161-marcasel": {
@@ -215,6 +251,12 @@
   "q": "4799 BONVUE AVE, LOS ANGELES, CA, 90027",
   "src": "US Census geocoder"
  },
+ "4805-alta": {
+  "lat": 34.214582,
+  "lng": -118.211115,
+  "q": "4805 ALTA CANYADA RD, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
  "4845-denny": {
   "lat": 34.158822,
   "lng": -118.364858,
@@ -239,16 +281,52 @@
   "q": "507 VENADO VISTA DR, LA CANADA FLINTRIDGE, CA, 91011",
   "src": "US Census geocoder"
  },
+ "5107-ledge": {
+  "lat": 34.163254,
+  "lng": -118.357224,
+  "q": "5107 LEDGE AVE, NORTH HOLLYWOOD, CA, 91601",
+  "src": "US Census geocoder"
+ },
  "520-citrus": {
   "lat": 34.08064,
   "lng": -118.339586,
   "q": "520 N CITRUS AVE, LOS ANGELES, CA, 90036",
   "src": "US Census geocoder"
  },
+ "5368-ocean": {
+  "lat": 34.232774,
+  "lng": -118.226482,
+  "q": "5368 OCEAN VIEW BLVD, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "5373-ocean": {
+  "lat": 34.232849,
+  "lng": -118.226649,
+  "q": "5373 OCEAN VIEW BLVD, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "5519-terrace": {
+  "lat": 34.237896,
+  "lng": -118.227061,
+  "q": "5519 TERRACE DR, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
  "631-pier": {
   "lat": 34.002508,
   "lng": -118.47544,
   "q": "631 PIER AVE, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
+ "640-bohlig": {
+  "lat": 34.168686,
+  "lng": -118.246615,
+  "q": "640 BOHLIG RD, GLENDALE, CA, 91207",
+  "src": "US Census geocoder"
+ },
+ "6729-radford": {
+  "lat": 34.192947,
+  "lng": -118.392215,
+  "q": "6729 RADFORD AVE, NORTH HOLLYWOOD, CA, 91606",
   "src": "US Census geocoder"
  },
  "706-navy": {
