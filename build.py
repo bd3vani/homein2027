@@ -39,6 +39,47 @@ L=_load()
 
 E=html.escape
 DIRS={"n","s","e","w","north","south","east","west"}
+# ---- Coordinates for open-house routes. Looked up once (free US Census geocoder, no key) and cached in
+# data/geo.json; the GitHub Action commits the cache. Builds without network just use the cache.
+import urllib.request, urllib.parse
+_GEOF="data/geo.json"
+try: GEO=json.load(open(_GEOF))
+except Exception: GEO={}
+_GEO_NEW=False; _GEO_NET=[True]
+_CITY={"Burbank":"Burbank","Glendale":"Glendale","Pasadena":"Pasadena","La Cañada Flintridge":"La Canada Flintridge","La Crescenta":"La Crescenta","North Hollywood / Toluca Lake":"North Hollywood","Studio City":"Studio City"}
+def _census(q):
+    u="https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?"+urllib.parse.urlencode({"address":q,"benchmark":"Public_AR_Current","format":"json"})
+    with urllib.request.urlopen(u,timeout=8) as r: m=json.load(r)["result"]["addressMatches"]
+    return m[0] if m else None
+def geo(addr,area,x):
+    global _GEO_NEW
+    k=key(addr)
+    if k in GEO: return GEO[k]
+    if not _GEO_NET[0]: return None
+    z=x.get("zip",""); city=(x.get("cf") or {}).get("city") or _CITY.get(area,"Los Angeles")
+    for q in [f"{addr}, {city}, CA {z}".strip(), f"{addr}, CA {z}".strip() if z else None, f"{addr}, Los Angeles, CA"]:
+        if not q: continue
+        try: m=_census(q)
+        except Exception as e: print("NOTE geocoder unreachable; routes use cached coordinates only:",str(e)[:80]); _GEO_NET[0]=False; return None
+        if m:
+            GEO[k]={"lat":round(m["coordinates"]["y"],6),"lng":round(m["coordinates"]["x"],6),"q":m["matchedAddress"],"src":"US Census geocoder"}; _GEO_NEW=True
+            return GEO[k]
+    print("NOTE no geocoder match:",addr); return None  # not cached, so the next build retries
+
+def _origin():
+    """Route start: zip 90039 (buyer decision Nov 28, 2026). Center of the zip from OpenStreetMap Nominatim, cached."""
+    global _GEO_NEW
+    if GEO.get("_origin") or not _GEO_NET[0]: return GEO.get("_origin")
+    try:
+        u="https://nominatim.openstreetmap.org/search?"+urllib.parse.urlencode({"postalcode":"90039","country":"us","format":"json","limit":1})
+        with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"listing-check/8.15 (github.com/bd3vani/homein2027)"}),timeout=8) as r: m=json.load(r)
+        if m: GEO["_origin"]={"lat":round(float(m[0]["lat"]),6),"lng":round(float(m[0]["lon"]),6),"q":"90039","src":"OpenStreetMap Nominatim"}; _GEO_NEW=True
+    except Exception as e: print("NOTE origin lookup failed:",str(e)[:80])
+    return GEO.get("_origin")
+
+def _geoattr(addr,area,x):
+    g=geo(addr,area,x)
+    return f' data-lat="{g["lat"]}" data-lng="{g["lng"]}" data-q="{E(g["q"])}"' if g else ""
 def key(a):
     t=re.sub(r'[^a-z0-9 ]',' ',a.lower()).split()
     rest=[w for w in t[1:] if w not in DIRS]
@@ -134,7 +175,7 @@ for area,addr,price,url,x in L:
     newtag=('<span class="new">New</span> ' if x.get("new") else "")+('<span class="new fx">Fixer</span> ' if x.get("fixer") else "")
     prio=(0 if office(x)[0]=="pass" else 1) if x.get("fixer") else 2
     ohs=[t for t in (oh_times(lab,SCAN_DATE) for _,lab in oh) if t]
-    li=f'<li data-key="{key(addr)}" data-price="{price if price is not None else ""}" data-zip="{E(x.get('zip',''))}" data-fx="{1 if x.get('fixer') else 0}" data-v="{v}" data-ev="{ev}" data-ohs="{E(json.dumps(ohs))}"><a href="#{sid}"><span class="dot {v}" aria-hidden="true"></span><span class="addr">{newtag}{E(addr)}</span><span class="meta">{f"${price/1e6:.2f}M" if price is not None else "Price unknown"}. Exit: {EVT[ev].lower()}</span><span class="vt {v}">{VT[v]}</span></a><button class="x" type="button" aria-label="Reject {E(addr)}" title="Reject">×</button></li>'
+    li=f'<li data-key="{key(addr)}" data-price="{price if price is not None else ""}" data-zip="{E(x.get('zip',''))}" data-fx="{1 if x.get('fixer') else 0}" data-v="{v}" data-ev="{ev}" data-ohs="{E(json.dumps(ohs))}"{_geoattr(addr,area,x)}><a href="#{sid}"><span class="dot {v}" aria-hidden="true"></span><span class="addr">{newtag}{E(addr)}</span><span class="meta">{f"${price/1e6:.2f}M" if price is not None else "Price unknown"}. Exit: {EVT[ev].lower()}</span><span class="vt {v}">{VT[v]}</span></a><button class="x" type="button" aria-label="Reject {E(addr)}" title="Reject">×</button></li>'
     groups.setdefault(area,[]).append(((oh[0][0] if oh else 99999,prio),("Open house "+nxt) if nxt else "No upcoming open house",li))
     tr="".join(f'<tr><th scope="row">{E(k)}</th><td><span class="tag {s}">{LBL[s]}</span></td><td>{E(d)}</td></tr>' for k,s,d in r)
     etr="".join(f'<tr><th scope="row">{E(k)}</th><td><span class="tag {s}">{LBL[s]}</span></td><td>{E(d)}</td></tr>' for k,s,d in er)
@@ -184,6 +225,8 @@ except Exception as _e:
 _js+="\n"+_cfjs.replace("%CFPRE%",_pre.replace("</","<\\/"))
 _sd=datetime.strptime(SCAN_DATE,"%Y-%m-%d")
 tpl=open("src/index.template.html").read().replace("%SCANLABEL%",f"{_sd:%b} {_sd.day}").replace("%CSS%",open("src/styles.css").read()).replace("%JS%",_js)
-out=tpl.replace("%OPTS%","".join(opts)).replace("%ITEMS%","\n".join(items)).replace("%PANELS%","\n".join(panels)).replace("%COUNT%",str(len(L))).replace("%KEYS%",__import__("json").dumps(keys))
+out=tpl.replace("%OPTS%","".join(opts)).replace("%ITEMS%","\n".join(items)).replace("%PANELS%","\n".join(panels)).replace("%COUNT%",str(len(L))).replace("%KEYS%",__import__("json").dumps(keys)).replace("%ORIGIN%",json.dumps(_origin()))
 open("listing-check.html","w").write(out)
 print(len(out))
+if _GEO_NEW and _GEO_NET[0]:
+    json.dump(GEO,open(_GEOF,"w"),indent=1,ensure_ascii=False,sort_keys=True)
