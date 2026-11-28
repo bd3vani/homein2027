@@ -1,0 +1,314 @@
+{
+ "1080-los": {
+  "lat": 34.127154,
+  "lng": -118.14117,
+  "q": "1080 S LOS ROBLES AVE, PASADENA, CA, 91106",
+  "src": "US Census geocoder"
+ },
+ "112-avenue": {
+  "lat": 34.092583,
+  "lng": -118.209419,
+  "q": "112 E AVE 41, LOS ANGELES, CA, 90031",
+  "src": "US Census geocoder"
+ },
+ "1163-geneva": {
+  "lat": 34.162453,
+  "lng": -118.246606,
+  "q": "1163 GENEVA ST, GLENDALE, CA, 91207",
+  "src": "US Census geocoder"
+ },
+ "11701-washington": {
+  "lat": 33.99995,
+  "lng": -118.4178,
+  "q": "11701 WASHINGTON BLVD, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "1221-lima": {
+  "lat": 34.172987,
+  "lng": -118.345998,
+  "q": "1221 N LIMA ST, BURBANK, CA, 91505",
+  "src": "US Census geocoder"
+ },
+ "12507-westminster": {
+  "lat": 34.008668,
+  "lng": -118.438755,
+  "q": "12507 WESTMINSTER AVE, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "12701-westminster": {
+  "lat": 34.006847,
+  "lng": -118.441989,
+  "q": "12701 WESTMINSTER AVE, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "1417-ardmore": {
+  "lat": 34.168472,
+  "lng": -118.270304,
+  "q": "1417 ARDMORE AVE, GLENDALE, CA, 91202",
+  "src": "US Census geocoder"
+ },
+ "1523-colina": {
+  "lat": 34.176119,
+  "lng": -118.232096,
+  "q": "1523 COLINA DR, GLENDALE, CA, 91208",
+  "src": "US Census geocoder"
+ },
+ "1606-glenmont": {
+  "lat": 34.170397,
+  "lng": -118.252143,
+  "q": "1606 GLENMONT DR, GLENDALE, CA, 91207",
+  "src": "US Census geocoder"
+ },
+ "1740-foothill": {
+  "lat": 34.21098,
+  "lng": -118.214543,
+  "q": "1740 FOOTHILL BLVD, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "1800-mountain": {
+  "lat": 34.161745,
+  "lng": -118.113168,
+  "q": "1800 E MOUNTAIN ST, PASADENA, CA, 91104",
+  "src": "US Census geocoder"
+ },
+ "1837-ayers": {
+  "lat": 34.195904,
+  "lng": -118.291635,
+  "q": "1837 AYERS WAY, BURBANK, CA, 91501",
+  "src": "US Census geocoder"
+ },
+ "1861-oakmont": {
+  "lat": 34.177681,
+  "lng": -118.222454,
+  "q": "1861 OAKMONT TER, GLENDALE, CA, 91208",
+  "src": "US Census geocoder"
+ },
+ "2018-kenneth": {
+  "lat": 34.180495,
+  "lng": -118.291384,
+  "q": "2018 W KENNETH RD, GLENDALE, CA, 91201",
+  "src": "US Census geocoder"
+ },
+ "2265-23rd": {
+  "lat": 34.019294,
+  "lng": -118.464986,
+  "q": "2265 23RD ST, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
+ "2704-3rd": {
+  "lat": 34.039633,
+  "lng": -118.207411,
+  "q": "2704 E 3RD ST, LOS ANGELES, CA, 90033",
+  "src": "US Census geocoder"
+ },
+ "2961-angus": {
+  "lat": 34.107304,
+  "lng": -118.270384,
+  "q": "2961 ANGUS ST, LOS ANGELES, CA, 90039",
+  "src": "US Census geocoder"
+ },
+ "329-niagara": {
+  "lat": 34.160432,
+  "lng": -118.335237,
+  "q": "329 N NIAGARA ST, BURBANK, CA, 91505",
+  "src": "US Census geocoder"
+ },
+ "3305-community": {
+  "lat": 34.228795,
+  "lng": -118.25094,
+  "q": "3305 COMMUNITY AVE, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
+ "3512-greenwood": {
+  "lat": 34.005602,
+  "lng": -118.446771,
+  "q": "3512 GREENWOOD AVE, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "3552-mevel": {
+  "lat": 34.245921,
+  "lng": -118.256291,
+  "q": "3552 MEVEL PL, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
+ "359-ridgewood": {
+  "lat": 34.077554,
+  "lng": -118.31466,
+  "q": "359 N RIDGEWOOD PL, LOS ANGELES, CA, 90004",
+  "src": "US Census geocoder"
+ },
+ "369-san": {
+  "lat": 34.201426,
+  "lng": -118.185983,
+  "q": "369 SAN JUAN WAY, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "3726-berwick": {
+  "lat": 34.181639,
+  "lng": -118.19763,
+  "q": "3726 BERWICK DR, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "3755-bentley": {
+  "lat": 34.014674,
+  "lng": -118.416613,
+  "q": "3755 S BENTLEY AVE, LOS ANGELES, CA, 90034",
+  "src": "US Census geocoder"
+ },
+ "3835-shadow": {
+  "lat": 34.158124,
+  "lng": -118.069645,
+  "q": "3835 SHADOW GROVE RD, PASADENA, CA, 91107",
+  "src": "US Census geocoder"
+ },
+ "3851-karen": {
+  "lat": 34.178158,
+  "lng": -118.192094,
+  "q": "3851 KAREN LYNN DR, GLENDALE, CA, 91206",
+  "src": "US Census geocoder"
+ },
+ "3929-el": {
+  "lat": 34.244869,
+  "lng": -118.265533,
+  "q": "3929 EL MORENO ST, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
+ "401-brockmont": {
+  "lat": 34.172487,
+  "lng": -118.262546,
+  "q": "401 BROCKMONT DR, GLENDALE, CA, 91202",
+  "src": "US Census geocoder"
+ },
+ "4026-vista": {
+  "lat": 34.241682,
+  "lng": -118.266314,
+  "q": "4026 VISTA CT, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
+ "4161-marcasel": {
+  "lat": 33.999576,
+  "lng": -118.421821,
+  "q": "4161 MARCASEL AVE, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "4217-stewart": {
+  "lat": 33.995949,
+  "lng": -118.427791,
+  "q": "4217 STEWART AVE, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "4343-shadyglade": {
+  "lat": 34.149335,
+  "lng": -118.401964,
+  "q": "4343 SHADYGLADE AVE, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
+ "4520-kingswell": {
+  "lat": 34.10264,
+  "lng": -118.287892,
+  "q": "4520 KINGSWELL AVE, LOS ANGELES, CA, 90027",
+  "src": "US Census geocoder"
+ },
+ "4799-bonvue": {
+  "lat": 34.113404,
+  "lng": -118.294735,
+  "q": "4799 BONVUE AVE, LOS ANGELES, CA, 90027",
+  "src": "US Census geocoder"
+ },
+ "4845-denny": {
+  "lat": 34.158822,
+  "lng": -118.364858,
+  "q": "4845 DENNY AVE, NORTH HOLLYWOOD, CA, 91601",
+  "src": "US Census geocoder"
+ },
+ "500-allen": {
+  "lat": 34.137769,
+  "lng": -118.113013,
+  "q": "500 S ALLEN AVE, PASADENA, CA, 91106",
+  "src": "US Census geocoder"
+ },
+ "5045-willowcrest": {
+  "lat": 34.162101,
+  "lng": -118.362753,
+  "q": "5045 WILLOWCREST AVE, NORTH HOLLYWOOD, CA, 91601",
+  "src": "US Census geocoder"
+ },
+ "507-venado": {
+  "lat": 34.212864,
+  "lng": -118.190149,
+  "q": "507 VENADO VISTA DR, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "520-citrus": {
+  "lat": 34.08064,
+  "lng": -118.339586,
+  "q": "520 N CITRUS AVE, LOS ANGELES, CA, 90036",
+  "src": "US Census geocoder"
+ },
+ "631-pier": {
+  "lat": 34.002508,
+  "lng": -118.47544,
+  "q": "631 PIER AVE, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
+ "706-navy": {
+  "lat": 34.001801,
+  "lng": -118.473097,
+  "q": "706 NAVY ST, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
+ "713-brown": {
+  "lat": 34.204914,
+  "lng": -118.326738,
+  "q": "713 BROWN DR, BURBANK, CA, 91504",
+  "src": "US Census geocoder"
+ },
+ "737-fuller": {
+  "lat": 34.084215,
+  "lng": -118.349891,
+  "q": "737 N FULLER AVE, LOS ANGELES, CA, 90046",
+  "src": "US Census geocoder"
+ },
+ "753-micheltorena": {
+  "lat": 34.081615,
+  "lng": -118.279638,
+  "q": "753 MICHELTORENA ST, LOS ANGELES, CA, 90026",
+  "src": "US Census geocoder"
+ },
+ "805-crestmoore": {
+  "lat": 33.99061,
+  "lng": -118.455207,
+  "q": "805 CRESTMOORE PL, VENICE, CA, 90291",
+  "src": "US Census geocoder"
+ },
+ "814-kellogg": {
+  "lat": 34.159373,
+  "lng": -118.277992,
+  "q": "814 KELLOGG AVE, GLENDALE, CA, 91202",
+  "src": "US Census geocoder"
+ },
+ "870-euclid": {
+  "lat": 34.130935,
+  "lng": -118.14271,
+  "q": "870 S EUCLID AVE, PASADENA, CA, 91106",
+  "src": "US Census geocoder"
+ },
+ "925-monarch": {
+  "lat": 34.181779,
+  "lng": -118.19483,
+  "q": "925 MONARCH DR, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "975-pepperhill": {
+  "lat": 34.162898,
+  "lng": -118.073376,
+  "q": "975 PEPPERHILL RD, PASADENA, CA, 91107",
+  "src": "US Census geocoder"
+ },
+ "_origin": {
+  "lat": 34.115189,
+  "lng": -118.262535,
+  "q": "90039",
+  "src": "OpenStreetMap Nominatim"
+ }
+}

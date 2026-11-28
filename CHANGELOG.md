@@ -1,0 +1,39 @@
+# Changelog
+
+Newest first. Full history is in PRD.md under "Version history".
+
+## 8.16.1 (Nov 28, 2026)
+- Pages deploys straight from the build: one deploy per change, no index.html commits.
+- Scan pull requests that change only `data/listings.json` and build cleanly merge and deploy themselves.
+
+## 8.16.0 (Nov 28, 2026)
+- New Pipeline view: Offer (3 stars), Shortlist (2), Considering (1), Not rated yet.
+- `data/config.json` is the single source for search areas and criteria; scans read it.
+- Geocoder tries the zip first and rejects matches in another zip (fixed 2265 23rd St, which had matched a street in 90007).
+
+## 8.15.0 (Nov 28, 2026)
+- Open house view is by day: "Saturday open houses", then neighborhood, then time.
+- Each day has a route through Fit homes from 90039, starting at the first open window, 20 min per house, with homes that can't fit named.
+- Map buttons open Google Maps directions; at most 3 stops between start and end per link (mobile limit), longer days split into parts.
+- Coordinates from the US Census geocoder at build, cached in `data/geo.json`.
+
+## 8.14.0 (Nov 28, 2026)
+- Best path per listing computed at build; the browser recomputes only after an assumption changes.
+- Sheet polling only while the tab is visible: 30 s after a change, backing off to 5 min; checks a revision number before downloading.
+- Scans research fixed facts once and refresh only price, status, price history and open houses.
+
+## 8.13.1 (Nov 27, 2026)
+- Columns: Next open house, Price, Listing (street, zip, stars), Basics, Exit, Best vs market.
+- Financing assumptions menu right-aligned. New `zip` field.
+
+## 8.13.0 (Nov 27, 2026)
+- Two top-level views, All listings and Open house; filter chips under All listings.
+
+## 8.12.2 (Nov 27, 2026)
+- Sherman Oaks, Van Nuys and Cheviot Hills dropped.
+
+## 8.12.1 (Nov 27, 2026)
+- The page never auto-scrolls.
+
+## 8.12.0 (Nov 27, 2026)
+- Sold comps for every active listing (24-month window).

@@ -31,3 +31,7 @@ Consumer-account limits are far above this page's use (a few dozen writes a week
 ## Update for v8.8.0 (group votes)
 
 `Code.gs` now also stores a `votes` tab. Paste the new `Code.gs` over the old one, save, then **Deploy → Manage deployments → Edit (pencil) → Version: New version → Deploy**. The URL stays the same. Until then, votes stay in each viewer's browser.
+
+## Update for v8.14.0 (lighter polling)
+
+`Code.gs` now keeps a revision number that goes up on every write, and answers `?rev=1` with just that number. The page asks for the number first and downloads the tabs only when it changed. Paste the new `Code.gs`, save, then **Deploy → Manage deployments → Edit (pencil) → Version: New version → Deploy**. The URL stays the same. Until you redeploy, the page still works: it downloads everything on each check, just less often.

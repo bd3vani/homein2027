@@ -308,7 +308,7 @@ function applyFilter(){
   });
   tidyGroups();
 }
-function setView(v){ VIEW=v; document.querySelectorAll(".view").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v===v))); document.querySelector(".chips").hidden=v!=="all"; applyFilter(); }
+function setView(v){ VIEW=v; document.querySelectorAll(".view").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.v===v))); document.querySelector(".chips").hidden=v==="oh"; applyFilter(); }
 document.querySelector(".views").addEventListener("click",e=>{ const b=e.target.closest(".view"); if(b) setView(b.dataset.v); });
 document.querySelector(".chips").addEventListener("click",e=>{
   const c=e.target.closest(".chip"); if(!c) return;
@@ -330,9 +330,8 @@ const SHEET_URL=%SHEET_URL%, SHEET_TOKEN=%SHEET_TOKEN%;
 function sheetDb(url,token){
   const subs={}, last={};
   const ch=(type,d)=>({type,doc:{data:()=>d}});
-  async function pull(){
-    const r=await fetch(url+"?t="+encodeURIComponent(token)); const j=await r.json();
-    if(!j.ok) throw new Error(j.error||"read failed");
+  let rev=null;
+  function apply(j){
     Object.keys(subs).forEach(c=>{
       const prev=last[c]||{}, cur={}; (j[c]||[]).forEach(d=>{ if(d&&d.key) cur[d.key]=d; });
       const changes=[];
@@ -342,9 +341,25 @@ function sheetDb(url,token){
       if(changes.length) subs[c].forEach(cb=>{ try{ cb({docChanges:()=>changes}); }catch(e){} });
     });
   }
+  // Cheap check first: the script returns only a revision number that bumps on every write.
+  // Returns true when something changed. An older script without rev returns everything; that still works.
+  async function pull(force){
+    const q=url+"?t="+encodeURIComponent(token);
+    if(!force&&rev!=null){
+      const j=await (await fetch(q+"&rev=1")).json();
+      if(!j.ok) throw new Error(j.error||"read failed");
+      if(j.rev==null){ apply(j); return true; }
+      if(j.rev===rev) return false;
+    }
+    const j=await (await fetch(q)).json();
+    if(!j.ok) throw new Error(j.error||"read failed");
+    const changed=rev==null||j.rev==null||j.rev!==rev;
+    rev=j.rev==null?0:j.rev; apply(j); return changed;
+  }
   async function post(b){
     const r=await fetch(url,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(Object.assign({token},b))});
     const j=await r.json(); if(!j.ok) throw new Error(j.error||"save failed");
+    if(api.nudge) api.nudge();
   }
   const api={
     doc(path){ const [c,k]=path.split("/"); return {
@@ -352,7 +367,18 @@ function sheetDb(url,token){
       delete:()=>post({op:"delete",coll:c,key:k}).then(()=>{ if(last[c]) delete last[c][k]; })
     }; },
     collection(c){ return {onSnapshot(cb){ (subs[c]=subs[c]||[]).push(cb); }}; },
-    start(){ const go=()=>pull().catch(()=>{}); go(); setInterval(go,30000); }
+    // Poll only while the tab is visible: 30 s after a change, doubling to 5 min when nothing changes.
+    // Coming back to the tab checks right away.
+    start(){
+      const MIN=30000, MAX=300000; let wait=MIN, t=null, busy=false;
+      const plan=()=>{ clearTimeout(t); if(!document.hidden) t=setTimeout(tick,wait); };
+      async function tick(force){ if(busy) return; busy=true; try{ const ch=await pull(force); wait=ch?MIN:Math.min(MAX,wait*2); }catch(e){ wait=Math.min(MAX,wait*2); } busy=false; plan(); }
+      api.nudge=()=>{ wait=MIN; plan(); };
+      const wake=()=>{ if(!document.hidden){ wait=MIN; tick(); } };
+      document.addEventListener("visibilitychange",()=>{ if(document.hidden) clearTimeout(t); else wake(); });
+      window.addEventListener("focus",wake);
+      tick(true);
+    }
   };
   return api;
 }
@@ -437,29 +463,116 @@ function cmp(a,b){
   }
 }
 const money=n=>n==null?"—":(n<0?"(":"")+"$"+(Math.abs(n)>=1e6?(Math.abs(n)/1e6).toFixed(2)+"M":Math.round(Math.abs(n)/1000)+"k")+(n<0?")":"");
+// ---- Open houses by day, with a timed route through the Fit homes (buyer decisions Nov 28, 2026:
+// route Fit homes only; start at the first open window; start from zip 90039; 20 min at each house).
+const ORIGIN=%ORIGIN%; // {lat,lng} center of 90039 from the build, or null
+const VISIT=20, BUF=5, ROAD=1.4, KMH=32; // minutes per house; minutes of slack per drive; road-vs-straight-line factor; average city speed (assumptions)
+const DAYS={Sun:"Sunday",Mon:"Monday",Tue:"Tuesday",Wed:"Wednesday",Thu:"Thursday",Fri:"Friday",Sat:"Saturday"};
+function driveMin(a,b){
+  if(!a||!b) return 15;
+  const r=Math.PI/180, dLat=(b.lat-a.lat)*r, dLng=(b.lng-a.lng)*r;
+  const h=Math.sin(dLat/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dLng/2)**2;
+  return Math.round(2*6371*Math.asin(Math.sqrt(h))*ROAD/KMH*60)+BUF;
+}
+// Most houses seen inside their open windows; ties go to the earlier finish. Small n per day, so exact search.
+function planDay(stops,now){
+  stops=stops.slice().sort((x,y)=>x.s-y.s).slice(0,9);
+  if(!stops.length) return null;
+  const first=stops[0], t0=Math.max(now,first.s-driveMin(ORIGIN,first.pt)*6e4);
+  let best={seq:[],end:Infinity}, nodes=0;
+  (function dfs(pos,t,seq,used){
+    if(seq.length>best.seq.length||(seq.length===best.seq.length&&t<best.end)) best={seq:seq.slice(),end:t};
+    if(++nodes>200000) return;
+    stops.forEach((p,i)=>{
+      if(used&(1<<i)) return;
+      const arr=Math.max(t+driveMin(pos,p.pt)*6e4,p.s);
+      if(arr+VISIT*6e4>p.e) return;
+      seq.push({p,arr}); dfs(p.pt,arr+VISIT*6e4,seq,used|(1<<i)); seq.pop();
+    });
+  })(ORIGIN,t0,[],0);
+  const inSeq=new Set(best.seq.map(v=>v.p.k));
+  return {t0,seq:best.seq,end:best.end,skipped:stops.filter(p=>!inSeq.has(p.k))};
+}
+// Google Maps directions links: up to 3 stops between start and end so they work on phones; longer days split into parts.
+function mapLinks(seq){
+  const pts=["90039"].concat(seq.map(v=>v.p.q)), out=[];
+  for(let i=0;i<pts.length-1;i+=4){
+    const leg=pts.slice(i,i+5); if(leg.length<2) break;
+    const u="https://www.google.com/maps/dir/?api=1&travelmode=driving&origin="+encodeURIComponent(leg[0])+"&destination="+encodeURIComponent(leg[leg.length-1])+(leg.length>2?"&waypoints="+leg.slice(1,-1).map(encodeURIComponent).join("%7C"):"");
+    out.push(u);
+  }
+  return out;
+}
+const hm=ms=>new Date(ms).toLocaleTimeString("en-US",{timeZone:"America/Los_Angeles",hour:"numeric",minute:"2-digit"});
+function rowHtml(r,ohTxt,showNb,sel){
+  const best=r.best?`<span class="${r.best.delta>=0?"pos":"neg"}" title="${esc(r.best.label)}">${r.best.delta>=0?"+":""}${money(r.best.delta)}</span>`:'<span class="muted" title="Needs rent comps; scans add them">Needs comps</span>';
+  const x=r.xb?r.xb.textContent:"×";
+  return `<tr data-key="${esc(r.k)}" data-href="${esc(r.href)}" tabindex="0" aria-selected="${!!sel&&sel.key===r.k}"${r.dup?' class="dup"':""}>
+<td>${ohTxt}</td><td class="num">${r.price!=null?money(r.price):"—"}</td>
+<th scope="row"><a href="${esc(r.href)}">${esc(r.addr)}</a>${r.zip?` <span class="tzip">${esc(r.zip)}</span>`:""}${r.stars?` <span class="tstars${r.stars>=2?" adv":""}" aria-label="${r.stars} of 3 stars">${"★".repeat(r.stars)}</span>`:""}${r.tags.map(t=>` <span class="new${t==="Fixer"?" fx":""}">${esc(t)}</span>`).join("")}${showNb?`<span class="tnb">${esc(r.nbhd)}</span>`:""}</th>
+<td><span class="vt ${r.v}">${VLBL[r.v]||"—"}</span></td><td><span class="vt ${r.ev}">${ELBL[r.ev]||"—"}</span></td><td class="num">${best}</td>
+<td class="txc"><button type="button" class="tx${x!=="×"?" armed":""}" aria-label="Reject ${esc(r.addr)}: tap 3 times" title="Reject (tap 3 times)">${esc(x)}</button></td></tr>`;
+}
+function dayTable(R,order,sel){
+  const now=Date.now(), days=new Map();
+  for(const r of R){
+    let a=[]; try{ a=JSON.parse(r.li.dataset.ohs||"[]"); }catch(e){}
+    a.filter(o=>o[1]>now).forEach(o=>{ if(!days.has(o[2])) days.set(o[2],{s:o[0],rows:[]}); const d=days.get(o[2]); d.s=Math.min(d.s,o[0]); d.rows.push({r,o}); });
+  }
+  let html="", n=0;
+  [...days.entries()].sort((x,y)=>x[1].s-y[1].s).forEach(([lab,d])=>{
+    const wd=DAYS[lab.slice(0,3)]||lab, isToday=laDay(d.s)===laDay(now);
+    const stops=d.rows.filter(x=>x.r.v==="pass"&&x.r.li.dataset.lat).map(x=>({k:x.r.k,addr:x.r.addr,s:x.o[0],e:x.o[1],pt:{lat:+x.r.li.dataset.lat,lng:+x.r.li.dataset.lng},q:x.r.li.dataset.q||`${x.r.addr}${x.r.zip?", "+x.r.zip:""}`}));
+    const plan=planDay(stops,isToday?now:0);
+    const links=plan&&plan.seq.length?mapLinks(plan.seq):[];
+    const btns=links.map((u,i)=>`<a class="mapbtn" href="${esc(u)}" target="_blank" rel="noopener">Map${links.length>1?` ${i+1} of ${links.length}`:""}</a>`).join(" ");
+    html+=`<tr class="dayh"><th scope="rowgroup" colspan="7"><span>${esc(wd)} open houses <span class="muted">· ${esc(lab.slice(4))}${isToday?" · today":""}</span></span>${btns}</th></tr>`;
+    const fitNoGeo=d.rows.filter(x=>x.r.v==="pass"&&!x.r.li.dataset.lat).length;
+    let route;
+    if(plan&&plan.seq.length){
+      route=`Route through ${plan.seq.length} of ${stops.length} Fit home${stops.length>1?"s":""}: leave 90039 ${hm(plan.t0)}, `+plan.seq.map((v,i)=>`${i+1}. ${esc(v.p.addr)} ${hm(v.arr)}`).join(", ")+`, done ${hm(plan.end)}.`;
+      if(plan.skipped.length) route+=` Can’t fit: ${plan.skipped.map(p=>`${esc(p.addr)} (open until ${hm(p.e)})`).join(", ")}.`;
+    } else route=stops.length?"No Fit home can be reached inside its open window.":"No Fit homes open this day, so no route.";
+    if(fitNoGeo) route+=` ${fitNoGeo} Fit home${fitNoGeo>1?"s":""} not mapped yet (no coordinates).`;
+    html+=`<tr class="route"><td colspan="7">${route} <span class="muted">Estimate: straight-line distance ×${ROAD} at ${KMH} km/h plus ${BUF} min a drive, ${VISIT} min a house; Maps shows live traffic.</span></td></tr>`;
+    let last=null;
+    d.rows.sort((x,y)=>order.indexOf(x.r.nbhd)-order.indexOf(y.r.nbhd)||x.o[0]-y.o[0]).forEach(({r,o})=>{
+      if(r.nbhd!==last){ html+=`<tr class="grp"><th scope="rowgroup" colspan="7">${esc(r.nbhd)}</th></tr>`; last=r.nbhd; }
+      html+=rowHtml(r,esc(o[3]),false,sel); n++;
+    });
+  });
+  return {html,n};
+}
 function buildTable(){
   const tb=document.querySelector("#ltable tbody"); if(!tb) return;
   const order=[...document.querySelectorAll("#list .nb")].map(n=>n.dataset.nbhd);
-  let R=[...document.querySelectorAll("#list li[data-key]")].filter(li=>!li.hidden&&!li.classList.contains("ff")).map(rowData);
-  const byNb=SORT.col==="nbhd";
-  R.sort((a,b)=>byNb?(order.indexOf(a.nbhd)-order.indexOf(b.nbhd))*SORT.dir||((a.o?a.o[0]:Infinity)-(b.o?b.o[0]:Infinity)):cmp(a,b)||a.addr.localeCompare(b.addr));
+  let R=[...document.querySelectorAll("#list li[data-key]")].filter(li=>!li.hidden&&!li.classList.contains("ff")).map(li=>Object.assign(rowData(li),{li}));
   const sel=(document.querySelector(".panel.show")||{}).dataset;
-  let html="", last=null;
-  for(const r of R){
-    if(byNb&&r.nbhd!==last){ html+=`<tr class="grp"><th scope="rowgroup" colspan="7">${esc(r.nbhd)}</th></tr>`; last=r.nbhd; }
-    const ohTxt=r.o?`${esc(r.o[2])}, ${esc(r.o[3])}`:"—";
-    const best=r.best?`<span class="${r.best.delta>=0?"pos":"neg"}" title="${esc(r.best.label)}">${r.best.delta>=0?"+":""}${money(r.best.delta)}</span>`:'<span class="muted" title="Needs rent comps; scans add them">Needs comps</span>';
-    const x=r.xb?r.xb.textContent:"×";
-    html+=`<tr data-key="${esc(r.k)}" data-href="${esc(r.href)}" tabindex="0" aria-selected="${!!sel&&sel.key===r.k}"${r.dup?' class="dup"':""}>
-<td>${ohTxt}</td><td class="num">${r.price!=null?money(r.price):"—"}</td>
-<th scope="row"><a href="${esc(r.href)}">${esc(r.addr)}</a>${r.zip?` <span class="tzip">${esc(r.zip)}</span>`:""}${r.stars?` <span class="tstars${r.stars>=2?" adv":""}" aria-label="${r.stars} of 3 stars">${"★".repeat(r.stars)}</span>`:""}${r.tags.map(t=>` <span class="new${t==="Fixer"?" fx":""}">${esc(t)}</span>`).join("")}${byNb?"":`<span class="tnb">${esc(r.nbhd)}</span>`}</th>
-<td><span class="vt ${r.v}">${VLBL[r.v]||"—"}</span></td><td><span class="vt ${r.ev}">${ELBL[r.ev]||"—"}</span></td><td class="num">${best}</td>
-<td class="txc"><button type="button" class="tx${x!=="×"?" armed":""}" aria-label="Reject ${esc(r.addr)}: tap 3 times" title="Reject (tap 3 times)">${esc(x)}</button></td></tr>`;
+  let html="", n=0;
+  if(VIEW==="oh"){ const t=dayTable(R,order,sel); html=t.html; n=t.n; }
+  else if(VIEW==="pipe"){
+    // Pipeline: stars move a listing from stage to stage. Offer-ready first.
+    const ST=[[3,"Offer: 3 stars"],[2,"Shortlist: 2 stars"],[1,"Considering: 1 star"],[0,"Not rated yet"]];
+    ST.forEach(([k,lab])=>{
+      const rs=R.filter(r=>Math.min(3,r.stars||0)===k).sort((a,b)=>(a.o?a.o[0]:Infinity)-(b.o?b.o[0]:Infinity)||a.addr.localeCompare(b.addr));
+      if(!rs.length) return;
+      html+=`<tr class="dayh"><th scope="rowgroup" colspan="7"><span>${lab} <span class="muted">· ${rs.length}</span></span></th></tr>`;
+      rs.forEach(r=>{ html+=rowHtml(r,r.o?`${esc(r.o[2])}, ${esc(r.o[3])}`:"—",true,sel); n++; });
+    });
+  }
+  else {
+    const byNb=SORT.col==="nbhd";
+    R.sort((a,b)=>byNb?(order.indexOf(a.nbhd)-order.indexOf(b.nbhd))*SORT.dir||((a.o?a.o[0]:Infinity)-(b.o?b.o[0]:Infinity)):cmp(a,b)||a.addr.localeCompare(b.addr));
+    let last=null;
+    for(const r of R){
+      if(byNb&&r.nbhd!==last){ html+=`<tr class="grp"><th scope="rowgroup" colspan="7">${esc(r.nbhd)}</th></tr>`; last=r.nbhd; }
+      html+=rowHtml(r,r.o?`${esc(r.o[2])}, ${esc(r.o[3])}`:"—",!byNb,sel); n++;
+    }
   }
   tb.innerHTML=html;
-  const n=R.length; $("#tcount").textContent=`${n} shown`;
+  $("#tcount").textContent=VIEW==="oh"?`${n} open house${n===1?"":"s"}`:`${n} shown`;
   const nm=$("#noMatch"); if(nm) nm.hidden=n>0;
-  document.querySelectorAll("#ltable thead th[data-sort]").forEach(th=>th.setAttribute("aria-sort",th.dataset.sort===SORT.col?(SORT.dir>0?"ascending":"descending"):"none"));
+  document.querySelectorAll("#ltable thead th[data-sort]").forEach(th=>th.setAttribute("aria-sort",VIEW!=="oh"&&th.dataset.sort===SORT.col?(SORT.dir>0?"ascending":"descending"):"none"));
 }
 window.__tableRefresh=buildTable;
 document.querySelector("#ltable thead").addEventListener("click",e=>{

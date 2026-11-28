@@ -1,0 +1,42 @@
+name: Auto-merge scan results
+
+# Scan PRs (branches scan-* and added-*) that change only data/listings.json
+# are checked with a full build, then squash-merged and deployed.
+# Anything else waits for a person.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  merge:
+    if: startsWith(github.head_ref, 'scan-') || startsWith(github.head_ref, 'added-')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Only data/listings.json changed
+        run: |
+          files=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
+          echo "$files"
+          [ "$files" = "data/listings.json" ] || { echo "Other files changed; leaving for review."; exit 1; }
+      - name: Build check (no WARN lines)
+        run: |
+          python3 -c "import json; json.load(open('data/listings.json'))"
+          out=$(python3 build.py 2>&1); echo "$out"
+          ! echo "$out" | grep -q "WARN" || { echo "Build printed WARN; leaving for review."; exit 1; }
+      - name: Merge and deploy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh pr merge ${{ github.event.pull_request.number }} --squash --delete-branch
+          gh workflow run "Build and encrypt page" --ref ${{ github.base_ref }}

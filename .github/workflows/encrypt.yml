@@ -1,19 +1,29 @@
 name: Build and encrypt page
 
 # Rebuilds listing-check from src/ and data/, encrypts it with StatiCrypt,
-# and commits the encrypted index.html. GitHub Pages serves index.html.
+# and deploys it straight to GitHub Pages (Pages source: GitHub Actions).
+# Commits only the caches it updates (.staticrypt.json salt, data/geo.json), never index.html.
 on:
   push:
     branches: [main]
-    paths: ["src/**", "data/**", "build.py", "scripts/encrypt.sh", ".staticrypt.json"]
+    paths: ["src/**", "data/**", "build.py", "scripts/encrypt.sh", "scripts/precompute.js", ".staticrypt.json"]
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  encrypt:
+  deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,10 +35,19 @@ jobs:
           LISTING_SHEET_URL: ${{ secrets.LISTING_SHEET_URL }}
           LISTING_SHEET_TOKEN: ${{ secrets.LISTING_SHEET_TOKEN }}
         run: ./scripts/encrypt.sh
-      - name: Commit index.html
+      - name: Stage site
+        run: mkdir -p _site && cp index.html _site/index.html && touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Save caches
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html .staticrypt.json
-          git diff --cached --quiet || git commit -m "Rebuild encrypted index.html"
+          git add .staticrypt.json
+          [ -f data/geo.json ] && git add data/geo.json
+          git diff --cached --quiet || git commit -m "Update build caches [skip ci]"
           git push
