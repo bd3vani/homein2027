@@ -1,0 +1,17 @@
+{
+ "_note": "Written by scripts/queue.py (GitHub Action, no AI). Scans read this first and stop when there's nothing to do.",
+ "generated": "2026-11-28T17:08+00:00",
+ "sheet_ok": true,
+ "research": [
+  {
+   "key": "805-crest",
+   "street": "805 Crest",
+   "nbhd": "Other",
+   "input": "805 crest",
+   "added": "2026-11-25T19:47:40.307Z"
+  }
+ ],
+ "refresh_due": false,
+ "scan_age_days": 0,
+ "work": true
+}
