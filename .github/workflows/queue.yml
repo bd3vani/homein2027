@@ -1,0 +1,32 @@
+name: Queue scan work
+
+# Free, no-AI. Every 3 hours: read the shared sheet and write data/queue.json,
+# the exact list of work that needs Claude. Scans read it first and stop when it's empty.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: queue
+  cancel-in-progress: true
+
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the queue
+        env:
+          LISTING_SHEET_URL: ${{ secrets.LISTING_SHEET_URL }}
+          LISTING_SHEET_TOKEN: ${{ secrets.LISTING_SHEET_TOKEN }}
+        run: python3 scripts/queue.py
+      - name: Save the queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/queue.json
+          git diff --cached --quiet || { git commit -m "Update scan queue [skip ci]" && git push; }
