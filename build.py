@@ -169,7 +169,19 @@ def _cfrow(t):
             "v":verdict(r),"checks":[k for k,st,_ in r if st=="check"],"fails":[k for k,st,_ in r if st=="fail"],"oh":[o[1] for o in x.get("oh",[])]}
 _cf=json.dumps([_cfrow(t) for t in L],ensure_ascii=False).replace("</","<\\/")
 _js=_js.replace("%VOTERS%",json.dumps(json.load(open("data/listings.json")).get("voters",["Voter 1","Voter 2","Voter 3"]),ensure_ascii=False))
-_js+="\n"+open("src/cashflow.js").read().replace("%CFDATA%",_cf).replace("%AREA%",json.dumps(json.load(open("data/listings.json")).get("area_trend",{}),ensure_ascii=False))
+_cfjs=open("src/cashflow.js").read().replace("%CFDATA%",_cf).replace("%AREA%",json.dumps(json.load(open("data/listings.json")).get("area_trend",{}),ensure_ascii=False))
+# Precompute each listing's best path at default assumptions so phones don't run ~50 models on load.
+_pre="{}"
+try:
+    import subprocess, tempfile, os
+    with tempfile.NamedTemporaryFile("w",suffix=".js",delete=False) as _t: _t.write(_cfjs.replace("%CFPRE%","{}")); _tp=_t.name
+    _r=subprocess.run(["node","scripts/precompute.js",_tp],capture_output=True,text=True,timeout=120)
+    os.unlink(_tp)
+    if _r.returncode==0 and _r.stdout.startswith("{"): _pre=_r.stdout
+    else: print("WARN precompute failed; page will compute in the browser:",_r.stderr[:300])
+except Exception as _e:
+    print("WARN precompute skipped; page will compute in the browser:",_e)
+_js+="\n"+_cfjs.replace("%CFPRE%",_pre.replace("</","<\\/"))
 _sd=datetime.strptime(SCAN_DATE,"%Y-%m-%d")
 tpl=open("src/index.template.html").read().replace("%SCANLABEL%",f"{_sd:%b} {_sd.day}").replace("%CSS%",open("src/styles.css").read()).replace("%JS%",_js)
 out=tpl.replace("%OPTS%","".join(opts)).replace("%ITEMS%","\n".join(items)).replace("%PANELS%","\n".join(panels)).replace("%COUNT%",str(len(L))).replace("%KEYS%",__import__("json").dumps(keys))

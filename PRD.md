@@ -1,4 +1,4 @@
-# Listing check v8.13.1 — PRD
+# Listing check v8.14.0 — PRD
 
 Nov 22, 2026 · Exported from the Claude Doc "Listing check v8.2.0 — PRD"
 
@@ -41,6 +41,8 @@ Read this section before changing Listing check. The rest of the PRD is the spec
 - MUST cite rules and rates from pages you actually opened, with the as-of date.
 
 **Standing scan step: cash-flow comps.** Every scheduled scan (daily and Thursday) also reads the Sheet's "stars" tab. For each starred listing (any rating, not removed) with no `cf` object in `data/listings.json`, research and add `cf`: city; units [{beds, baths, rent}] from rental comps; rent_src; adr (whole-home nightly rate for that size and area, from AirDNA, AirROI or BNBCalc); adr_src; cagr5 (neighborhood or city 5-year annual price growth from Zillow ZHVI or Redfin, as a decimal); cagr_src; pool_add {room, access, note} when there's no pool (true/false only when confirmed); hoa_mo; str_note; as_of. Cite only pages you opened and leave out what you can't find. List them in the PR under "Cash-flow comps added".
+
+**Standing scan rule: research once, refresh cheaply (new in 8.14.0).** Fixed facts never change once set with a source: address, zip, beds, baths, sf, lot_sf, year built, property type, pool, terrain, school, grocery, rent comps (cf) and sold comps (val). Scans don't re-research them; they change only to correct a cited error. For a listing already in data/listings.json, a scan refreshes only price, status, price history and open houses. Full research runs only for listings not yet in the file, and for "check" fields still open. Before researching any address, confirm its key isn't already in data/listings.json or an open scan-*/added-* pull request. The page already blocks repeat entries: it highlights the existing row and saves nothing.
 
 **Standing scan step: zip.** Every scan fills `zip` for any active listing without one, from the listing URL or a listing/record page it opens; never guessed.
 
@@ -287,6 +289,7 @@ Next builds go in order of value to the buyer; each is one 0.1.0 increment.
 
 | Version | What changed |
 | --- | --- |
+| v8.14.0 | Speed and cost: best-path results precomputed at build (browser recomputes only after an assumption changes); sheet polling only while visible, 30 s backing off to 5 min, checks a revision number first; scans research each fact once and refresh only price, status and open houses |
 | v8.13.1 | Table columns: Next open house, Price, then Listing with zip and stars beside the name; Stars column removed; financing menu right-aligned; `zip` field |
 | v8.13.0 | Two top-level views (All listings, Open house); secondary chips sit under All listings |
 | v8.12.2 | Sherman Oaks, Van Nuys and Cheviot Hills dropped: 10 listings ruled out; scans skip them |
