@@ -57,10 +57,11 @@ def geo(addr,area,x):
     if k in GEO: return GEO[k]
     if not _GEO_NET[0]: return None
     z=x.get("zip",""); city=(x.get("cf") or {}).get("city") or _CITY.get(area,"Los Angeles")
-    for q in [f"{addr}, {city}, CA {z}".strip(), f"{addr}, CA {z}".strip() if z else None, f"{addr}, Los Angeles, CA"]:
+    for q in [f"{addr}, CA {z}" if z else None, f"{addr}, {city}, CA {z}".strip(), f"{addr}, Los Angeles, CA" if not z else None]:
         if not q: continue
         try: m=_census(q)
         except Exception as e: print("NOTE geocoder unreachable; routes use cached coordinates only:",str(e)[:80]); _GEO_NET[0]=False; return None
+        if m and z and z not in m["matchedAddress"]: m=None  # wrong city's street with the same name
         if m:
             GEO[k]={"lat":round(m["coordinates"]["y"],6),"lng":round(m["coordinates"]["x"],6),"q":m["matchedAddress"],"src":"US Census geocoder"}; _GEO_NEW=True
             return GEO[k]
