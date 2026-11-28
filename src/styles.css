@@ -303,3 +303,9 @@ details.sup>summary .ss{font-weight:400;font-size:.82rem;color:var(--muted)}
 .ss2{font-size:.82rem;color:var(--muted);margin:.1rem 0 .4rem}
 .drawer .panel>.note{font-size:.85rem;color:var(--muted)}
 @media (prefers-color-scheme:dark){.offer.ready .olabel,.otiles .pos{color:#4ade80}.offer.not-yet .olabel{color:#fbbf24}.offer.pass-on .olabel,.otiles .neg{color:#f87171}}
+
+/* open houses by day (8.15.0) */
+.ltable tr.dayh th{background:var(--surface);font-size:1.05rem;font-weight:700;padding-top:1rem;display:table-cell}
+.ltable tr.dayh th>span{margin-right:.75rem}
+.ltable .mapbtn{display:inline-block;font-size:.85rem;font-weight:600;padding:.3rem .8rem;border-radius:999px;background:var(--pool);color:var(--surface);text-decoration:none;margin-left:.25rem;float:right}
+.ltable tr.route td{font-size:.85rem;line-height:1.5;padding-bottom:.6rem}

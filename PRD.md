@@ -1,4 +1,4 @@
-# Listing check v8.14.0 — PRD
+# Listing check v8.15.0 — PRD
 
 Nov 22, 2026 · Exported from the Claude Doc "Listing check v8.2.0 — PRD"
 
@@ -167,6 +167,7 @@ Mortgage = principal and interest on price minus $1M cash, 7.3%, 30 years.
 - [ ] **Verdict panel.** Shows the needs verdict and table, the Exit verdict and table, open houses, and an Open listing link.
 - [ ] **Weekly report list (changed in 8.3.0).** Grouped neighborhood > open-house day > open-house time. Neighborhoods stay in scan order. Each listing sits under its next open house that hasn't ended, on any day of the week, judged when the page is opened and refreshed every minute. Days and times run earliest first; day headings read "Open house Thu Nov 26" with "(today)" or "(tomorrow)" where true, and a running open house says "happening now." Listings sharing a time share one heading. "No upcoming open house" comes last. All times are Los Angeles time, whatever the viewer's time zone. New listings are tagged New.
 - [ ] **Views and filters (changed in 8.13.0).** Top level is two views: All listings (default) and Open house (listings with an open house that hasn't ended). Under All listings sit the secondary chips: Any, Fit, Exit: Yes, Fixer, 2+ stars, 3 stars; one is active at a time. The chips hide in the Open house view. Empty subheadings and neighborhoods hide; if nothing matches, the list says so.
+- [ ] **Open houses by day (new in 8.15.0).** The Open house view lists days, not areas: "Saturday open houses · Nov 28", then each later day with an open house that hasn't ended. Under each day, rows group by neighborhood (scan order), sorted by start time; the open-house cell shows the time window. Each day header has a Map button (Google Maps driving directions). Route rules (buyer, Nov 28, 2026): only Fit homes are routed; start from zip 90039; arrive at the first open window; 20 min at each house; drive time estimated from coordinates (straight-line × 1.4 at 32 km/h, plus 5 min a drive); the route keeps the most houses reachable inside their windows, ties to the earlier finish; homes that can't fit are named. Maps links carry at most 3 stops between start and end (Google's mobile-browser limit), so long days split into "Map 1 of 2". Coordinates come from the free US Census geocoder at build time and are cached in data/geo.json (committed by the Action); the 90039 start point is the zip center from OpenStreetMap Nominatim. Fit homes without coordinates are counted as "not mapped yet".
 - [ ] **Add new address.** Files by zip or neighborhood name into a matching search area, else Other, under "No upcoming open house." Added listings show "Needs check" until the weekly run fills them.
 - [ ] **Reject (changed in 8.2.0).** × appears on hover at the top-right of each row (always visible on touch screens). Tapping it three times rejects the listing; the button shows "× 1/3" and "× 2/3" and the status line counts down. The count resets after 6 seconds without a tap. No confirmation dialog. Rejected listings stay hidden in every later session and stay in the weekly report.
 - [ ] **Show rejected listings.** Link at the list's end; lists rejections newest first with Restore.
@@ -289,6 +290,7 @@ Next builds go in order of value to the buyer; each is one 0.1.0 increment.
 
 | Version | What changed |
 | --- | --- |
+| v8.15.0 | Open house view by day with a timed route through Fit homes from 90039 and Google Maps buttons; coordinates cached in data/geo.json |
 | v8.14.0 | Speed and cost: best-path results precomputed at build (browser recomputes only after an assumption changes); sheet polling only while visible, 30 s backing off to 5 min, checks a revision number first; scans research each fact once and refresh only price, status and open houses |
 | v8.13.1 | Table columns: Next open house, Price, then Listing with zip and stars beside the name; Stars column removed; financing menu right-aligned; `zip` field |
 | v8.13.0 | Two top-level views (All listings, Open house); secondary chips sit under All listings |
