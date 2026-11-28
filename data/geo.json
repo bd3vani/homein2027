@@ -251,6 +251,12 @@
   "q": "631 PIER AVE, SANTA MONICA, CA, 90405",
   "src": "US Census geocoder"
  },
+ "706-navy": {
+  "lat": 34.001801,
+  "lng": -118.473097,
+  "q": "706 NAVY ST, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
  "713-brown": {
   "lat": 34.204914,
   "lng": -118.326738,
