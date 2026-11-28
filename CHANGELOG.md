@@ -3,7 +3,7 @@
 Newest first. Full history is in PRD.md under "Version history".
 
 ## 8.17.0 (Nov 28, 2026)
-- Free GitHub Action writes `data/queue.json` every 3 hours: addresses to research and whether a refresh is due.
+- Free GitHub Action writes `data/queue.json` before each scan (7 AM, 11 AM, 5 PM, 9 PM Pacific): addresses to research and whether a refresh is due.
 - One lean scan prompt (`docs/scan-prompt.md`) reads the queue and stops at once when there is nothing to do.
 
 ## 8.16.1 (Nov 28, 2026)

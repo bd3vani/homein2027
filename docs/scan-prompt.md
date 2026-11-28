@@ -1,7 +1,7 @@
 # Listing check scan prompt (paste into ONE scheduled task)
 
-Schedule: every 3 hours, 8 AM–8 PM Pacific. Turn off the other scan task.
-A free GitHub Action writes `data/queue.json` every 3 hours; this prompt stops at once when it's empty.
+Schedule: 7 AM, 11 AM, 5 PM and 9 PM Pacific (cron `CRON_TZ=America/Los_Angeles 0 7,11,17,21 * * *`). Delete the weekly scan task; this one does the Thursday refresh. Anything else is on demand.
+A free GitHub Action writes `data/queue.json` 13 minutes before each run; this prompt stops at once when it's empty.
 
 ```
 Listing check scan. Do only what data/queue.json lists.

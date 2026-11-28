@@ -1,10 +1,11 @@
 name: Queue scan work
 
-# Free, no-AI. Every 3 hours: read the shared sheet and write data/queue.json,
+# Free, no-AI. Before each scheduled scan (7 AM, 11 AM, 5 PM, 9 PM Pacific): read the shared sheet and write data/queue.json,
 # the exact list of work that needs Claude. Scans read it first and stop when it's empty.
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    # 13 min before each scan. GitHub cron is UTC: these match Pacific Standard Time (until Mar 14, 2027).
+    - cron: "47 0,4,14,18 * * *"
   workflow_dispatch:
 
 permissions:
@@ -29,4 +30,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/queue.json
-          git diff --cached --quiet || { git commit -m "Update scan queue [skip ci]" && git push; }
+          git diff --cached --quiet && exit 0
+          git commit -m "Update scan queue [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 5; done; exit 1
