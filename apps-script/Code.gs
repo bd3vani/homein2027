@@ -66,10 +66,12 @@ function docs_(c) {
     .filter(d => d && d.key);
 }
 
-/** GET ?t=TOKEN → { ok, added:[], removed:[], stars:[] } */
+/** GET ?t=TOKEN → { ok, rev, added:[], removed:[], stars:[], votes:[] }; with &rev=1 → { ok, rev } only */
 function doGet(e) {
   if (!token_() || (e.parameter.t || '') !== token_()) return out_({ ok: false, error: 'bad token' });
-  const res = { ok: true };
+  const rev = Number(PropertiesService.getScriptProperties().getProperty('REV') || 0);
+  if (e.parameter.rev) return out_({ ok: true, rev: rev }); // cheap "anything new?" check
+  const res = { ok: true, rev: rev };
   Object.keys(COLLS).forEach(c => { res[c] = docs_(c); });
   return out_(res);
 }
@@ -97,6 +99,8 @@ function doPost(e) {
       sh.deleteRow(i + 2);
     }
     refreshStarred_();
+    const props = PropertiesService.getScriptProperties();
+    props.setProperty('REV', String(Number(props.getProperty('REV') || 0) + 1));
   } finally {
     lock.releaseLock();
   }

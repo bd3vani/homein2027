@@ -330,9 +330,8 @@ const SHEET_URL=%SHEET_URL%, SHEET_TOKEN=%SHEET_TOKEN%;
 function sheetDb(url,token){
   const subs={}, last={};
   const ch=(type,d)=>({type,doc:{data:()=>d}});
-  async function pull(){
-    const r=await fetch(url+"?t="+encodeURIComponent(token)); const j=await r.json();
-    if(!j.ok) throw new Error(j.error||"read failed");
+  let rev=null;
+  function apply(j){
     Object.keys(subs).forEach(c=>{
       const prev=last[c]||{}, cur={}; (j[c]||[]).forEach(d=>{ if(d&&d.key) cur[d.key]=d; });
       const changes=[];
@@ -342,9 +341,25 @@ function sheetDb(url,token){
       if(changes.length) subs[c].forEach(cb=>{ try{ cb({docChanges:()=>changes}); }catch(e){} });
     });
   }
+  // Cheap check first: the script returns only a revision number that bumps on every write.
+  // Returns true when something changed. An older script without rev returns everything; that still works.
+  async function pull(force){
+    const q=url+"?t="+encodeURIComponent(token);
+    if(!force&&rev!=null){
+      const j=await (await fetch(q+"&rev=1")).json();
+      if(!j.ok) throw new Error(j.error||"read failed");
+      if(j.rev==null){ apply(j); return true; }
+      if(j.rev===rev) return false;
+    }
+    const j=await (await fetch(q)).json();
+    if(!j.ok) throw new Error(j.error||"read failed");
+    const changed=rev==null||j.rev==null||j.rev!==rev;
+    rev=j.rev==null?0:j.rev; apply(j); return changed;
+  }
   async function post(b){
     const r=await fetch(url,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(Object.assign({token},b))});
     const j=await r.json(); if(!j.ok) throw new Error(j.error||"save failed");
+    if(api.nudge) api.nudge();
   }
   const api={
     doc(path){ const [c,k]=path.split("/"); return {
@@ -352,7 +367,18 @@ function sheetDb(url,token){
       delete:()=>post({op:"delete",coll:c,key:k}).then(()=>{ if(last[c]) delete last[c][k]; })
     }; },
     collection(c){ return {onSnapshot(cb){ (subs[c]=subs[c]||[]).push(cb); }}; },
-    start(){ const go=()=>pull().catch(()=>{}); go(); setInterval(go,30000); }
+    // Poll only while the tab is visible: 30 s after a change, doubling to 5 min when nothing changes.
+    // Coming back to the tab checks right away.
+    start(){
+      const MIN=30000, MAX=300000; let wait=MIN, t=null, busy=false;
+      const plan=()=>{ clearTimeout(t); if(!document.hidden) t=setTimeout(tick,wait); };
+      async function tick(force){ if(busy) return; busy=true; try{ const ch=await pull(force); wait=ch?MIN:Math.min(MAX,wait*2); }catch(e){ wait=Math.min(MAX,wait*2); } busy=false; plan(); }
+      api.nudge=()=>{ wait=MIN; plan(); };
+      const wake=()=>{ if(!document.hidden){ wait=MIN; tick(); } };
+      document.addEventListener("visibilitychange",()=>{ if(document.hidden) clearTimeout(t); else wake(); });
+      window.addEventListener("focus",wake);
+      tick(true);
+    }
   };
   return api;
 }

@@ -5,7 +5,7 @@ name: Build and encrypt page
 on:
   push:
     branches: [main]
-    paths: ["src/**", "data/**", "build.py", "scripts/encrypt.sh", ".staticrypt.json"]
+    paths: ["src/**", "data/**", "build.py", "scripts/encrypt.sh", "scripts/precompute.js", ".staticrypt.json"]
   workflow_dispatch:
 
 permissions:

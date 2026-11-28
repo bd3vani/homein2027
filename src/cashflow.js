@@ -2,6 +2,7 @@
 (function(){
 const CF=%CFDATA%;
 const AREA=%AREA%;
+const PRE=%CFPRE%; // best path per listing at default assumptions, computed at build time
 const trendOf=x=>(x.cf&&x.cf.cagr5!=null)?{cagr:x.cf.cagr5,src:x.cf.cagr_src||""}:(AREA[x.nbhd]||AREA._default||null);
 const $=s=>document.querySelector(s);
 
@@ -370,8 +371,10 @@ window.__cfOffer=key=>{
 // ---- hooks for the table and the drawer
 const BEST=new Map(); // key -> {delta,label}; cleared when inputs or votes change
 function rowX(key){ const x=CF.find(c=>c.key===key); if(!x) return null; const stars=window.__cfStars?window.__cfStars():new Map(), yes=window.__cfYes?window.__cfYes():new Map(); return Object.assign({},x,{stars:stars.get(key)||0,votes:yes.has(key)?yes.get(key):null}); }
+const isDefault=()=>POOL.size===0&&IN.every(r=>V[r[0]]===r[2]);
 window.__cfBest=key=>{
   if(BEST.has(key)) return BEST.get(key);
+  if(isDefault()&&Object.prototype.hasOwnProperty.call(PRE,key)){ BEST.set(key,PRE[key]); return PRE[key]; }
   const x=rowX(key); let b=null;
   if(x&&x.price&&!x.out&&trendOf(x)&&hasRent(x)){ const u=(((x.cf||{}).units||[]).filter(u=>u&&u.rent>0)).length; const t=screen(x,Math.max(1,u)).top[0]; if(t) b={delta:t.delta,label:`${t.path}, ${t.ln.label}`}; }
   BEST.set(key,b); return b;
