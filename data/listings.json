@@ -377,7 +377,6 @@
     "detail": "Remodeled; 2,400 sf on 7,198 sf lot, no ADU mentioned"
    },
    "note": "MLS PW26186224, listed Sep 17 at $1,999,000 and cut to $1,899,000 on Oct 13. About 69 DOM. homes.com also shows a For Rent entry ($7,950/mo, Oct 16), so the owner may be dual-listing. No open houses listed.",
-   "new": true,
    "sf": 2400,
    "lot_sf": 7198,
    "cf": {
@@ -939,7 +938,6 @@
     "detail": "Renovated, 6,107 sf lot with pool; little ADU room"
    },
    "note": "Listed Nov 24, 2026 (MLS 26109649, Coldwell Banker). Sold Aug 2024 for $1.4M. No open house yet. Active Nov 28, 2026 (homes.com Burbank pool page, Nov 28, 2026).",
-   "new": true,
    "sf": 1893,
    "lot_sf": 6107,
    "cf": {
@@ -1095,7 +1093,6 @@
     "detail": "27,476 sf lot may allow an ADU; layout/slope unknown"
    },
    "note": "29 days on Zillow. Property page not opened (fetch limits). Active Nov 28, 2026 (homes.com Burbank pool page, Nov 28, 2026).",
-   "new": true,
    "sf": 3214,
    "lot_sf": 27476,
    "cf": {
@@ -1251,7 +1248,6 @@
     "detail": "Small 1,493 sf house; lot size unknown"
    },
    "note": "42 days on Zillow. Property page not opened. Active Nov 28, 2026 (homes.com Burbank pool page, Nov 28, 2026).",
-   "new": true,
    "sf": 1493,
    "cf": {
     "units": [
@@ -2593,7 +2589,6 @@
     "detail": "Not checked yet"
    },
    "note": "homes.com shows a $200K price drop; the Redfin cache still shows $2,199,000. Baths: 4 on homes.com and Zillow, 3 on Redfin. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 3440,
    "cf": {
     "units": [
@@ -2747,7 +2742,6 @@
     "detail": "Not checked yet"
    },
    "note": "69 days on Zillow at $2.7M; the Redfin cache shows $2,990,000, so it was reduced. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 3192,
    "lot_sf": 14377,
    "cf": {
@@ -2886,7 +2880,6 @@
     "detail": "Lot size unknown"
    },
    "note": "35 days on Zillow. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 1752,
    "cf": {
     "units": [
@@ -3032,7 +3025,6 @@
     "detail": "Not checked yet"
    },
    "note": "$196K price drop (homes.com); 127 days on Zillow. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 2137,
    "cf": {
     "units": [
@@ -3315,7 +3307,6 @@
     "detail": "Not checked yet"
    },
    "note": "Price cut $100,000 on Nov 21, 2026 (Zillow). Active Nov 28, 2026 (homes.com La Crescenta pool page, Nov 28, 2026).",
-   "new": true,
    "sf": 2872,
    "lot_sf": 9244,
    "cf": {
@@ -3461,7 +3452,6 @@
     }
    ],
    "note": "Zillow uses the 'Glendale, CA 91214' address; homes.com says La Crescenta. Active Nov 28, 2026 (homes.com La Crescenta pool page, Nov 28, 2026).",
-   "new": true,
    "sf": 1600,
    "cf": {
     "units": [
@@ -3591,7 +3581,6 @@
     "detail": "Not checked yet"
    },
    "note": "$100K price drop; 100 days on Zillow. Active Nov 28, 2026 (homes.com La Crescenta pool page, Nov 28, 2026).",
-   "new": true,
    "sf": 2130,
    "cf": {
     "units": [
@@ -4427,7 +4416,6 @@
     "detail": "0.38-acre lot with rear alley; listing mentions a possible second dwelling, subject to city approval"
    },
    "note": "Listed Nov 19, 2026 (MLS P1-29639, eXp). 1924 Wallace Neff Spanish Revival in the North Pasadena Heights Landmark District (design limits). It last housed a preschool (closed 2026), so confirm residential use and condition. Only 1 full bath. Trust sale; cash or cash to new loan. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 3887,
    "lot_sf": 16552,
    "cf": {
@@ -4533,7 +4521,6 @@
     "detail": "Updated ranch; no ADU mentioned"
    },
    "note": "MLS 26102157, 1948 ranch in Hastings Ranch, 14 days on market. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 2639,
    "lot_sf": 13716,
    "cf": {
@@ -4681,7 +4668,6 @@
     "detail": "Small house on an about 8,500 sf lot; ADU room not confirmed"
    },
    "note": "Price per the homes.com pool search ($50K drop, 'New Price!'). Last sold Mar 2023 for $1,480,000 (Nourmand). I could not open its own listing page. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 1594,
    "lot_sf": 8500,
    "cf": {
@@ -4955,7 +4941,6 @@
     "detail": "Small 1,519 sf house; lot size unknown"
    },
    "note": "Two homes.com pages disagree on price: $1,825,000 vs $1,849,000. Hancock Park-adjacent (90036). Confirm price and status on the listing itself. Active Nov 28, 2026 (homes.com Hancock Park pool page ($1,825,000; shows a $30K price increase), Nov 28, 2026).",
-   "new": true,
    "sf": 1519,
    "cf": {
     "units": [
@@ -5903,7 +5888,6 @@
     "detail": "No ADU mentioned"
    },
    "note": "MLS area is 'Cheviot Hills/Rancho Park (C08)'. Listed Mar 18, 2026, about 253 days on market. History shows $2,250,000 in May, and no record yet of the cut to $1,950,000. No open house.",
-   "new": true,
    "sf": 1918,
    "lot_sf": 6987,
    "cf": {
@@ -6051,7 +6035,6 @@
     "detail": "Small house on a 9,358 sf lot; plans for a ~3,914 sf home plus a 469 sf ADU are in City review"
    },
    "note": "Listed Jul 10 at $2,595,000 and cut to $2,445,000 on Aug 13; 138 days on market. Marketed as a development or owner-build opportunity. No open house.",
-   "new": true,
    "sf": 1678,
    "lot_sf": 9358,
    "fixer": true,
@@ -6184,7 +6167,6 @@
     "detail": "Listed as a fixer, sold as-is"
    },
    "note": "Listed Oct 12. Status went to 'Accepting Backup Offers' on Oct 26, then back to Active Nov 5. Confirm status with the agent. The only open house was Nov 8 (past).",
-   "new": true,
    "sf": 2604,
    "lot_sf": 7151,
    "fixer": true,
@@ -6511,7 +6493,6 @@
     "detail": "1,790 sf house; lot size unknown"
    },
    "note": "52 days on Zillow. Active Nov 28, 2026 (homes.com La Cañada Flintridge open houses, Nov 28, 2026).",
-   "new": true,
    "sf": 1790,
    "cf": {
     "units": [
@@ -6672,7 +6653,6 @@
     "detail": "0.42 ac lot may allow an ADU; slope unknown"
    },
    "note": "Seen Nov 26, 2026 on Redfin only, which may be a cached page. Not on Zillow's LCF pool page 1 (two cards did not load). Confirm it is still active. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 2265,
    "lot_sf": 18295,
    "cf": {
@@ -6803,7 +6783,6 @@
     "detail": "1,975 sf house on a nearly 11,000 sf flat lot; room for an ADU or addition"
    },
    "note": "Fronts Foothill Blvd, a busy arterial; check traffic noise. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 1975,
    "lot_sf": 11000,
    "cf": {
@@ -7238,7 +7217,6 @@
     }
    ],
    "note": "Listed Aug 31 at $2,495,000. Weichert says it was cut on Sep 23; Compass dates the cut Oct 30. Weichert and the Compass search page show the Nov 29 open house, but the Compass detail page does not. Weichert says to confirm with the agent. Active Nov 28, 2026 (homes.com Mar Vista pool page ($245K drop shown), Nov 28, 2026).",
-   "new": true,
    "sf": 1672,
    "lot_sf": 5022,
    "cf": {
@@ -7378,7 +7356,6 @@
     "detail": "Condition listed as Fixer; small house on a 10k sf lot; listing cites ADU potential"
    },
    "note": "Listed Aug 23. Description notes a $245k price adjustment around Nov 8–9. Price is at the $2.75M ceiling. No open house. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 1514,
    "lot_sf": 10017,
    "fixer": true,
@@ -7519,7 +7496,6 @@
     "detail": "Service kitchen with 'ADU potential' only"
    },
    "note": "Listed Sep 18 at $2,700,000. The Compass search page shows $2,599,000, but the detail page still shows $2.7M (last updated Oct 15). Don Swiers architectural home. The only open house was Oct 18 (past). Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 2614,
    "lot_sf": 6752,
    "cf": {
@@ -7659,7 +7635,6 @@
     "detail": "Offered as-is by a motivated seller; listing cites potential ADU addition"
    },
    "note": "Listed Aug 14 at $1,700,000 and cut to $1,580,000 on Nov 3. MLS area is 'Palms - Mar Vista (C13)'. The block has many apartment buildings. No open house. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 2247,
    "lot_sf": 7561,
    "fixer": true,
@@ -7916,7 +7891,6 @@
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
    "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). MULTI-UNIT, not single-family. MLS CLW-C122196 (Coldwell Banker shows MLS CL26837951 at $2,995,000). Price cut from $2,995,000 to $2,895,000 on Nov 6, 2026. 176 DOM, so listed about early June 2026 (exact date not stated). Page updated Nov 20, 2026. The seller may carry a 1st trust deed. Prevu shows 'no longer on the market', which conflicts. Crown Coastal (updated Nov 20) shows Active. No open houses listed ('Book Visit' only). No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 2850,
    "lot_sf": 5496,
    "cf": {
@@ -8154,7 +8128,6 @@
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
    "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). TIC, NOT fee-simple single-family. Relisted as MLS CL26989727, added Sep 17, 2026, at $2,625,000 (homefront, updated Nov 26, 2026 5:08 PM). Prior MLS 26669881 listed Mar 27, 2026 at $2,995,000 by Compass. Offered furnished if wanted. No open houses listed. No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "hoa": {
     "result": "fail",
     "detail": "TIC with a $527/mo HOA (homefront, Nov 26, 2026); you don't want HOA listings"
@@ -8267,7 +8240,6 @@
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
    "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). Over $2.75M budget. Current MLS 26103760, listed Oct 22, 2026 at $3,996,000. History: MLS 26664905 listed Mar 16, 2026 at $3,395,000, withdrawn Apr 9, expired May 1, and shown Active again Jul 21, 2026 (Prevu). MLS 26691751 listed Apr 2026 at $4,395,000. Weichert's title shows $4,196,000, which may be a stale price. Sold Jun 22, 2018 for $3,400,000. Includes the 702 Navy lot. No open houses listed for Nov 26–Dec 6. No open house listed Nov 26–Dec 6. Price $3,996,000 → $4,196,000 (homes.com Santa Monica open houses, Nov 28, 2026). Active Nov 28, 2026 (homes.com Santa Monica open houses, Nov 28, 2026).",
-   "new": true,
    "sf": 2301,
    "lot_sf": 5554,
    "cf": {
@@ -8399,7 +8371,6 @@
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
    "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). MULTI-UNIT, not single-family. MLS SR26068002, added Mar 30, 2026 (homefront, updated Nov 26, 2026 5:16 PM). Current price $1,599,000 (MLSListings shows 241 DOM). An early IDX page showed $2,100,000, which suggests a large cut. Sale is subject to court confirmation, so overbid and court timing apply. Prevu says 'no longer on the market', which conflicts. Public record calls it a duplex, but the listing says 4 units. No open houses listed. No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 2369,
    "lot_sf": 6006,
    "cf": {
@@ -8668,7 +8639,6 @@
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
    "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). Active per Zillow: listed Nov 16, 2026 at $2,100,000 (MLS 226005321, Century 21 Masters). No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 1434,
    "lot_sf": 6534,
    "cf": {
@@ -8812,7 +8782,6 @@
     "detail": "City of LA (Venice 90291): primary residence only, registration required, 120-day yearly cap; rent-stabilized units are not eligible (LA City Planning Home-Sharing fact sheet, opened Nov 26, 2026)"
    },
    "note": "Added by you Nov 25, 2026 (zip 90291, outside your search areas; your \"805 Crest\" entry is the same address). Redfin shows For sale at $2,250,000, listed Sep 10, 2026 (MLS 26863211, Compass), but that page was last updated Sep 18, so confirm it is still active. Rear unit is tenant-occupied. No open house listed. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
-   "new": true,
    "sf": 808,
    "lot_sf": 4200,
    "cf": {
@@ -8922,6 +8891,503 @@
     "as_of": "2026-11-27"
    },
    "zip": "90291"
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "North Hollywood / Toluca Lake",
+   "address": "5107 Ledge Ave",
+   "price": 2495000,
+   "url": "https://www.homes.com/property/5107-ledge-ave-north-hollywood-ca/45lk8dpqxjk8d/",
+   "zip": "91601",
+   "size": "4 bd / 4 ba, 2,600 sf, 6,866 sf lot, built 1939, single-family, no HOA",
+   "sf": 2600,
+   "lot_sf": 6866,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground, private, heated pool and in-ground spa (homes.com)"
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Lot listed as 'Flats' (homes.com)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "2,600 sf on 6,866 sf lot, remodeled ('Turnkey'); no ADU or guest house stated"
+   },
+   "open_houses": [
+    {
+     "sort": 2813,
+     "label": "Sat Nov 28, 1–4 PM"
+    },
+    {
+     "sort": 2913,
+     "label": "Sun Nov 29, 1–4 PM"
+    }
+   ],
+   "note": "Listed Nov 23, 2026 (MLS 26109569, Compass). Source: homes.com listing page, Nov 28, 2026."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "North Hollywood / Toluca Lake",
+   "address": "6729 Radford Ave",
+   "price": 1599000,
+   "url": "https://www.homes.com/property/6729-radford-ave-north-hollywood-ca/x8nmxqwdrx4kw/",
+   "zip": "91606",
+   "size": "4 bd / 6 ba, 2,369 sf, 8,016 sf lot, built 2018, single-family, no HOA",
+   "sf": 2369,
+   "lot_sf": 8016,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground, heated pool (homes.com)"
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Not flagged"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Listing says the rec room 'offers potential for conversion into an ADU', subject to city approvals (homes.com)"
+   },
+   "open_houses": [
+    {
+     "sort": 2812,
+     "label": "Sat Nov 28, 12–3 PM"
+    },
+    {
+     "sort": 2913,
+     "label": "Sun Nov 29, 1–4 PM"
+    }
+   ],
+   "note": "Listed Oct 4, 2026 at $1,649,000; cut to $1,599,000 Nov 11 (MLS 26875249, Beverly & Company). Source: homes.com listing page, Nov 28, 2026."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "Studio City",
+   "address": "4139 Wilkinson Ave",
+   "price": 2350000,
+   "url": "https://www.homes.com/property/4139-wilkinson-ave-studio-city-ca/h5jqdpg11js51/",
+   "zip": "91604",
+   "size": "3 bd / 3.5 ba, 2,272 sf, 6,252 sf lot, built 1939, single-family, no HOA; plus permitted detached ADU",
+   "sf": 2272,
+   "lot_sf": 6252,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground, private pool (homes.com)"
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Lot listed as 'Flats' (homes.com)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Already has a newly built, permitted detached ADU and converted garage; little room left"
+   },
+   "open_houses": [
+    {
+     "sort": 2813,
+     "label": "Sat Nov 28, 1–4 PM"
+    },
+    {
+     "sort": 2913,
+     "label": "Sun Nov 29, 1–4 PM"
+    }
+   ],
+   "note": "Listed Nov 13, 2026 (MLS 26108119, Sotheby's); price history also shows Sep 20 at the same price. Source: homes.com listing page, Nov 28, 2026."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "Studio City",
+   "address": "3830 Buena Park Dr",
+   "price": 2295000,
+   "url": "https://www.homes.com/property/3830-buena-park-dr-studio-city-ca/jytkfq60w0knm/",
+   "zip": "91604",
+   "size": "3 bd / 3 ba, 2,258 sf, 5,357 sf lot, built 1961, single-family, no HOA",
+   "sf": 2258,
+   "lot_sf": 5357,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground, private pool and spa (homes.com)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing calls it a 'hillside neighborhood' (homes.com)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "2,258 sf on a 5,357 sf hillside lot; no ADU or fixer angle stated"
+   },
+   "open_houses": [
+    {
+     "sort": 2913,
+     "label": "Sun Nov 29, 1–4 PM"
+    },
+    {
+     "sort": 10613,
+     "label": "Sun Dec 6, 1–4 PM"
+    }
+   ],
+   "note": "Listed Nov 25, 2026 (MLS AR26249713, Keller Williams). Sold Apr 27, 2026 for $1,600,000. Source: homes.com listing page, Nov 28, 2026."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Assigned elementary listed as Carpenter (homes.com); rating not checked yet"
+   },
+   "neighborhood": "Studio City",
+   "address": "11400 Laurelcrest Dr",
+   "price": 2499000,
+   "url": "https://www.homes.com/property/11400-laurelcrest-dr-studio-city-ca/yg0kk812hblnb/",
+   "zip": "91604",
+   "size": "4 bd / 3 ba, 2,762 sf, 41,801 sf lot (0.96 ac), built 1938, single-family Spanish, no HOA (fixer, probate)",
+   "sf": 2762,
+   "lot_sf": 41801,
+   "fixer": true,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground, private pool (homes.com)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing cites 'the hills of Studio City' and surrounding hillside (homes.com)"
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Marketed as a fixer, sold as-is, 'an extraordinary development opportunity' on 0.96 acre; buyer to verify zoning (homes.com)"
+   },
+   "note": "Probate sale. Listed Oct 21, 2026 (MLS SR26225208, The Agency). No open house listed. Source: homes.com listing page, Nov 28, 2026."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "Glendale",
+   "address": "640 Bohlig Rd",
+   "price": 2199000,
+   "url": "https://www.homes.com/glendale-ca/pool",
+   "zip": "91207",
+   "size": "3 bd / 2 ba, 2,267 sf; lot not captured",
+   "sf": 2267,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com Glendale pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2812,
+     "label": "Sat Nov 28, 12–3 PM"
+    }
+   ],
+   "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "Glendale",
+   "address": "404 E Randolph St",
+   "price": 2499000,
+   "url": "https://www.homes.com/glendale-ca/pool",
+   "zip": "91207",
+   "size": "6 bd / 5 ba, 3,250 sf; lot not captured",
+   "sf": 3250,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com Glendale pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2811,
+     "label": "Sat Nov 28, 11 AM–2 PM"
+    }
+   ],
+   "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "La Cañada Flintridge",
+   "address": "1356 Journeys End Dr",
+   "price": 2619000,
+   "url": "https://homes.com/la-canada-flintridge-ca/pool",
+   "zip": "91011",
+   "size": "4 bd / 3 ba, 2,485 sf; lot not captured",
+   "sf": 2485,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2914,
+     "label": "Sun Nov 29, 2–4 PM"
+    }
+   ],
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "La Cañada Flintridge",
+   "address": "4805 Alta Canyada Rd",
+   "price": 2199000,
+   "url": "https://homes.com/la-canada-flintridge-ca/pool",
+   "zip": "91011",
+   "size": "3 bd / 3 ba, 2,685 sf; lot not captured",
+   "sf": 2685,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2912,
+     "label": "Sun Nov 29, 12–3 PM"
+    }
+   ],
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "La Cañada Flintridge",
+   "address": "5368 Ocean View Blvd",
+   "price": 2625000,
+   "url": "https://homes.com/la-canada-flintridge-ca/pool",
+   "zip": "91011",
+   "size": "4 bd / 2.5 ba, 2,515 sf; lot not captured",
+   "sf": 2515,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2911,
+     "label": "Sun Nov 29, 11 AM–2 PM"
+    }
+   ],
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "La Cañada Flintridge",
+   "address": "5373 Ocean View Blvd",
+   "price": 2195000,
+   "url": "https://homes.com/la-canada-flintridge-ca/pool",
+   "zip": "91011",
+   "size": "3 bd / 3.5 ba, 1,914 sf; lot not captured",
+   "sf": 1914,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2914,
+     "label": "Sun Nov 29, 2–4 PM"
+    }
+   ],
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "La Cañada Flintridge",
+   "address": "387 Santa Inez Way",
+   "price": 2295000,
+   "url": "https://homes.com/la-canada-flintridge-ca/pool",
+   "zip": "91011",
+   "size": "4 bd / 3 ba, 2,280 sf; lot not captured",
+   "sf": 2280,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2914,
+     "label": "Sun Nov 29, 2–5 PM"
+    }
+   ],
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+  },
+  {
+   "new": true,
+   "grocery": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "neighborhood": "La Crescenta",
+   "address": "5519 Terrace Dr",
+   "price": 1558000,
+   "url": "https://homes.com/la-canada-flintridge-ca/pool",
+   "zip": "91214",
+   "size": "3 bd / 2 ba, 2,118 sf; lot not captured",
+   "sf": 2118,
+   "pool": {
+    "result": "check",
+    "detail": "Shown under homes.com pool search; in-ground pool not confirmed (homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read)"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lot not captured; ADU room not checked yet"
+   },
+   "open_houses": [
+    {
+     "sort": 2914,
+     "label": "Sun Nov 29, 2–4 PM"
+    }
+   ],
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   }
  ],
  "voters": [
