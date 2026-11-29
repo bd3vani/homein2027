@@ -66,5 +66,6 @@
   "route_only": "Fit",
   "start": "first open window"
  },
- "grocery": "Filter: a full grocery (OpenStreetMap shop=supermarket) within a 1-mile walk (straight line x 1.25). Looked up once at build when a listing has coordinates, kept in data/grocery.json. A manual \"grocery\" field on a listing wins. Drawer links to Google Maps to confirm."
+ "grocery": "Filter: a full grocery (OpenStreetMap shop=supermarket) within a 1.2-mile walk (raised from 1 mile Nov 29, 2026) (straight line x 1.25). Looked up once at build when a listing has coordinates, kept in data/grocery.json. A manual \"grocery\" field on a listing wins. Drawer links to Google Maps to confirm.",
+ "grocery_max_walk_mi": 1.2
 }

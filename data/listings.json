@@ -568,7 +568,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "zip": "91504"
+   "zip": "91504",
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 1.4 mi walk (limit 1.2)"
   },
   {
    "neighborhood": "Burbank",
@@ -658,7 +659,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "zip": "91501"
+   "zip": "91501",
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 1.5 mi walk (limit 1.2)"
   },
   {
    "neighborhood": "Burbank",
@@ -1229,7 +1231,8 @@
     "rent_as_of": "2026-11-27"
    },
    "zip": "91208",
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
+   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 2.0 mi walk (limit 1.2)"
   },
   {
    "neighborhood": "Glendale",
@@ -1479,7 +1482,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 2.4 mi walk (limit 1.2)"
   },
   {
    "neighborhood": "Glendale",
@@ -1552,7 +1556,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3–4 bd / 3+ ba, 2,350–3,200 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 1.9 mi walk (limit 1.2)"
   },
   {
    "neighborhood": "Glendale",
@@ -2095,7 +2100,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2.5–3 ba, ~2,250 sf, La Cañada Flintridge; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 1.7 mi walk (limit 1.2)"
   },
   {
    "neighborhood": "La Cañada Flintridge",
@@ -3687,7 +3693,8 @@
      "label": "Sun Nov 29, 2–4 PM"
     }
    ],
-   "zip": "91011"
+   "zip": "91011",
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 1.6 mi walk (limit 1.2)"
   },
   {
    "neighborhood": "La Cañada Flintridge",
@@ -5623,7 +5630,8 @@
      "label": "Sun Nov 29, 2–4 PM"
     }
    ],
-   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed.",
+   "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 1.4 mi walk (limit 1.2)"
   }
  ],
  "voters": [
