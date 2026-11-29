@@ -91,6 +91,25 @@ def _mi(a,b):
     r=math.pi/180; dl=(b[0]-a[0])*r; dg=(b[1]-a[1])*r
     h=math.sin(dl/2)**2+math.cos(a[0]*r)*math.cos(b[0]*r)*math.sin(dg/2)**2
     return 2*3958.8*math.asin(math.sqrt(h))
+_MK=[]
+def _markets():
+    """All supermarkets in one box around every listing: one Overpass request per build, not one per listing."""
+    if _MK: return _MK[0]
+    pts=[v for k,v in GEO.items() if isinstance(v,dict) and "lat" in v]
+    if not pts: return None
+    S=min(p["lat"] for p in pts)-.04; N=max(p["lat"] for p in pts)+.04; W=min(p["lng"] for p in pts)-.05; E_=max(p["lng"] for p in pts)+.05
+    q=f'[out:json][timeout:90];(node["shop"="supermarket"]({S},{W},{N},{E_});way["shop"="supermarket"]({S},{W},{N},{E_}););out center tags;'
+    import time; err=""
+    for ep in ("https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter","https://overpass-api.de/api/interpreter"):
+        try:
+            req=urllib.request.Request(ep,data=urllib.parse.urlencode({"data":q}).encode(),headers={"User-Agent":"listing-check (github.com/bd3vani/homein2027)"})
+            with urllib.request.urlopen(req,timeout=120) as r: els=json.load(r).get("elements",[])
+            print(f"NOTE grocery: {len(els)} supermarkets loaded from OpenStreetMap")
+            _MK.append(els); return els
+        except Exception as ex:
+            err=str(ex)[:80]; time.sleep(5)
+    print("NOTE grocery lookup failed; using cached results only:",err)
+    _MK.append(None); return None
 def grocery(addr,area,x):
     """(result, detail) from the cache, else one OpenStreetMap lookup; None when no coordinates or no network."""
     global _GRO_NEW
@@ -98,22 +117,8 @@ def grocery(addr,area,x):
     if k in GRO: return GRO[k]["result"],GRO[k]["detail"]
     g=geo(addr,area,x)
     if not g or not _GEO_NET[0]: return None
-    q=f'[out:json][timeout:25];(node["shop"="supermarket"](around:2400,{g["lat"]},{g["lng"]});way["shop"="supermarket"](around:2400,{g["lat"]},{g["lng"]}););out center tags;'
-    import time
-    els=None
-    for ep in ("https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter","https://overpass-api.de/api/interpreter"):
-        time.sleep(1.5)  # be polite to the free Overpass servers
-        try:
-            req=urllib.request.Request(ep,data=urllib.parse.urlencode({"data":q}).encode(),headers={"User-Agent":"listing-check (github.com/bd3vani/homein2027)"})
-            with urllib.request.urlopen(req,timeout=40) as r: els=json.load(r).get("elements",[])
-            break
-        except Exception as e:
-            err=str(e)[:80]
-    if els is None:
-        _GRO_FAILS[0]+=1
-        print("NOTE grocery lookup failed for",addr,err)
-        if _GRO_FAILS[0]>=3: _GEO_NET[0]=False; print("NOTE grocery: 3 failures, using cached results only this build")
-        return None
+    els=_markets()
+    if els is None: return None
     best=None
     for el in els:
         c=(el.get("lat"),el.get("lon")) if "lat" in el else ((el.get("center") or {}).get("lat"),(el.get("center") or {}).get("lon"))
