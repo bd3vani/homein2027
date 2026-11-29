@@ -84,7 +84,7 @@ def _origin():
 _GROF="data/grocery.json"
 try: GRO=json.load(open(_GROF))
 except Exception: GRO={}
-_GRO_NEW=False
+_GRO_NEW=False; _GRO_FAILS=[0]
 WALK=1.25
 def _mi(a,b):
     import math
@@ -99,12 +99,21 @@ def grocery(addr,area,x):
     g=geo(addr,area,x)
     if not g or not _GEO_NET[0]: return None
     q=f'[out:json][timeout:25];(node["shop"="supermarket"](around:2400,{g["lat"]},{g["lng"]});way["shop"="supermarket"](around:2400,{g["lat"]},{g["lng"]}););out center tags;'
-    import time; time.sleep(1.5)  # be polite to the free Overpass server
-    try:
-        req=urllib.request.Request("https://overpass-api.de/api/interpreter",data=urllib.parse.urlencode({"data":q}).encode(),headers={"User-Agent":"listing-check (github.com/bd3vani/homein2027)"})
-        with urllib.request.urlopen(req,timeout=40) as r: els=json.load(r).get("elements",[])
-    except Exception as e:
-        print("NOTE grocery lookup failed; using cached results only:",str(e)[:80]); _GEO_NET[0]=False; return None
+    import time
+    els=None
+    for ep in ("https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter","https://overpass-api.de/api/interpreter"):
+        time.sleep(1.5)  # be polite to the free Overpass servers
+        try:
+            req=urllib.request.Request(ep,data=urllib.parse.urlencode({"data":q}).encode(),headers={"User-Agent":"listing-check (github.com/bd3vani/homein2027)"})
+            with urllib.request.urlopen(req,timeout=40) as r: els=json.load(r).get("elements",[])
+            break
+        except Exception as e:
+            err=str(e)[:80]
+    if els is None:
+        _GRO_FAILS[0]+=1
+        print("NOTE grocery lookup failed for",addr,err)
+        if _GRO_FAILS[0]>=3: _GEO_NET[0]=False; print("NOTE grocery: 3 failures, using cached results only this build")
+        return None
     best=None
     for el in els:
         c=(el.get("lat"),el.get("lon")) if "lat" in el else ((el.get("center") or {}).get("lat"),(el.get("center") or {}).get("lon"))
