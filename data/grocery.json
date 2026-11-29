@@ -1,0 +1,14 @@
+{
+ "1221-lima": {
+  "detail": "Smart & Final, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Smart & Final",
+  "result": "pass",
+  "walk_mi": 0.35
+ },
+ "329-niagara": {
+  "detail": "Whole Foods Market, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Whole Foods Market",
+  "result": "pass",
+  "walk_mi": 0.56
+ }
+}
