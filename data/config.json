@@ -47,7 +47,8 @@
   "pool",
   "terrain",
   "school",
-  "cf"
+  "cf",
+  "grocery"
  ],
  "refresh_each_scan": [
   "price",
@@ -65,5 +66,5 @@
   "route_only": "Fit",
   "start": "first open window"
  },
- "grocery": "Not researched. Each listing links to a Google Maps grocery search (8.18.0)."
+ "grocery": "Filter: a full grocery (OpenStreetMap shop=supermarket) within a 1-mile walk (straight line x 1.25). Looked up once at build when a listing has coordinates, kept in data/grocery.json. A manual \"grocery\" field on a listing wins. Drawer links to Google Maps to confirm."
 }

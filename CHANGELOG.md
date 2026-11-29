@@ -2,6 +2,10 @@
 
 Newest first. Full history is in PRD.md under "Version history".
 
+## 8.19.0 (Nov 28, 2026)
+- Grocery is a filter again: full grocery within a 1-mile walk, from OpenStreetMap, looked up once per listing and kept in `data/grocery.json`.
+- The Google Maps grocery link stays in each drawer for a quick check.
+
 ## 8.18.0 (Nov 28, 2026)
 - Removed the suggested value: fair value, break-even, ceiling, offer range and verdict box. Sold comps are no longer gathered.
 - Grocery is no longer a filter or researched; each listing links to a Google Maps grocery search.
