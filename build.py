@@ -86,6 +86,7 @@ try: GRO=json.load(open(_GROF))
 except Exception: GRO={}
 _GRO_NEW=False; _GRO_FAILS=[0]
 WALK=1.25
+GRO_MAX=json.load(open("data/config.json")).get("grocery_max_walk_mi",1.2)
 def _mi(a,b):
     import math
     r=math.pi/180; dl=(b[0]-a[0])*r; dg=(b[1]-a[1])*r
@@ -114,7 +115,13 @@ def grocery(addr,area,x):
     """(result, detail) from the cache, else one OpenStreetMap lookup; None when no coordinates or no network."""
     global _GRO_NEW
     k=key(addr)
-    if k in GRO: return GRO[k]["result"],GRO[k]["detail"]
+    if k in GRO:
+        c=GRO[k]
+        if c.get("walk_mi") is not None:  # re-grade the cached distance against today's limit
+            src=c["detail"][c["detail"].rfind("(OpenStreetMap"):]
+            ok=c["walk_mi"]<=GRO_MAX
+            return ("pass",f'{c["name"]}, about {c["walk_mi"]:.1f} mi walk {src}') if ok else ("fail",f'Nearest full grocery is {c["name"]}, about {c["walk_mi"]:.1f} mi walk {src}')
+        return c["result"],c["detail"]
     g=geo(addr,area,x)
     if not g or not _GEO_NET[0]: return None
     els=_markets()
@@ -127,7 +134,7 @@ def grocery(addr,area,x):
         name=(el.get("tags") or {}).get("name") or "Unnamed supermarket"
         if best is None or d<best[0]: best=(d,name)
     today=datetime.now().strftime("%b %-d, %Y")
-    if best and best[0]<=1.0: res=("pass",f"{best[1]}, about {best[0]:.1f} mi walk (OpenStreetMap, {today})")
+    if best and best[0]<=GRO_MAX: res=("pass",f"{best[1]}, about {best[0]:.1f} mi walk (OpenStreetMap, {today})")
     elif best: res=("fail",f"Nearest full grocery is {best[1]}, about {best[0]:.1f} mi walk (OpenStreetMap, {today})")
     else: res=("fail",f"No full grocery within about 1.9 mi walk (OpenStreetMap, {today})")
     GRO[k]={"result":res[0],"detail":res[1],"name":best[1] if best else None,"walk_mi":round(best[0],2) if best else None}; _GRO_NEW=True
@@ -164,7 +171,7 @@ def rows(price,x):
      ("3+ bed, 2+ bath","pass",size),
      ("2,400+ sf or 7,000+ sf lot",*office(x)),
      ("Pool: full in-ground, or room for 18×20 with access",*x.get("pool",("pass","In-ground pool stated in listing"))),
-     ("Full grocery within a 1-mile walk",*(x.get("grocery") or grocery(x["_addr"],x["_area"],x) or ("check","Not checked yet: no map location yet"))),
+     ("Full grocery within a 1.2-mile walk",*(x.get("grocery") or grocery(x["_addr"],x["_area"],x) or ("check","Not checked yet: no map location yet"))),
      ("Highly rated elementary within 2 mi",*x.get("school",("check","Not checked yet"))),
      ("Not a steep hillside",*x.get("terrain",("pass","Not flagged"))),
     ]+([("No HOA",*x["hoa"])] if x.get("hoa") else [])

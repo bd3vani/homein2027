@@ -2,6 +2,10 @@
 
 Newest first. Full history is in PRD.md under "Version history".
 
+## 8.19.1 (Nov 29, 2026)
+- Grocery limit raised to a 1.2-mile walk.
+- 8 listings over 1.2 miles dropped.
+
 ## 8.19.0 (Nov 28, 2026)
 - Grocery is a filter again: full grocery within a 1-mile walk, from OpenStreetMap, looked up once per listing and kept in `data/grocery.json`.
 - The Google Maps grocery link stays in each drawer for a quick check.
