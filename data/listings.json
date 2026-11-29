@@ -12,67 +12,6 @@
     "result": "pass",
     "detail": "In-ground pool stated in listing (Nov 21 scan; not re-confirmed Nov 26)"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "4149 Mammoth Ave, Sherman Oaks 91423",
-      "price": 3025000,
-      "date": "2026-05-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3158,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4525 Greenbush Ave, Sherman Oaks 91423",
-      "price": 2765000,
-      "date": "2026-03-24",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3258,
-      "src": "Redfin"
-     },
-     {
-      "addr": "13905 Valley Vista Blvd, Sherman Oaks 91423",
-      "price": 2385000,
-      "date": "2026-06-30",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2023,
-      "src": "Redfin"
-     },
-     {
-      "addr": "13546 Sarah St, Sherman Oaks 91423",
-      "price": 1375000,
-      "date": "2026-06-11",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2381,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4172 Nagle Ave, Sherman Oaks 91423",
-      "price": 2050000,
-      "date": "2026-05-28",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2219,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4621 Allott Ave, Sherman Oaks 91423",
-      "price": 1915000,
-      "date": "2026-05-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 1990,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Sherman Oaks zips; distance not measured. Subject size not found, so fair value uses median sold price.",
-    "as_of": "2026-11-27"
-   },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
   {
@@ -133,67 +72,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 4+ ba, ~3,150 sf, Sherman Oaks; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "4149 Mammoth Ave, Sherman Oaks 91423",
-      "price": 3025000,
-      "date": "2026-05-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3158,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4616 Ventura Canyon Ave, Sherman Oaks 91423",
-      "price": 2500000,
-      "date": "2026-05-18",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3085,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4525 Greenbush Ave, Sherman Oaks 91423",
-      "price": 2765000,
-      "date": "2026-03-24",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3258,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4134 Murietta Ave, Sherman Oaks 91423",
-      "price": 2547500,
-      "date": "2026-10-13",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3012,
-      "src": "Trulia"
-     },
-     {
-      "addr": "5914 Colbath Ave, Van Nuys 91401",
-      "price": 1400000,
-      "date": "2026-08-26",
-      "beds": 4,
-      "baths": 5,
-      "sf": 2938,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "14593 Deervale Pl, Sherman Oaks 91403",
-      "price": 2995000,
-      "date": "2026-04-15",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3463,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Sherman Oaks zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
@@ -287,67 +165,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "13108 Huston St, Sherman Oaks 91423",
-      "price": 2100000,
-      "date": "2026-09-18",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2477,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4046 Murietta Ave, Sherman Oaks 91423",
-      "price": 1665000,
-      "date": "2026-09-09",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2436,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "3901 1/2 Ventura Canyon Ave, Sherman Oaks 91423",
-      "price": 2485000,
-      "date": "2026-09-11",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2619,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "4045 Davana Rd, Sherman Oaks 91423",
-      "price": 2125000,
-      "date": "2026-10-14",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2713,
-      "src": "Trulia"
-     },
-     {
-      "addr": "13817 Valley Vista Blvd, Sherman Oaks 91423",
-      "price": 2450000,
-      "date": "2026-06-10",
-      "beds": 4,
-      "baths": 6,
-      "sf": 2715,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4172 Nagle Ave, Sherman Oaks 91423",
-      "price": 2050000,
-      "date": "2026-05-28",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2219,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Sherman Oaks zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
   {
@@ -359,10 +176,6 @@
    "pool": {
     "result": "pass",
     "detail": "Private, heated, in-ground pool and heated in-ground spa (Compass, homes.com)"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "fail",
@@ -458,67 +271,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "4046 Murietta Ave, Sherman Oaks 91423",
-      "price": 1665000,
-      "date": "2026-09-09",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2436,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "13108 Huston St, Sherman Oaks 91423",
-      "price": 2100000,
-      "date": "2026-09-18",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2477,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4172 Nagle Ave, Sherman Oaks 91423",
-      "price": 2050000,
-      "date": "2026-05-28",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2219,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3901 1/2 Ventura Canyon Ave, Sherman Oaks 91423",
-      "price": 2485000,
-      "date": "2026-09-11",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2619,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "4045 Davana Rd, Sherman Oaks 91423",
-      "price": 2125000,
-      "date": "2026-10-14",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2713,
-      "src": "Trulia"
-     },
-     {
-      "addr": "13817 Valley Vista Blvd, Sherman Oaks 91423",
-      "price": 2450000,
-      "date": "2026-06-10",
-      "beds": 4,
-      "baths": 6,
-      "sf": 2715,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Sherman Oaks zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
   {
@@ -594,67 +346,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "13946 Chandler Blvd, Sherman Oaks 91401",
-      "price": 2400000,
-      "date": "2026-07-24",
-      "beds": 5,
-      "baths": 5,
-      "sf": 2801,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "5449 Allott Ave, Sherman Oaks 91401",
-      "price": 1945000,
-      "date": "2025-12-24",
-      "beds": 5,
-      "baths": 3,
-      "sf": 2864,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "5263 Buffalo Ave, Sherman Oaks 91401",
-      "price": 2450000,
-      "date": "2025-11-13",
-      "beds": 5,
-      "baths": 5,
-      "sf": 2906,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3901 1/2 Ventura Canyon Ave, Sherman Oaks 91423",
-      "price": 2485000,
-      "date": "2026-09-11",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2619,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "13108 Huston St, Sherman Oaks 91423",
-      "price": 2100000,
-      "date": "2026-09-18",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2477,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4046 Murietta Ave, Sherman Oaks 91423",
-      "price": 1665000,
-      "date": "2026-09-09",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2436,
-      "src": "totalsocalhomes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Van Nuys zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
   {
@@ -708,67 +399,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (5 bd / 4–5 ba, 3,700–4,800 sf, Van Nuys / Sherman Oaks / Studio City (some comps over 2 mi); same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "4145 Sunnyslope Ave, Sherman Oaks 91423",
-      "price": 4300000,
-      "date": "2026-09-11",
-      "beds": 5,
-      "baths": 6,
-      "sf": 4282,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "13714 Valley Vista Blvd, Sherman Oaks 91423",
-      "price": 3520000,
-      "date": "2026-03-09",
-      "beds": 4,
-      "baths": 5,
-      "sf": 3898,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "5463 Norwich Ave, Sherman Oaks 91411",
-      "price": 1850000,
-      "date": "2026-09",
-      "beds": 5,
-      "baths": 3,
-      "sf": 3138,
-      "src": "Redfin"
-     },
-     {
-      "addr": "14593 Deervale Pl, Sherman Oaks 91403",
-      "price": 2995000,
-      "date": "2026-04-15",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3463,
-      "src": "Redfin"
-     },
-     {
-      "addr": "5263 Buffalo Ave, Sherman Oaks 91401",
-      "price": 2450000,
-      "date": "2025-11-13",
-      "beds": 5,
-      "baths": 5,
-      "sf": 2906,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4525 Greenbush Ave, Sherman Oaks 91423",
-      "price": 2765000,
-      "date": "2026-03-24",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3258,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Van Nuys zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
@@ -847,67 +477,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2316 N Parish Pl, Burbank 91504",
-      "price": 2000000,
-      "date": "2026-08-25",
-      "beds": 4,
-      "baths": 4.5,
-      "sf": 2583,
-      "src": "Trulia"
-     },
-     {
-      "addr": "4134 W McFarlane Ave, Burbank 91505",
-      "price": 1940000,
-      "date": "2026-08-04",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2607,
-      "src": "Trulia"
-     },
-     {
-      "addr": "916 N Clybourn Ave, Burbank 91505",
-      "price": 1180000,
-      "date": "2026-08-11",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2184,
-      "src": "Trulia"
-     },
-     {
-      "addr": "1752 Thurber Pl, Burbank 91501",
-      "price": 2900000,
-      "date": "2026-04-08",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2325,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "1831 Richard St, Burbank 91504",
-      "price": 1460000,
-      "date": "2026-08-14",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1993,
-      "src": "Trulia"
-     },
-     {
-      "addr": "613 Tufts Ave, Burbank 91504",
-      "price": 1525000,
-      "date": "2026-01-06",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1847,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Burbank zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91505",
    "note": "Active Nov 28, 2026 (homes.com Burbank pool page, Nov 28, 2026)."
   },
@@ -920,10 +489,6 @@
    "pool": {
     "result": "pass",
     "detail": "Private in-ground pool with diving board, plus in-ground spa"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "pass",
@@ -1003,67 +568,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "613 Tufts Ave, Burbank 91504",
-      "price": 1525000,
-      "date": "2026-01-06",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1847,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "1831 Richard St, Burbank 91504",
-      "price": 1460000,
-      "date": "2026-08-14",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1993,
-      "src": "Trulia"
-     },
-     {
-      "addr": "917 E Verdugo Ave, Burbank 91501",
-      "price": 1615000,
-      "date": "2026-07-31",
-      "beds": 3,
-      "baths": 2.5,
-      "sf": 1741,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "1752 Thurber Pl, Burbank 91501",
-      "price": 2900000,
-      "date": "2026-04-08",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2325,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "521 Bethany Rd, Burbank 91504",
-      "price": 1299900,
-      "date": "2026-10-15",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1511,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "419 Tufts Ave, Burbank 91504",
-      "price": 1315000,
-      "date": "2026-06-11",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1489,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Burbank zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91504"
   },
   {
@@ -1075,10 +579,6 @@
    "pool": {
     "result": "check",
     "detail": "On Zillow and homes.com Burbank pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -1158,67 +658,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3005 Haven Way, Burbank 91504",
-      "price": 1800000,
-      "date": "2026-08-14",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3958,
-      "src": "Trulia"
-     },
-     {
-      "addr": "4134 W McFarlane Ave, Burbank 91505",
-      "price": 1940000,
-      "date": "2026-08-04",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2607,
-      "src": "Trulia"
-     },
-     {
-      "addr": "2316 N Parish Pl, Burbank 91504",
-      "price": 2000000,
-      "date": "2026-08-25",
-      "beds": 4,
-      "baths": 4.5,
-      "sf": 2583,
-      "src": "Trulia"
-     },
-     {
-      "addr": "916 N Clybourn Ave, Burbank 91505",
-      "price": 1180000,
-      "date": "2026-08-11",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2184,
-      "src": "Trulia"
-     },
-     {
-      "addr": "1752 Thurber Pl, Burbank 91501",
-      "price": 2900000,
-      "date": "2026-04-08",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2325,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "1831 Richard St, Burbank 91504",
-      "price": 1460000,
-      "date": "2026-08-14",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1993,
-      "src": "Trulia"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Burbank zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91501"
   },
   {
@@ -1230,10 +669,6 @@
    "pool": {
     "result": "check",
     "detail": "On Zillow and homes.com Burbank pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -1312,67 +747,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "419 Tufts Ave, Burbank 91504",
-      "price": 1315000,
-      "date": "2026-06-11",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1489,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "521 Bethany Rd, Burbank 91504",
-      "price": 1299900,
-      "date": "2026-10-15",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1511,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "544 N California St, Burbank 91505",
-      "price": 1300000,
-      "date": "2026-03-31",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1382,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "917 E Verdugo Ave, Burbank 91501",
-      "price": 1615000,
-      "date": "2026-07-31",
-      "beds": 3,
-      "baths": 2.5,
-      "sf": 1741,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "7724 Shady Cove Ave, Burbank 91504",
-      "price": 1150000,
-      "date": "2026-08-21",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1207,
-      "src": "Trulia"
-     },
-     {
-      "addr": "613 Tufts Ave, Burbank 91504",
-      "price": 1525000,
-      "date": "2026-01-06",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1847,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Burbank zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91505"
   },
   {
@@ -1446,67 +820,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3.5–4 ba, 2,800–3,000 sf, Toluca Lake / North Hollywood; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "11107 Kling St, North Hollywood 91602",
-      "price": 2495000,
-      "date": "2026-06-02",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2800,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4419 N Clybourn Ave, Toluca Lake 91602",
-      "price": 2441900,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2708,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "4359 Clybourn Ave, Toluca Lake 91602",
-      "price": 2770000,
-      "date": "2025",
-      "beds": 4,
-      "baths": 5,
-      "sf": 2926,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "4831 Sancola Ave, Toluca Lake 91601",
-      "price": 2400000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2570,
-      "src": "Redfin/Coldwell Banker"
-     },
-     {
-      "addr": "4836 Placidia Ave, Toluca Lake 91601",
-      "price": 2400000,
-      "date": "2026-07-29",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2500,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4654 Denny Ave, Toluca Lake 91602",
-      "price": 1675000,
-      "date": "2025",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2323,
-      "src": "Coldwell Banker"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the North Hollywood / Toluca Lake zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "zip": "91601"
   },
@@ -1595,67 +908,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "4359 Clybourn Ave, Toluca Lake 91602",
-      "price": 2770000,
-      "date": "2025",
-      "beds": 4,
-      "baths": 5,
-      "sf": 2926,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "11107 Kling St, North Hollywood 91602",
-      "price": 2495000,
-      "date": "2026-06-02",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2800,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4419 N Clybourn Ave, Toluca Lake 91602",
-      "price": 2441900,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2708,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "11100 Hortense St, North Hollywood 91602",
-      "price": 2350000,
-      "date": "2026-02-06",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3487,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4831 Sancola Ave, Toluca Lake 91601",
-      "price": 2400000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2570,
-      "src": "Redfin/Coldwell Banker"
-     },
-     {
-      "addr": "4836 Placidia Ave, Toluca Lake 91601",
-      "price": 2400000,
-      "date": "2026-07-29",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2500,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the North Hollywood / Toluca Lake zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91601",
    "note": "Active Nov 28, 2026 (homes.com North Hollywood open houses (Sat 1–4 PM), Nov 28, 2026; Sun from Nov 26 scan)."
   },
@@ -1729,67 +981,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 4.5–5 ba, ~3,500 sf, Studio City; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "4117 Vanetta Pl, Studio City 91604",
-      "price": 2298000,
-      "date": "2026-06-08",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3531,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4116 Bellingham Ave, Studio City 91604",
-      "price": 3049776,
-      "date": "2025-06-27",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 3800,
-      "src": "Redfin"
-     },
-     {
-      "addr": "12118 Viewcrest Rd, Studio City 91604",
-      "price": 2350000,
-      "date": "2026-08-10",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 3178,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3635 Potosi Ave, Studio City 91604",
-      "price": 2000000,
-      "date": "2026-09-10",
-      "beds": 4,
-      "baths": 5,
-      "sf": 4048,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "12510 Hortense St, Studio City 91604",
-      "price": 2629000,
-      "date": "2026-07-15",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3073,
-      "src": "Trulia"
-     },
-     {
-      "addr": "11540 Dona Evita Dr, Studio City 91604",
-      "price": 2000000,
-      "date": "2026-05-05",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2964,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Studio City zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "zip": "91604",
    "note": "Active Nov 28, 2026 (homes.com Studio City pool page (shows $100K drop), Nov 28, 2026)."
@@ -1869,67 +1060,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1864 Arvin Dr, Glendale 91208",
-      "price": 2500000,
-      "date": "2026-11-12",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2598,
-      "src": "Zillow"
-     },
-     {
-      "addr": "2139 Lenore Dr, Glendale 91206",
-      "price": 1950000,
-      "date": "2026-08-14",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2532,
-      "src": "Trulia"
-     },
-     {
-      "addr": "916 Calle Del Pacifico, Glendale 91208",
-      "price": 1688500,
-      "date": "2026-09-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2528,
-      "src": "Redfin"
-     },
-     {
-      "addr": "940 Calle Amable, Glendale 91208",
-      "price": 1599000,
-      "date": "2026-07-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2504,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3148 Kingridge Way, Glendale 91206",
-      "price": 2010000,
-      "date": "2026-08-20",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2650,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3651 Roselawn Ave, Glendale 91208",
-      "price": 1825000,
-      "date": "2026-07-30",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2412,
-      "src": "Trulia"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Glendale zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91202",
    "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
   },
@@ -1943,10 +1073,6 @@
     "detail": "7,018 sf lot with a 2,585 sf house; ADU room depends on yard layout"
    },
    "size": "4 bd / 3 ba, 2,585 sf, 7,018 sf lot",
-   "grocery": {
-    "result": "pass",
-    "detail": "Trader Joe’s, about 0.5 mi"
-   },
    "school": {
     "result": "pass",
     "detail": "Verdugo Woodlands, 85.6th pct, about 1.4 mi"
@@ -2020,82 +1146,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "list_date": "2026-10-01",
-    "list_hist": [
-     {
-      "date": "2025-10-14",
-      "price": 2300000,
-      "event": "Sold (prior sale, 15% over $1,995,000 list)"
-     },
-     {
-      "date": "2026-10-01",
-      "price": 2500000,
-      "event": "Listed (CRMLS GD26208285)"
-     },
-     {
-      "date": "2026-11-12",
-      "price": 2400000,
-      "event": "Price cut $100K"
-     }
-    ],
-    "avm": [
-     {
-      "src": "Trulia estimate",
-      "value": 2380000
-     }
-    ],
-    "comps": [
-     {
-      "addr": "1163 Geneva St (this home)",
-      "price": 2300000,
-      "date": "2025-10-14",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2585,
-      "src": "Homes.com/Coldwell Banker"
-     },
-     {
-      "addr": "1239 Geneva St",
-      "price": 2070000,
-      "date": "2026-04-24",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2402,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1217 Moncado",
-      "price": 2485000,
-      "date": "2026-08-10",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2359,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1242 N Isabel St",
-      "price": 1845000,
-      "date": "2026-10-27",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2810,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "1257 Cordova Ave",
-      "price": 1520000,
-      "date": "2026-07-14",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1978,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Bought for $2.3M in Oct 2025 and relisted a year later; the seller's own purchase price anchors value.",
-    "as_of": "2026-11-27"
    },
    "zip": "91207"
   },
@@ -2178,67 +1228,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "940 Calle Amable, Glendale 91208",
-      "price": 1599000,
-      "date": "2026-07-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2504,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "916 Calle Del Pacifico, Glendale 91208",
-      "price": 1688500,
-      "date": "2026-09-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2528,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2139 Lenore Dr, Glendale 91206",
-      "price": 1950000,
-      "date": "2026-08-14",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2532,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3651 Roselawn Ave, Glendale 91208",
-      "price": 1825000,
-      "date": "2026-07-30",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2412,
-      "src": "Trulia"
-     },
-     {
-      "addr": "1864 Arvin Dr, Glendale 91208",
-      "price": 2500000,
-      "date": "2026-11-12",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2598,
-      "src": "Zillow"
-     },
-     {
-      "addr": "3148 Kingridge Way, Glendale 91206",
-      "price": 2010000,
-      "date": "2026-08-20",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2650,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Glendale zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91208",
    "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
   },
@@ -2252,10 +1241,6 @@
     "detail": "10,291 sf lot with a house of about 2,400 sf; room for an ADU or addition. Confirm setbacks."
    },
    "size": "3 bd / 2 ba, about 2,320–2,453 sf, 10,291 sf lot",
-   "grocery": {
-    "result": "check",
-    "detail": "Small market about 0.35 mi; confirm it’s a full grocery"
-   },
    "school": {
     "result": "pass",
     "detail": "Franklin Elementary, 93rd pct, about 1.1 mi"
@@ -2322,67 +1307,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "306 Parkwood Dr, Glendale 91202",
-      "price": 1685000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2208,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1496 Belleau Rd, Glendale 91206",
-      "price": 1565000,
-      "date": "2025-12-12",
-      "beds": 3,
-      "baths": 4,
-      "sf": 1968,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "1900 Sherer Ln, Glendale 91208",
-      "price": 1825000,
-      "date": "2026-07-29",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2268,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3651 Roselawn Ave, Glendale 91208",
-      "price": 1825000,
-      "date": "2026-07-30",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2412,
-      "src": "Trulia"
-     },
-     {
-      "addr": "638 Glenmore Blvd, Glendale 91206",
-      "price": 1700000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2186,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "940 Calle Amable, Glendale 91208",
-      "price": 1599000,
-      "date": "2026-07-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2504,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Glendale zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91202"
   },
   {
@@ -2395,10 +1319,6 @@
     "detail": "1936 Spanish single-story fixer, ready for restoration; lot may allow an ADU (subject to City of Glendale)"
    },
    "size": "3 bd / 2 ba, 1,788 sf, 7,207 sf lot (fixer)",
-   "grocery": {
-    "result": "pass",
-    "detail": "About 0.6–0.9 mi"
-   },
    "school": {
     "result": "check",
     "detail": "Keppel Elementary, 78.7th pct, about 0.25 mi; decide if that’s highly rated"
@@ -2471,95 +1391,6 @@
     "str_note": "Glendale allows hosted home-sharing only; whole-home rentals banned (Ord. 5941)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "list_date": "2026-08-03",
-    "list_hist": [
-     {
-      "date": "2026-08-03",
-      "price": 1649000,
-      "event": "Listed (approx.; Redfin showed 51 days on Sep 23)"
-     },
-     {
-      "date": "2026-10-13",
-      "price": 1499000,
-      "event": "Price cut $150K (Zillow)"
-     }
-    ],
-    "avm": [
-     {
-      "src": "Zillow Zestimate",
-      "value": 1491800
-     }
-    ],
-    "comps": [
-     {
-      "addr": "721 Palm Dr",
-      "price": 1730000,
-      "date": "2026-10-13",
-      "beds": 3,
-      "baths": 3,
-      "sf": 1792,
-      "src": "Trulia"
-     },
-     {
-      "addr": "725 Pleasant View Ter",
-      "price": 1860000,
-      "date": "2026-09-29",
-      "beds": 3,
-      "baths": 2,
-      "sf": 2166,
-      "src": "Trulia"
-     },
-     {
-      "addr": "1436 Montgomery Ave",
-      "price": 1170000,
-      "date": "2026-09-01",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1665,
-      "src": "Trulia/Redfin"
-     },
-     {
-      "addr": "540 Clement Dr",
-      "price": 1260000,
-      "date": "2026-08-26",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1678,
-      "src": "Trulia"
-     },
-     {
-      "addr": "1350 Graynold Ave",
-      "price": 1360000,
-      "date": "2026-08-21",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1657,
-      "src": "Trulia/Estately"
-     },
-     {
-      "addr": "1532 Ridgeway Dr",
-      "price": 1465000,
-      "date": "2026-08-20",
-      "beds": 3,
-      "baths": 1.5,
-      "sf": 1500,
-      "src": "Trulia"
-     },
-     {
-      "addr": "520 Monte Vista Ave",
-      "price": 1325000,
-      "date": "2026-08-03",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1695,
-      "src": "Trulia"
-     }
-    ],
-    "note": "Subject is marketed as a fixer; most comps are move-in ready, so fair value may run high.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -2571,10 +1402,6 @@
    "pool": {
     "result": "check",
     "detail": "On homes.com, Zillow and Redfin pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -2652,67 +1479,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "430 W Kenneth Rd, Glendale 91202",
-      "price": 2950000,
-      "date": "2026-02-13",
-      "beds": 4,
-      "baths": 4.5,
-      "sf": 3448,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3275 Buckingham Rd, Glendale 91206",
-      "price": 1860000,
-      "date": "2026-08-28",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3558,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2940 Marcia Rd, Glendale 91208",
-      "price": 2300000,
-      "date": "2026-07-29",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3123,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3180 Dragonfly St, Glendale 91206",
-      "price": 1970000,
-      "date": "2026-08-20",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3069,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3537 Foxglove Rd, Glendale 91206",
-      "price": 2000000,
-      "date": "2026-06-12",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3023,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3301 Vickers Dr, Glendale 91208",
-      "price": 2050000,
-      "date": "2026-10-30",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2856,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Glendale zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -2724,10 +1490,6 @@
    "pool": {
     "result": "check",
     "detail": "On homes.com, Zillow and Redfin pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -2790,67 +1552,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3–4 bd / 3+ ba, 2,350–3,200 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2940 Marcia Rd, Glendale 91208",
-      "price": 2300000,
-      "date": "2026-07-29",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3123,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3180 Dragonfly St, Glendale 91206",
-      "price": 1970000,
-      "date": "2026-08-20",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3069,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3537 Foxglove Rd, Glendale 91206",
-      "price": 2000000,
-      "date": "2026-06-12",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3023,
-      "src": "Redfin"
-     },
-     {
-      "addr": "430 W Kenneth Rd, Glendale 91202",
-      "price": 2950000,
-      "date": "2026-02-13",
-      "beds": 4,
-      "baths": 4.5,
-      "sf": 3448,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3275 Buckingham Rd, Glendale 91206",
-      "price": 1860000,
-      "date": "2026-08-28",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3558,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3301 Vickers Dr, Glendale 91208",
-      "price": 2050000,
-      "date": "2026-10-30",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2856,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Glendale zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -2862,10 +1563,6 @@
    "pool": {
     "result": "check",
     "detail": "On homes.com Glendale and Zillow pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -2935,67 +1632,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2 ba, 1,750–2,300 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "721 Palm Dr, Glendale 91202",
-      "price": 1730000,
-      "date": "2026-10-13",
-      "beds": 3,
-      "baths": 3,
-      "sf": 1792,
-      "src": "Trulia"
-     },
-     {
-      "addr": "520 Monte Vista Ave, Glendale 91202",
-      "price": 1325000,
-      "date": "2026-02-06",
-      "beds": 3,
-      "baths": 1.5,
-      "sf": 1695,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1496 Belleau Rd, Glendale 91206",
-      "price": 1565000,
-      "date": "2025-12-12",
-      "beds": 3,
-      "baths": 4,
-      "sf": 1968,
-      "src": "totalsocalhomes.com"
-     },
-     {
-      "addr": "1666 Virden Dr, Glendale 91208",
-      "price": 1500000,
-      "date": "2026-04-24",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1670,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "306 Parkwood Dr, Glendale 91202",
-      "price": 1685000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2208,
-      "src": "Redfin"
-     },
-     {
-      "addr": "955 Eilinita Ave, Glendale 91208",
-      "price": 1400000,
-      "date": "2026-06-30",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1480,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Glendale zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -3007,10 +1643,6 @@
    "pool": {
     "result": "check",
     "detail": "On homes.com Glendale pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -3088,67 +1720,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3810 San Augustine Dr, Glendale 91206",
-      "price": 1560000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2123,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "638 Glenmore Blvd, Glendale 91206",
-      "price": 1700000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2186,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "1900 Sherer Ln, Glendale 91208",
-      "price": 1825000,
-      "date": "2026-07-29",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2268,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3651 Roselawn Ave, Glendale 91208",
-      "price": 1825000,
-      "date": "2026-07-30",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2412,
-      "src": "Trulia"
-     },
-     {
-      "addr": "940 Calle Amable, Glendale 91208",
-      "price": 1599000,
-      "date": "2026-07-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2504,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "916 Calle Del Pacifico, Glendale 91208",
-      "price": 1688500,
-      "date": "2026-09-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2528,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Glendale zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -3217,67 +1788,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2.5–3 ba, ~1,950–2,150 sf, La Crescenta; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2619 Mary St, La Crescenta 91214",
-      "price": 1353000,
-      "date": "2026-08-19",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2005,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3911 El Lado Dr, La Crescenta 91214",
-      "price": 1440000,
-      "date": "2026-10-28",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1812,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2629 Altura Ave, La Crescenta 91214",
-      "price": 1360000,
-      "date": "2026-03-05",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2166,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3900 Ferntree Pl, La Crescenta 91214",
-      "price": 1870000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2180,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3868 Altura Ave, La Crescenta 91214",
-      "price": 1650000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2283,
-      "src": "Redfin"
-     },
-     {
-      "addr": "5853 Canyonside Rd, La Crescenta 91214",
-      "price": 1585000,
-      "date": "2026-03-04",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2682,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Crescenta zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -3289,10 +1799,6 @@
    "pool": {
     "result": "check",
     "detail": "On homes.com La Crescenta pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -3356,67 +1862,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3129 Orange Ave, La Crescenta 91214",
-      "price": 2090000,
-      "date": "2026-05-01",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3025,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "5853 Canyonside Rd, La Crescenta 91214",
-      "price": 1585000,
-      "date": "2026-03-04",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2682,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3851 4th Ave, La Crescenta 91214",
-      "price": 2450000,
-      "date": "2026-04-23",
-      "beds": 5,
-      "baths": 4.5,
-      "sf": 3726,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3950 Hamilton Ln, La Crescenta 91214",
-      "price": 1616000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3267,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3868 Altura Ave, La Crescenta 91214",
-      "price": 1650000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2283,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3900 Ferntree Pl, La Crescenta 91214",
-      "price": 1870000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2180,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Crescenta zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91214"
   },
   {
@@ -3428,10 +1873,6 @@
    "pool": {
     "result": "check",
     "detail": "On homes.com La Crescenta pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -3500,58 +1941,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3911 El Lado Dr, La Crescenta 91214",
-      "price": 1440000,
-      "date": "2026-10-28",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1812,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2619 Mary St, La Crescenta 91214",
-      "price": 1353000,
-      "date": "2026-08-19",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2005,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "2629 Altura Ave, La Crescenta 91214",
-      "price": 1360000,
-      "date": "2026-03-05",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2166,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3900 Ferntree Pl, La Crescenta 91214",
-      "price": 1870000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2180,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3868 Altura Ave, La Crescenta 91214",
-      "price": 1650000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2283,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Crescenta zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91214"
   },
   {
@@ -3563,10 +1952,6 @@
    "pool": {
     "result": "check",
     "detail": "On homes.com and Zillow pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -3636,67 +2021,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2.5–3 ba, ~1,950–2,150 sf, La Crescenta; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2629 Altura Ave, La Crescenta 91214",
-      "price": 1360000,
-      "date": "2026-03-05",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2166,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3900 Ferntree Pl, La Crescenta 91214",
-      "price": 1870000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2180,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2619 Mary St, La Crescenta 91214",
-      "price": 1353000,
-      "date": "2026-08-19",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2005,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "3868 Altura Ave, La Crescenta 91214",
-      "price": 1650000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2283,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3911 El Lado Dr, La Crescenta 91214",
-      "price": 1440000,
-      "date": "2026-10-28",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1812,
-      "src": "Redfin"
-     },
-     {
-      "addr": "5853 Canyonside Rd, La Crescenta 91214",
-      "price": 1585000,
-      "date": "2026-03-04",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2682,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Crescenta zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "zip": "91214"
   },
@@ -3771,67 +2095,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2.5–3 ba, ~2,250 sf, La Cañada Flintridge; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1705 Lila Ln, La Cañada Flintridge 91011",
-      "price": 2224000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2012,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1912 Tondolea Ln, La Cañada Flintridge 91011",
-      "price": 2020000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2158,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4803 Burgoyne Ln, La Cañada Flintridge 91011",
-      "price": 1875000,
-      "date": "2026-10-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2416,
-      "src": "Redfin"
-     },
-     {
-      "addr": "5006 Hillard Ave, La Cañada Flintridge 91011",
-      "price": 1440000,
-      "date": "2026-10-06",
-      "beds": 4,
-      "baths": 1,
-      "sf": 2036,
-      "src": "Trulia/Estately"
-     },
-     {
-      "addr": "1630 Torcida Dr, La Cañada Flintridge 91011",
-      "price": 2445090,
-      "date": "2026-09-15",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2655,
-      "src": "Estately"
-     },
-     {
-      "addr": "4821 Daleridge Rd, La Cañada Flintridge 91011",
-      "price": 2101000,
-      "date": "2026-08-31",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1900,
-      "src": "Estately"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Cañada Flintridge zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -3908,67 +2171,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "4617 Palm Dr, La Cañada Flintridge 91011",
-      "price": 1925000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1562,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1705 Lila Ln, La Cañada Flintridge 91011",
-      "price": 2224000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2012,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1110 Fairview Dr, La Cañada Flintridge 91011",
-      "price": 1795000,
-      "date": "2026-07-21",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1799,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4821 Daleridge Rd, La Cañada Flintridge 91011",
-      "price": 2101000,
-      "date": "2026-08-31",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1900,
-      "src": "Estately"
-     },
-     {
-      "addr": "5006 Hillard Ave, La Cañada Flintridge 91011",
-      "price": 1440000,
-      "date": "2026-10-06",
-      "beds": 4,
-      "baths": 1,
-      "sf": 2036,
-      "src": "Trulia/Estately"
-     },
-     {
-      "addr": "1912 Tondolea Ln, La Cañada Flintridge 91011",
-      "price": 2020000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2158,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Cañada Flintridge zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
   },
   {
@@ -4041,67 +2243,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2.5–3 ba, 2,300–2,650 sf, Pasadena; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2145 Las Lunas St, Pasadena 91107",
-      "price": 1500000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2470,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3570 Lombardy Rd, Pasadena 91107",
-      "price": 2930000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2742,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3346 Grayburn Rd, Pasadena 91107",
-      "price": 2286603,
-      "date": "2026-07-07",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2875,
-      "src": "Redfin"
-     },
-     {
-      "addr": "555 Michigan Blvd, Pasadena 91107",
-      "price": 1888000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2170,
-      "src": "Redfin"
-     },
-     {
-      "addr": "250 S Berkeley Ave, Pasadena 91107",
-      "price": 1800000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2094,
-      "src": "Redfin"
-     },
-     {
-      "addr": "600 Michigan Blvd, Pasadena 91107",
-      "price": 1790000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2049,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Pasadena zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
   },
@@ -4180,67 +2321,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2145 Las Lunas St, Pasadena 91107",
-      "price": 1500000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2470,
-      "src": "Redfin"
-     },
-     {
-      "addr": "555 Michigan Blvd, Pasadena 91107",
-      "price": 1888000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2170,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3570 Lombardy Rd, Pasadena 91107",
-      "price": 2930000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2742,
-      "src": "Redfin"
-     },
-     {
-      "addr": "250 S Berkeley Ave, Pasadena 91107",
-      "price": 1800000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2094,
-      "src": "Redfin"
-     },
-     {
-      "addr": "600 Michigan Blvd, Pasadena 91107",
-      "price": 1790000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2049,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3346 Grayburn Rd, Pasadena 91107",
-      "price": 2286603,
-      "date": "2026-07-07",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2875,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Pasadena zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
   },
   {
@@ -4252,10 +2332,6 @@
    "pool": {
     "result": "pass",
     "detail": "Private in-ground heated saltwater pool and spa, built 2025"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Listing says near Whole Foods; walking distance not confirmed"
    },
    "school": {
     "result": "fail",
@@ -4326,67 +2402,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2.5–3 ba, 2,300–2,650 sf, Pasadena; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2145 Las Lunas St, Pasadena 91107",
-      "price": 1500000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2470,
-      "src": "Redfin"
-     },
-     {
-      "addr": "555 Michigan Blvd, Pasadena 91107",
-      "price": 1888000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2170,
-      "src": "Redfin"
-     },
-     {
-      "addr": "250 S Berkeley Ave, Pasadena 91107",
-      "price": 1800000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2094,
-      "src": "Redfin"
-     },
-     {
-      "addr": "600 Michigan Blvd, Pasadena 91107",
-      "price": 1790000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2049,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3570 Lombardy Rd, Pasadena 91107",
-      "price": 2930000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2742,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3346 Grayburn Rd, Pasadena 91107",
-      "price": 2286603,
-      "date": "2026-07-07",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2875,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Pasadena zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -4398,10 +2413,6 @@
    "pool": {
     "result": "pass",
     "detail": "In-ground pool, no spa"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "fail",
@@ -4449,49 +2460,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "832 Canon Dr, Pasadena 91106",
-      "price": 3930000,
-      "date": "2026-07-07",
-      "beds": 4,
-      "baths": 5,
-      "sf": 3492,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3346 Grayburn Rd, Pasadena 91107",
-      "price": 2286603,
-      "date": "2026-07-07",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2875,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3570 Lombardy Rd, Pasadena 91107",
-      "price": 2930000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2742,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2145 Las Lunas St, Pasadena 91107",
-      "price": 1500000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2470,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Pasadena zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91104"
   },
   {
@@ -4503,10 +2471,6 @@
    "pool": {
     "result": "check",
     "detail": "Description mentions a 'sparkling pool' and it shows in the homes.com pool search, but the amenities field says 'Pool: No'; in-ground not stated. The 13,716 sf lot has room either way"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -4578,67 +2542,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3570 Lombardy Rd, Pasadena 91107",
-      "price": 2930000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2742,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2145 Las Lunas St, Pasadena 91107",
-      "price": 1500000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2470,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3346 Grayburn Rd, Pasadena 91107",
-      "price": 2286603,
-      "date": "2026-07-07",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2875,
-      "src": "Redfin"
-     },
-     {
-      "addr": "555 Michigan Blvd, Pasadena 91107",
-      "price": 1888000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2170,
-      "src": "Redfin"
-     },
-     {
-      "addr": "250 S Berkeley Ave, Pasadena 91107",
-      "price": 1800000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2094,
-      "src": "Redfin"
-     },
-     {
-      "addr": "600 Michigan Blvd, Pasadena 91107",
-      "price": 1790000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2049,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Pasadena zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "91107"
   },
   {
@@ -4650,10 +2553,6 @@
    "pool": {
     "result": "pass",
     "detail": "Listing says 'newly plastered saltwater pool'"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -4724,67 +2623,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2 ba, 1,600–2,400 sf, Pasadena; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1285 S Euclid Ave, Pasadena 91106",
-      "price": 1900000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1538,
-      "src": "Redfin"
-     },
-     {
-      "addr": "439 S Grand Oaks Ave, Pasadena 91107",
-      "price": 1360000,
-      "date": "2026-10-01",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1660,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1972 Wagner St, Pasadena 91107",
-      "price": 1100000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1723,
-      "src": "Redfin"
-     },
-     {
-      "addr": "600 Michigan Blvd, Pasadena 91107",
-      "price": 1790000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2049,
-      "src": "Redfin"
-     },
-     {
-      "addr": "250 S Berkeley Ave, Pasadena 91107",
-      "price": 1800000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2094,
-      "src": "Redfin"
-     },
-     {
-      "addr": "555 Michigan Blvd, Pasadena 91107",
-      "price": 1888000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2170,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Pasadena zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -4869,49 +2707,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Hancock Park / Larchmont; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "626 N Larchmont Blvd, Los Angeles 90004",
-      "price": 2500000,
-      "date": "2026-03-02",
-      "beds": null,
-      "baths": null,
-      "sf": 2094,
-      "src": "Redfin"
-     },
-     {
-      "addr": "542 N Windsor Blvd, Los Angeles 90004",
-      "price": 1230000,
-      "date": "2026-08-05",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1916,
-      "src": "Movoto"
-     },
-     {
-      "addr": "5651 Clinton St, Los Angeles 90004",
-      "price": 3500000,
-      "date": "2026-07-24",
-      "beds": 4,
-      "baths": 5,
-      "sf": 3205,
-      "src": "Movoto"
-     },
-     {
-      "addr": "588 N Gower St, Los Angeles 90004",
-      "price": 2650000,
-      "date": "2026-03-25",
-      "beds": 5,
-      "baths": null,
-      "sf": 3136,
-      "src": "Movoto"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Larchmont / Hancock Park zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -4923,10 +2718,6 @@
    "pool": {
     "result": "check",
     "detail": "Listing says 'a pool, and a detached garage'; in-ground not stated"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -4964,31 +2755,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2 ba, ~1,500 sf, Hancock Park / Larchmont; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "626 N Larchmont Blvd, Los Angeles 90004",
-      "price": 2500000,
-      "date": "2026-03-02",
-      "beds": null,
-      "baths": null,
-      "sf": 2094,
-      "src": "Redfin"
-     },
-     {
-      "addr": "542 N Windsor Blvd, Los Angeles 90004",
-      "price": 1230000,
-      "date": "2026-08-05",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1916,
-      "src": "Movoto"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Larchmont / Hancock Park zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "zip": "90036"
   },
@@ -5071,67 +2837,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1756 Micheltorena St, Los Angeles 90026",
-      "price": 2756000,
-      "date": "2026-09-01",
-      "beds": 3,
-      "baths": 4,
-      "sf": 2475,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1726 N Occidental Blvd, Los Angeles 90026",
-      "price": 2300000,
-      "date": "2026-05-04",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1985,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1832 Redcliff St, Los Angeles 90026",
-      "price": 1525000,
-      "date": "2026-05-15",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2756,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "1615 Redcliff St, Los Angeles 90026",
-      "price": 2675000,
-      "date": "2026-08-21",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3474,
-      "src": "Estately"
-     },
-     {
-      "addr": "1601 Redesdale Ave, Los Angeles 90026",
-      "price": 1306500,
-      "date": "2026-08-07",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1537,
-      "src": "Estately"
-     },
-     {
-      "addr": "727 N La Fayette Park Pl, Los Angeles 90026",
-      "price": 1700000,
-      "date": "2025-11-07",
-      "beds": 3,
-      "baths": 3,
-      "sf": 1505,
-      "src": "Zillow"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Silver Lake zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
   },
   {
@@ -5164,49 +2869,6 @@
    },
    "note": "homes.com lists the Tuesday 11 AM–2 PM open house without a date; taken as Tue Dec 1. Active Nov 28, 2026 (homes.com Los Feliz open houses ($195K drop shown), Nov 28, 2026).",
    "lot_sf": 8805,
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2341 Ronda Vista Dr, Los Angeles 90027",
-      "price": 2900000,
-      "date": "2026-09-03",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2704,
-      "src": "Trulia"
-     },
-     {
-      "addr": "2225 Hillhurst Ave, Los Angeles 90027",
-      "price": 2485000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2198,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "4325 Price St, Los Angeles 90027",
-      "price": 1850000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 2.5,
-      "sf": 1645,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "2160 Winona Blvd, Los Angeles 90027",
-      "price": 2100000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2965,
-      "src": "Coldwell Banker"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Los Feliz zips; distance not measured. Subject size not found, so fair value uses median sold price.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90027",
    "sf": 2272
   },
@@ -5219,10 +2881,6 @@
    "pool": {
     "result": "pass",
     "detail": "Private in-ground heated saltwater pool with waterfall, plus spa"
-   },
-   "grocery": {
-    "result": "pass",
-    "detail": "Vons, about 0.4 mi"
    },
    "school": {
     "result": "pass",
@@ -5292,86 +2950,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3–4.5 ba, 2,000–3,300 sf, Silver Lake / Los Feliz; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "list_date": null,
-    "list_hist": [
-     {
-      "date": "2026-03-01",
-      "price": 2149950,
-      "event": "Listed (SR26055460; date approx.)"
-     },
-     {
-      "date": "2026-08-18",
-      "price": 2149500,
-      "event": "Relisted (SR26181325)"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 1995000,
-      "event": "Relisted at $1,995,000 (SR26244758; date approx.)"
-     }
-    ],
-    "avm": [
-     {
-      "src": "Redfin Estimate",
-      "value": 2129763
-     },
-     {
-      "src": "Zillow Zestimate",
-      "value": 2316000
-     }
-    ],
-    "comps": [
-     {
-      "addr": "5470 Los Feliz Blvd",
-      "price": 2389000,
-      "date": "2026-05-29",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2209,
-      "src": "Movoto"
-     },
-     {
-      "addr": "3664 Holboro Dr",
-      "price": 2650000,
-      "date": "2026-11-16",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3582,
-      "src": "Coldwell Banker (closed; date approx.)"
-     },
-     {
-      "addr": "3823 Franklin Ave",
-      "price": 2565000,
-      "date": "2026-11-22",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 4366,
-      "src": "Coldwell Banker (closed; date approx.)"
-     },
-     {
-      "addr": "5424 Franklin Ave",
-      "price": 3325000,
-      "date": "2026-06-18",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3293,
-      "src": "Movoto"
-     },
-     {
-      "addr": "2007 N Hobart Blvd",
-      "price": 3322000,
-      "date": "2026-05-10",
-      "beds": 4,
-      "baths": 5,
-      "sf": 3132,
-      "src": "Movoto"
-     }
-    ],
-    "note": "On and off the market since spring 2026 with three listings; the block borders East Hollywood, while most comps are in Los Feliz proper, so comps likely overstate value.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -5454,31 +3032,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "7416 Waring Ave, Los Angeles 90046",
-      "price": 1270000,
-      "date": "2026-09-11",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1574,
-      "src": "Redfin"
-     },
-     {
-      "addr": "7523 Mulholland Dr, Los Angeles 90046 (hillside)",
-      "price": 2840000,
-      "date": "2026-09-15",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2569,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Fairfax / Melrose zips; distance not measured. Subject size not found, so fair value uses median sold price.",
-    "as_of": "2026-11-27"
-   },
    "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
   },
   {
@@ -5548,67 +3101,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3609 Greenwood Ave, Los Angeles 90066",
-      "price": 3150000,
-      "date": "2026-11-19",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2791,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3612 Maplewood Ave, Los Angeles 90066",
-      "price": 3700000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2732,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3605 S Barrington Ave, Los Angeles 90066",
-      "price": 2310000,
-      "date": "2026-11-25",
-      "beds": 3,
-      "baths": 2,
-      "sf": 2178,
-      "src": "Zillow"
-     },
-     {
-      "addr": "13023 Warren Ave, Los Angeles 90066",
-      "price": 2884000,
-      "date": "2026-01-22",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2482,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3200 Stoner Ave, Los Angeles 90066",
-      "price": 3026000,
-      "date": "2026-10-19",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2421,
-      "src": "Estately"
-     },
-     {
-      "addr": "3741 Boise Ave, Los Angeles 90066",
-      "price": 2875000,
-      "date": "2026-10-13",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2361,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Mar Vista zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90066",
    "note": "Active Nov 28, 2026 (homes.com Mar Vista pool page, Nov 28, 2026)."
   },
@@ -5676,67 +3168,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3730 Wasatch Ave, Los Angeles 90066",
-      "price": 1850000,
-      "date": "2026-11-24",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1888,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3701 Inglewood Blvd, Los Angeles 90066",
-      "price": 2635000,
-      "date": "2026-10-09",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2330,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3524 Maplewood Ave, Los Angeles 90066",
-      "price": 2900000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2348,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3741 Boise Ave, Los Angeles 90066",
-      "price": 2875000,
-      "date": "2026-10-13",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2361,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3200 Stoner Ave, Los Angeles 90066",
-      "price": 3026000,
-      "date": "2026-10-19",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2421,
-      "src": "Estately"
-     },
-     {
-      "addr": "13023 Warren Ave, Los Angeles 90066",
-      "price": 2884000,
-      "date": "2026-01-22",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2482,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Mar Vista zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90066"
   },
   {
@@ -5798,67 +3229,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "10294 Cresta Dr, Los Angeles 90064",
-      "price": 2350000,
-      "date": "2026-07-28",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2128,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10582 Cheviot Dr, Los Angeles 90064",
-      "price": 2175000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2183,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10625 Esther Ave, Los Angeles 90064",
-      "price": 2625000,
-      "date": "2026-08-06",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2200,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10537 Northvale Rd, Los Angeles 90064",
-      "price": 1850000,
-      "date": "2026-09-25",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2229,
-      "src": "Coldwell Banker/Movoto"
-     },
-     {
-      "addr": "10346 Ilona Ave, Los Angeles 90064",
-      "price": 2807000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2407,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "10308 Keswick Ave, Los Angeles 90064",
-      "price": 1975000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 1807,
-      "src": "bryanmarksre.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Cheviot Hills zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
   {
@@ -5870,10 +3240,6 @@
    "pool": {
     "result": "pass",
     "detail": "Private in-ground pool"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "pass",
@@ -5945,67 +3311,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "10308 Keswick Ave, Los Angeles 90064",
-      "price": 1975000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 1807,
-      "src": "bryanmarksre.com"
-     },
-     {
-      "addr": "10294 Cresta Dr, Los Angeles 90064",
-      "price": 2350000,
-      "date": "2026-07-28",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2128,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10582 Cheviot Dr, Los Angeles 90064",
-      "price": 2175000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2183,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10625 Esther Ave, Los Angeles 90064",
-      "price": 2625000,
-      "date": "2026-08-06",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2200,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10537 Northvale Rd, Los Angeles 90064",
-      "price": 1850000,
-      "date": "2026-09-25",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2229,
-      "src": "Coldwell Banker/Movoto"
-     },
-     {
-      "addr": "10346 Ilona Ave, Los Angeles 90064",
-      "price": 2807000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2407,
-      "src": "Coldwell Banker"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Cheviot Hills zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
   {
@@ -6017,10 +3322,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool now; plans under City review include a proposed pool and spa"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "pass",
@@ -6077,67 +3378,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "10308 Keswick Ave, Los Angeles 90064",
-      "price": 1975000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 1807,
-      "src": "bryanmarksre.com"
-     },
-     {
-      "addr": "10294 Cresta Dr, Los Angeles 90064",
-      "price": 2350000,
-      "date": "2026-07-28",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2128,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10582 Cheviot Dr, Los Angeles 90064",
-      "price": 2175000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2183,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10625 Esther Ave, Los Angeles 90064",
-      "price": 2625000,
-      "date": "2026-08-06",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2200,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10537 Northvale Rd, Los Angeles 90064",
-      "price": 1850000,
-      "date": "2026-09-25",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2229,
-      "src": "Coldwell Banker/Movoto"
-     },
-     {
-      "addr": "10346 Ilona Ave, Los Angeles 90064",
-      "price": 2807000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2407,
-      "src": "Coldwell Banker"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Cheviot Hills zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
   {
@@ -6149,10 +3389,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool; large tree-filled backyard on a 7,151 sf lot, layout not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "pass",
@@ -6224,67 +3460,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2–3 ba, 1,900–2,600 sf, Cheviot Hills / Palms; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "2747 Glendon Ave, Los Angeles 90064",
-      "price": 2675000,
-      "date": "2026-07-08",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2619,
-      "src": "Redfin"
-     },
-     {
-      "addr": "10346 Ilona Ave, Los Angeles 90064",
-      "price": 2807000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2407,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "10575 Cushdon Ave, Los Angeles 90064",
-      "price": 3250000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2949,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2751 Monte Mar Ter, Los Angeles 90064",
-      "price": 3300000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3000,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "2929 Motor Ave, Los Angeles 90064",
-      "price": 3000000,
-      "date": "2026-02-18",
-      "beds": 4,
-      "baths": 4,
-      "sf": 3037,
-      "src": "bryanmarksre.com"
-     },
-     {
-      "addr": "10537 Northvale Rd, Los Angeles 90064",
-      "price": 1850000,
-      "date": "2026-09-25",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2229,
-      "src": "Coldwell Banker/Movoto"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Cheviot Hills zips; distance not measured.",
-    "as_of": "2026-11-27"
    },
    "out": "Neighborhood cut by buyer, Nov 27, 2026"
   },
@@ -6368,49 +3543,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1615 Redcliff St, Los Angeles 90026",
-      "price": 2675000,
-      "date": "2026-08-21",
-      "beds": 4,
-      "baths": 3,
-      "sf": 3474,
-      "src": "Estately"
-     },
-     {
-      "addr": "1832 Redcliff St, Los Angeles 90026",
-      "price": 1525000,
-      "date": "2026-05-15",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2756,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "1756 Micheltorena St, Los Angeles 90026",
-      "price": 2756000,
-      "date": "2026-09-01",
-      "beds": 3,
-      "baths": 4,
-      "sf": 2475,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1726 N Occidental Blvd, Los Angeles 90026",
-      "price": 2300000,
-      "date": "2026-05-04",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1985,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Silver Lake zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90039"
   },
   {
@@ -6422,10 +3554,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool. Flat backyard on a 16,799 sf lot, so an 18×20 pool likely fits; yard layout and build access not confirmed"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -6475,10 +3603,6 @@
    "pool": {
     "result": "pass",
     "detail": "homes.com listing description mentions a private pool"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -6557,67 +3681,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1705 Lila Ln, La Cañada Flintridge 91011",
-      "price": 2224000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2012,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4617 Palm Dr, La Cañada Flintridge 91011",
-      "price": 1925000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1562,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1110 Fairview Dr, La Cañada Flintridge 91011",
-      "price": 1795000,
-      "date": "2026-07-21",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1799,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "4821 Daleridge Rd, La Cañada Flintridge 91011",
-      "price": 2101000,
-      "date": "2026-08-31",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1900,
-      "src": "Estately"
-     },
-     {
-      "addr": "5006 Hillard Ave, La Cañada Flintridge 91011",
-      "price": 1440000,
-      "date": "2026-10-06",
-      "beds": 4,
-      "baths": 1,
-      "sf": 2036,
-      "src": "Trulia/Estately"
-     },
-     {
-      "addr": "1912 Tondolea Ln, La Cañada Flintridge 91011",
-      "price": 2020000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2158,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Cañada Flintridge zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "open_houses": [
     {
      "sort": 2914,
@@ -6635,10 +3698,6 @@
    "pool": {
     "result": "check",
     "detail": "On Redfin LCF pool-filtered results; pool type not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -6693,67 +3752,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3–4 ba, ~2,265 sf+, La Cañada Flintridge; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1912 Tondolea Ln, La Cañada Flintridge 91011",
-      "price": 2020000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2158,
-      "src": "Redfin"
-     },
-     {
-      "addr": "4803 Burgoyne Ln, La Cañada Flintridge 91011",
-      "price": 1875000,
-      "date": "2026-10-22",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2416,
-      "src": "Redfin"
-     },
-     {
-      "addr": "5006 Hillard Ave, La Cañada Flintridge 91011",
-      "price": 1440000,
-      "date": "2026-10-06",
-      "beds": 4,
-      "baths": 1,
-      "sf": 2036,
-      "src": "Trulia/Estately"
-     },
-     {
-      "addr": "1630 Torcida Dr, La Cañada Flintridge 91011",
-      "price": 2445090,
-      "date": "2026-09-15",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2655,
-      "src": "Estately"
-     },
-     {
-      "addr": "4821 Daleridge Rd, La Cañada Flintridge 91011",
-      "price": 2101000,
-      "date": "2026-08-31",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1900,
-      "src": "Estately"
-     },
-     {
-      "addr": "5749 Briartree Dr, La Cañada Flintridge 91011",
-      "price": 2738000,
-      "date": "2026-10-19",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2737,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Cañada Flintridge zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -6765,10 +3763,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool stated; nearly 11,000 sf flat lot likely has room"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -6847,67 +3841,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2–2.5 ba, 1,550–2,000 sf, La Cañada Flintridge; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "1705 Lila Ln, La Cañada Flintridge 91011",
-      "price": 2224000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2012,
-      "src": "Redfin"
-     },
-     {
-      "addr": "5006 Hillard Ave, La Cañada Flintridge 91011",
-      "price": 1440000,
-      "date": "2026-10-06",
-      "beds": 4,
-      "baths": 1,
-      "sf": 2036,
-      "src": "Trulia/Estately"
-     },
-     {
-      "addr": "4821 Daleridge Rd, La Cañada Flintridge 91011",
-      "price": 2101000,
-      "date": "2026-08-31",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1900,
-      "src": "Estately"
-     },
-     {
-      "addr": "4617 Palm Dr, La Cañada Flintridge 91011",
-      "price": 1925000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1562,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1912 Tondolea Ln, La Cañada Flintridge 91011",
-      "price": 2020000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2158,
-      "src": "Redfin"
-     },
-     {
-      "addr": "1110 Fairview Dr, La Cañada Flintridge 91011",
-      "price": 1795000,
-      "date": "2026-07-21",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1799,
-      "src": "Homes.com"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the La Cañada Flintridge zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -6919,10 +3852,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool mentioned; 4,879 sf lot is mostly taken by a 4-unit building, so room for 18×20 is unlikely but not confirmed"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -7139,49 +4068,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3017 4th St, Santa Monica 90405 (multi-unit)",
-      "price": 2340000,
-      "date": "2026",
-      "beds": 7,
-      "baths": 5,
-      "sf": 3379,
-      "src": "Redfin"
-     },
-     {
-      "addr": "23 19th Ave, Venice 90291",
-      "price": 1880000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 6,
-      "sf": 2765,
-      "src": "Redfin"
-     },
-     {
-      "addr": "315 Rose Ave, Venice 90291 (multi-unit)",
-      "price": 1450000,
-      "date": "2026-09-09",
-      "beds": 8,
-      "baths": 4,
-      "sf": 3692,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2010 Canal St, Venice 90291 (multi-unit)",
-      "price": 1545000,
-      "date": "2026-08-26",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2012,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Multi-unit sold comps are thin; nearest are Venice/Santa Monica 2–4 unit sales. Treat fair value as low confidence; confirm with a cap-rate check.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90066"
   },
   {
@@ -7193,10 +4079,6 @@
    "pool": {
     "result": "pass",
     "detail": "In-ground gunite saltwater pool, gas-heated, with cover"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -7266,67 +4148,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3730 Wasatch Ave, Los Angeles 90066",
-      "price": 1850000,
-      "date": "2026-11-24",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1888,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3701 Inglewood Blvd, Los Angeles 90066",
-      "price": 2635000,
-      "date": "2026-10-09",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2330,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3524 Maplewood Ave, Los Angeles 90066",
-      "price": 2900000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2348,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3741 Boise Ave, Los Angeles 90066",
-      "price": 2875000,
-      "date": "2026-10-13",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2361,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3200 Stoner Ave, Los Angeles 90066",
-      "price": 3026000,
-      "date": "2026-10-19",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2421,
-      "src": "Estately"
-     },
-     {
-      "addr": "13023 Warren Ave, Los Angeles 90066",
-      "price": 2884000,
-      "date": "2026-01-22",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2482,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Mar Vista zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90066"
   },
   {
@@ -7338,10 +4159,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool; 10,017 sf cul-de-sac lot with lawn backyard, likely room but layout not verified"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -7406,67 +4223,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3730 Wasatch Ave, Los Angeles 90066",
-      "price": 1850000,
-      "date": "2026-11-24",
-      "beds": 4,
-      "baths": 2,
-      "sf": 1888,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3701 Inglewood Blvd, Los Angeles 90066",
-      "price": 2635000,
-      "date": "2026-10-09",
-      "beds": 4,
-      "baths": 2,
-      "sf": 2330,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3524 Maplewood Ave, Los Angeles 90066",
-      "price": 2900000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2348,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3741 Boise Ave, Los Angeles 90066",
-      "price": 2875000,
-      "date": "2026-10-13",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2361,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3200 Stoner Ave, Los Angeles 90066",
-      "price": 3026000,
-      "date": "2026-10-19",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2421,
-      "src": "Estately"
-     },
-     {
-      "addr": "12747 Dewey St, Los Angeles 90066",
-      "price": 1825000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1100,
-      "src": "Coldwell Banker"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Mar Vista zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90066"
   },
   {
@@ -7478,10 +4234,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool; listing says 'Room For' a pool; lot is 6,752 sf"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -7545,67 +4297,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3605 S Barrington Ave, Los Angeles 90066",
-      "price": 2310000,
-      "date": "2026-11-25",
-      "beds": 3,
-      "baths": 2,
-      "sf": 2178,
-      "src": "Zillow"
-     },
-     {
-      "addr": "3612 Maplewood Ave, Los Angeles 90066",
-      "price": 3700000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 2732,
-      "src": "Redfin"
-     },
-     {
-      "addr": "13023 Warren Ave, Los Angeles 90066",
-      "price": 2884000,
-      "date": "2026-01-22",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 2482,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3609 Greenwood Ave, Los Angeles 90066",
-      "price": 3150000,
-      "date": "2026-11-19",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2791,
-      "src": "Trulia"
-     },
-     {
-      "addr": "3200 Stoner Ave, Los Angeles 90066",
-      "price": 3026000,
-      "date": "2026-10-19",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2421,
-      "src": "Estately"
-     },
-     {
-      "addr": "3741 Boise Ave, Los Angeles 90066",
-      "price": 2875000,
-      "date": "2026-10-13",
-      "beds": 4,
-      "baths": 4,
-      "sf": 2361,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Mar Vista zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90066"
   },
   {
@@ -7617,10 +4308,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool; listing cites a 'massive, private' backyard with potential for a pool"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -7693,67 +4380,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "3431 Greenfield Ave, Los Angeles 90034",
-      "price": 1900000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2094,
-      "src": "Zillow"
-     },
-     {
-      "addr": "3101 S Dakota Dr, Los Angeles 90034",
-      "price": 1470000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3.5,
-      "sf": 2008,
-      "src": "Zillow"
-     },
-     {
-      "addr": "3573 Greenfield Ave, Los Angeles 90034",
-      "price": 2740000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 2.5,
-      "sf": 3100,
-      "src": "Zillow"
-     },
-     {
-      "addr": "2932 S Beverly Dr, Los Angeles 90034",
-      "price": 1700000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1698,
-      "src": "Coldwell Banker"
-     },
-     {
-      "addr": "3712 Tilden Ave, Los Angeles 90034",
-      "price": 1600000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 1,
-      "sf": 1595,
-      "src": "Zillow"
-     },
-     {
-      "addr": "3622 Veteran Ave, Los Angeles 90034",
-      "price": 1405000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 1571,
-      "src": "Coldwell Banker"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Palms zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90034"
   },
   {
@@ -7765,10 +4391,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool (Movoto: Pool None); 5,810 sf lot"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "check",
@@ -7824,40 +4446,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "881 Mount Washington Dr, Los Angeles 90065",
-      "price": 1850000,
-      "date": "2026-06-01",
-      "beds": null,
-      "baths": null,
-      "sf": 2682,
-      "src": "Homes.com"
-     },
-     {
-      "addr": "2676 Roseview Ave, Los Angeles 90065",
-      "price": 960000,
-      "date": "2026-05-12",
-      "beds": 6,
-      "baths": 4,
-      "sf": 2330,
-      "src": "Homes.com/Trulia"
-     },
-     {
-      "addr": "540 Mount Washington Dr, Los Angeles 90065",
-      "price": 4060000,
-      "date": "2026-02-23",
-      "beds": 5,
-      "baths": 5,
-      "sf": 4830,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Cypress Park zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90031"
   },
   {
@@ -7869,10 +4457,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool. Four units plus four garages on a ~5,500 sf lot leaves no clear pool room.; inferred, yard not confirmed"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet. Walk Score 68 ('Somewhat Walkable'). No store or distance given."
    },
    "school": {
     "result": "check",
@@ -8052,49 +4636,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "23 19th Ave, Venice 90291",
-      "price": 1880000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 6,
-      "sf": 2765,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3017 4th St, Santa Monica 90405 (multi-unit)",
-      "price": 2340000,
-      "date": "2026",
-      "beds": 7,
-      "baths": 5,
-      "sf": 3379,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2010 Canal St, Venice 90291 (multi-unit)",
-      "price": 1545000,
-      "date": "2026-08-26",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2012,
-      "src": "Redfin"
-     },
-     {
-      "addr": "315 Rose Ave, Venice 90291 (multi-unit)",
-      "price": 1450000,
-      "date": "2026-09-09",
-      "beds": 8,
-      "baths": 4,
-      "sf": 3692,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Multi-unit sold comps are thin; nearest are Venice/Santa Monica 2–4 unit sales. Treat fair value as low confidence; confirm with a cap-rate check.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90405"
   },
   {
@@ -8106,10 +4647,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool. A TIC share of a 4-residence enclave on a 6,501 sf lot gives no clear private pool room.; inferred, yard not confirmed"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet."
    },
    "school": {
     "result": "check",
@@ -8164,49 +4701,6 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2–3 ba, Santa Monica 90405; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "828 Hill St, Santa Monica 90405",
-      "price": 1910000,
-      "date": "2026-10",
-      "beds": 4,
-      "baths": 3,
-      "sf": 1796,
-      "src": "Redfin"
-     },
-     {
-      "addr": "837 Milwood Ave, Venice 90291",
-      "price": 1475000,
-      "date": "2026-05-01",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1340,
-      "src": "Redfin"
-     },
-     {
-      "addr": "223 Howland Canal, Venice 90291",
-      "price": 2900000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 1958,
-      "src": "Redfin"
-     },
-     {
-      "addr": "123 Wavecrest Ave, Venice 90291",
-      "price": 2075000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 1802,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Other zips; distance not measured.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -8218,10 +4712,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool (spa: false). The earlier MLS 26691751 description said the 702 lot could fit 'a pool' in future. The current yard has a putting green and lawn."
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Whole Foods Market at 225 Lincoln Blvd, Venice is the likely nearest full grocery. Walking distance not measured."
    },
    "school": {
     "result": "check",
@@ -8289,49 +4779,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "123 Wavecrest Ave, Venice 90291",
-      "price": 2075000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 1802,
-      "src": "Redfin"
-     },
-     {
-      "addr": "223 Howland Canal, Venice 90291",
-      "price": 2900000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 1958,
-      "src": "Redfin"
-     },
-     {
-      "addr": "714 6th Ave, Venice 90291",
-      "price": 3550000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3,
-      "sf": 2856,
-      "src": "Redfin"
-     },
-     {
-      "addr": "828 Hill St, Santa Monica 90405",
-      "price": 1910000,
-      "date": "2026-10",
-      "beds": 4,
-      "baths": 3,
-      "sf": 1796,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Other zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "open_houses": [
     {
      "sort": 10111,
@@ -8349,10 +4796,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool. A 4-unit building plus 4 detached garages on a ~6,006 sf lot leaves no clear pool room.; inferred, yard not confirmed"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Walk Score 96 ('Walker's Paradise'). No store or distance named."
    },
    "school": {
     "result": "check",
@@ -8563,49 +5006,6 @@
     "rent_src": "Each unit priced at the average of actual rental listings for that unit size nearby, found Nov 27, 2026 (distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "23 19th Ave, Venice 90291",
-      "price": 1880000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 6,
-      "sf": 2765,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2010 Canal St, Venice 90291 (multi-unit)",
-      "price": 1545000,
-      "date": "2026-08-26",
-      "beds": 3,
-      "baths": 3,
-      "sf": 2012,
-      "src": "Redfin"
-     },
-     {
-      "addr": "3017 4th St, Santa Monica 90405 (multi-unit)",
-      "price": 2340000,
-      "date": "2026",
-      "beds": 7,
-      "baths": 5,
-      "sf": 3379,
-      "src": "Redfin"
-     },
-     {
-      "addr": "315 Rose Ave, Venice 90291 (multi-unit)",
-      "price": 1450000,
-      "date": "2026-09-09",
-      "beds": 8,
-      "baths": 4,
-      "sf": 3692,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Multi-unit sold comps are thin; nearest are Venice/Santa Monica 2–4 unit sales. Treat fair value as low confidence; confirm with a cap-rate check.",
-    "as_of": "2026-11-27"
    }
   },
   {
@@ -8617,10 +5017,6 @@
    "pool": {
     "result": "pass",
     "detail": "No pool. Listing lot features include \"Room for a Pool\" on a level lot with RV access (Zillow, Nov 26, 2026)"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "fail",
@@ -8688,67 +5084,6 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "837 Milwood Ave, Venice 90291",
-      "price": 1475000,
-      "date": "2026-05-01",
-      "beds": 3,
-      "baths": 2,
-      "sf": 1340,
-      "src": "Redfin"
-     },
-     {
-      "addr": "123 Wavecrest Ave, Venice 90291",
-      "price": 2075000,
-      "date": "2026",
-      "beds": 3,
-      "baths": 3,
-      "sf": 1802,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2524 22nd St, Santa Monica 90405",
-      "price": 2680000,
-      "date": "2026",
-      "beds": 2,
-      "baths": 2,
-      "sf": 1269,
-      "src": "Redfin"
-     },
-     {
-      "addr": "828 Hill St, Santa Monica 90405",
-      "price": 1910000,
-      "date": "2026-10",
-      "beds": 4,
-      "baths": 3,
-      "sf": 1796,
-      "src": "Redfin"
-     },
-     {
-      "addr": "223 Howland Canal, Venice 90291",
-      "price": 2900000,
-      "date": "2026",
-      "beds": 4,
-      "baths": 3.5,
-      "sf": 1958,
-      "src": "Redfin"
-     },
-     {
-      "addr": "866 Flower Ave, Venice 90291",
-      "price": 1300000,
-      "date": "2026-05",
-      "beds": 2,
-      "baths": 1,
-      "sf": 944,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Other zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90405"
   },
   {
@@ -8760,10 +5095,6 @@
    "pool": {
     "result": "check",
     "detail": "No pool stated; 4,200 sf lot with two structures, so room for 18×20 is unlikely but not confirmed"
-   },
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
    },
    "school": {
     "result": "pass",
@@ -8847,57 +5178,10 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "val": {
-    "status": "Active",
-    "comps": [
-     {
-      "addr": "236 Howland Canal, Venice 90291",
-      "price": 1750000,
-      "date": "2026-09-14",
-      "beds": 2,
-      "baths": 1,
-      "sf": 807,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2416 29th St, Santa Monica 90405",
-      "price": 2050000,
-      "date": "2026",
-      "beds": 2,
-      "baths": 3,
-      "sf": 916,
-      "src": "Redfin"
-     },
-     {
-      "addr": "866 Flower Ave, Venice 90291",
-      "price": 1300000,
-      "date": "2026-05",
-      "beds": 2,
-      "baths": 1,
-      "sf": 944,
-      "src": "Redfin"
-     },
-     {
-      "addr": "2524 22nd St, Santa Monica 90405",
-      "price": 2680000,
-      "date": "2026",
-      "beds": 2,
-      "baths": 2,
-      "sf": 1269,
-      "src": "Redfin"
-     }
-    ],
-    "note": "Sold comps from public search results (Nov 2025–Nov 2026, ~24-month window), matched by beds ±1 and size within the Other zips; distance not measured.",
-    "as_of": "2026-11-27"
-   },
    "zip": "90291"
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -8936,10 +5220,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -8978,10 +5258,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9020,10 +5296,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9062,10 +5334,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Assigned elementary listed as Carpenter (homes.com); rating not checked yet"
@@ -9095,10 +5363,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9132,10 +5396,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9169,10 +5429,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9206,10 +5462,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9243,10 +5495,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9280,10 +5528,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9317,10 +5561,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -9354,10 +5594,6 @@
   },
   {
    "new": true,
-   "grocery": {
-    "result": "check",
-    "detail": "Not checked yet"
-   },
    "school": {
     "result": "check",
     "detail": "Not checked yet"

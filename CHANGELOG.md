@@ -2,6 +2,10 @@
 
 Newest first. Full history is in PRD.md under "Version history".
 
+## 8.18.0 (Nov 28, 2026)
+- Removed the suggested value: fair value, break-even, ceiling, offer range and verdict box. Sold comps are no longer gathered.
+- Grocery is no longer a filter or researched; each listing links to a Google Maps grocery search.
+
 ## 8.17.0 (Nov 28, 2026)
 - Free GitHub Action writes `data/queue.json` before each scan (7 AM, 11 AM, 5 PM, 9 PM Pacific): addresses to research and whether a refresh is due.
 - One lean scan prompt (`docs/scan-prompt.md`) reads the queue and stops at once when there is nothing to do.

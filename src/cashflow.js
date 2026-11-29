@@ -291,84 +291,7 @@ const TODAY=new Date();
 const pctl=(a,q)=>{ const b=[...a].sort((x,y)=>x-y); if(!b.length) return null; const i=(b.length-1)*q, lo=Math.floor(i), hi=Math.ceil(i); return b[lo]+(b[hi]-b[lo])*(i-lo); };
 const hasRent=x=>(((x.cf||{}).units||[]).some(u=>u&&u.rent>0));
 const nUnitsOf=x=>Math.max(1,(((x.cf||{}).units||[]).filter(u=>u&&u.rent>0)).length);
-function bestAt(x,P){ const t=screen(Object.assign({},x,{price:P}),nUnitsOf(x)).top[0]; return t||null; }
-function fairValue(x){
-  const v=x.val||{}, comps=(v.comps||[]).filter(c=>c.price>0);
-  if(!comps.length) return null;
-  const psf=comps.filter(c=>c.sf>0).map(c=>c.price/c.sf);
-  let mid,lo,hi,basis;
-  if(x.sf&&psf.length>=3){ mid=pctl(psf,.5)*x.sf; lo=pctl(psf,.25)*x.sf; hi=pctl(psf,.75)*x.sf; basis=`median $${Math.round(pctl(psf,.5))}/sf × ${x.sf.toLocaleString("en-US")} sf`; }
-  else { const pr=comps.map(c=>c.price); mid=pctl(pr,.5); lo=pctl(pr,.25); hi=pctl(pr,.75); basis="median sold price"; }
-  const spread=lo?hi/lo:9, n=comps.length;
-  const conf=n>=5&&spread<1.25?"High":n>=3&&spread<1.5?"Medium":"Low";
-  return {mid,lo,hi,n,basis,conf,spread};
-}
-function breakEven(x){
-  const L=x.price; let lo=L*0.4, hi=L*1.3;
-  const f=P=>{ const t=bestAt(x,P); return t?t.delta:-Infinity; };
-  if(f(hi)>=0) return {p:hi,above:true};
-  if(f(lo)<0) return {p:null,below:true};
-  for(let i=0;i<22;i++){ const m=(lo+hi)/2; if(f(m)>=0) lo=m; else hi=m; }
-  return {p:lo};
-}
-const OFFER=new Map();
-function offer(x){
-  if(OFFER.has(x.key)) return OFFER.get(x.key);
-  const v=x.val||{}, L=x.price, stars=(window.__cfStars?window.__cfStars():new Map()).get(x.key)||0;
-  const fv=fairValue(x), be=trendOf(x)&&hasRent(x)?breakEven(x):null;
-  const ceil=be&&be.below?null:Math.min(...[fv&&fv.mid,be&&be.p].filter(n=>n>0));
-  const hist=v.list_hist||[], listed=hist.filter(h=>/list/i.test(h.event)), first=v.list_date||(listed[0]||{}).date;
-  const dom=first?Math.round((TODAY-new Date(first))/864e5):null;
-  const cuts=hist.filter(h=>/cut/i.test(h.event)).length+(listed.length>1&&listed[listed.length-1].price<listed[0].price?1:0);
-  const lev=Math.min(.04,(dom>60?.02:0)+(cuts?.02:0));
-  let open=null;
-  if(isFinite(ceil)){ open=Math.min(ceil,fv?fv.lo:ceil)*(1-lev); open=Math.min(open,L); }
-  const blockers=[];
-  (x.fails||[]).forEach(f=>blockers.push({k:"fail",t:`Fails: ${f}`}));
-  (x.checks||[]).forEach(f=>blockers.push({k:"check",t:`Confirm: ${f}`}));
-  if(stars<2) blockers.push({k:"check",t:`Group: ${stars} of 2 stars needed to move forward`});
-  if(!fv) blockers.push({k:"check",t:"No sold comps yet; fair value unknown"});
-  if(!hasRent(x)) blockers.push({k:"check",t:"No rent comps yet; can’t test the price against the market"});
-  if(be&&be.below) blockers.push({k:"fail",t:"No price above 40% of list beats the market return"});
-  if(v.status&&!/^active$/i.test(v.status)) blockers.push({k:"check",t:`Status: ${v.status}`});
-  const pass=(x.fails||[]).length>0||(be&&be.below)||(isFinite(ceil)&&ceil<0.85*L);
-  const verdict=pass?"pass-on":blockers.length?"not-yet":"ready";
-  const at=open?bestAt(x,open):null;
-  const o={fv,be,ceil:isFinite(ceil)?ceil:null,open,dom,cuts,lev,blockers,verdict,at,stars,hist};
-  OFFER.set(x.key,o); return o;
-}
-const m1=n=>n==null?"—":"$"+(n>=1e6?(n/1e6).toFixed(2)+"M":Math.round(n/1000)+"k");
-window.__cfOffer=key=>{
-  const x0=CF.find(c=>c.key===key);
-  if(!x0) return `<div class="offer not-yet"><p class="olabel">Not yet</p><p class="oline">New address: price, comps and financing come with the next scan.</p></div>`;
-  if(!x0.price) return `<div class="offer not-yet"><p class="olabel">Not yet</p><p class="oline">List price not found, so no offer can be framed.</p></div>`;
-  const x=Object.assign({},x0), o=offer(x), L=x.price, v=x.val||{};
-  const lbl={ready:"Ready to offer","not-yet":`Not yet: ${o.blockers.length} to resolve`,"pass-on":"Pass"}[o.verdict];
-  const rg=(a,b)=>m1(a)===m1(b)?m1(a):`${m1(a)}–${m1(b)}`, failT=(x.fails||[]).join("; ");
-  const line=o.verdict==="pass-on"&&o.open&&o.ceil>=L?`Pass: fails ${failT||"a filter"}. Price holds up to ${m1(o.ceil)} vs list ${m1(L)}.`:o.verdict==="pass-on"&&o.open?`Pass at list ${m1(L)}. Worth it only at ${rg(o.open,o.ceil)}, ${Math.round((1-o.ceil/L)*100)}% under list.`:o.verdict==="pass-on"&&!o.open?`List ${m1(L)}. ${o.be&&o.be.below?"No price makes it beat the market.":`Ceiling ${m1(o.ceil)} is ${Math.round((1-o.ceil/L)*100)}% under list.`}`
-    :o.open?`Offer ${rg(o.open,Math.min(o.ceil,Math.max(o.open,o.ceil)))} · walk away above ${m1(o.ceil)} · list ${m1(L)}`:`List ${m1(L)} · ceiling needs ${o.fv?"the area trend":"sold comps"}`;
-  const beTxt=!o.be?"—":o.be.below?"None":o.be.above?`${m1(o.be.p)}+`:m1(o.be.p);
-  const lev=[o.dom!=null?`${o.dom} days on market`:null,o.cuts?`${o.cuts} price cut${o.cuts>1?"s":""}`:null].filter(Boolean).join(", ")||"No leverage signals";
-  const t=o.at;
-  const tiles=`<dl class="otiles">
-   <div><dt>Fair value (comps)</dt><dd>${o.fv?m1(o.fv.mid):"—"}<small>${o.fv?`${m1(o.fv.lo)}–${m1(o.fv.hi)}, ${o.fv.n} sales, ${o.fv.conf.toLowerCase()} confidence`:"No sold comps yet"}</small></dd></div>
-   <div><dt>Break-even vs market</dt><dd>${beTxt}<small>Highest price where the best path matches ${V.mkt}%/yr</small></dd></div>
-   <div class="key"><dt>Ceiling</dt><dd>${m1(o.ceil)}<small>Lower of the two</small></dd></div>
-   <div><dt>Leverage</dt><dd>${o.lev?`−${Math.round(o.lev*100)}%`:"None"}<small>${lev}</small></dd></div>
-  </dl>`;
-  const afford=t?`<h4 class="oh4">At the opening offer of ${m1(o.open)}</h4><dl class="otiles">
-   <div><dt>Cash at close</dt><dd>${m1(t.upfront)}</dd></div>
-   <div><dt>Monthly, after tax</dt><dd class="${t.cfMo<0?"neg":"pos"}">${t.cfMo<0?"(":""}$${Math.round(Math.abs(t.cfMo)).toLocaleString("en-US")}${t.cfMo<0?")":""}</dd></div>
-   <div><dt>5-yr vs market</dt><dd class="${t.delta<0?"neg":"pos"}">${t.delta>=0?"+":"−"}${m1(Math.abs(t.delta))}</dd></div>
-   <div><dt>Best path</dt><dd class="small">${t.path}<small>${t.ln.label}</small></dd></div>
-  </dl>`:"";
-  const ohs=(x.oh||[]).length?`Next open house: ${x.oh[0]}`:"No open house scheduled";
-  const blk=`<h4 class="oh4">${o.blockers.length?"To resolve before an offer":"Nothing blocking"}</h4><ul class="oblk">${o.blockers.map(b=>`<li class="${b.k}">${b.t}</li>`).join("")}<li class="info">${ohs}</li></ul>`;
-  const comps=(v.comps||[]).length?`<details class="cfcomps"><summary>Sold comps: ${v.comps.length} sales${o.fv?`, ${o.fv.basis}`:""}</summary><ul>${v.comps.map(c=>`<li>${c.addr}: ${m1(c.price)} on ${c.date}, ${c.beds} bd / ${c.baths} ba${c.sf?`, ${c.sf.toLocaleString("en-US")} sf, $${Math.round(c.price/c.sf)}/sf`:""} <span>(${c.src})</span></li>`).join("")}</ul>${(v.avm||[]).length?`<p class="cfsrc">Automated estimates: ${v.avm.map(a=>`${a.src} ${m1(a.value)}`).join(" · ")}</p>`:""}${o.hist.length?`<p class="cfsrc">Listing history: ${o.hist.map(h=>`${h.date} ${m1(h.price)} (${h.event})`).join(" · ")}</p>`:""}${v.note?`<p class="cfsrc">${v.note}</p>`:""}</details>`:"";
-  return `<div class="offer ${o.verdict}"><p class="olabel">${lbl}</p><p class="oline">${line}</p></div>${tiles}${afford}${blk}${comps}`;
-};
-
-// ---- hooks for the table and the drawer
+// Valuation (fair value, break-even, offer range) removed in 8.18.0 at the buyer's request.
 const BEST=new Map(); // key -> {delta,label}; cleared when inputs or votes change
 function rowX(key){ const x=CF.find(c=>c.key===key); if(!x) return null; const stars=window.__cfStars?window.__cfStars():new Map(), yes=window.__cfYes?window.__cfYes():new Map(); return Object.assign({},x,{stars:stars.get(key)||0,votes:yes.has(key)?yes.get(key):null}); }
 const isDefault=()=>POOL.size===0&&IN.every(r=>V[r[0]]===r[2]);
@@ -387,7 +310,7 @@ window.__cfCard=key=>{
   return `<h3 class="sec">Financing</h3>${yes>=2?"":`<p class="cfgate">Shown for every listing. A listing moves to financing at 2 stars; this one has ${yes}.</p>`}${card(x)}`;
 };
 function render(clear){
-  if(clear){ BEST.clear(); OFFER.clear(); }
+  if(clear){ BEST.clear(); }
   if(window.__tableRefresh) window.__tableRefresh();
   if(window.__refreshFin) window.__refreshFin();
 }
