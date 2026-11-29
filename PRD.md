@@ -1,4 +1,4 @@
-# Listing check v8.17.0 — PRD
+# Listing check v8.18.0 — PRD
 
 Nov 22, 2026 · Exported from the Claude Doc "Listing check v8.2.0 — PRD"
 
@@ -46,11 +46,11 @@ Read this section before changing Listing check. The rest of the PRD is the spec
 
 **Single source of truth (new in 8.16.0).** `data/config.json` holds search areas, dropped areas, price range, beds, baths, the HOA rule, pool, school, grocery and office rules, fixed facts, refresh fields, comps rules and route settings. Scans read it; change criteria there. Where a scheduled task's own prompt disagrees with config.json, config.json wins.
 
-**Standing scan rule: research once, refresh cheaply (new in 8.14.0).** Fixed facts never change once set with a source: address, zip, beds, baths, sf, lot_sf, year built, property type, pool, terrain, school, grocery, rent comps (cf) and sold comps (val). Scans don't re-research them; they change only to correct a cited error. For a listing already in data/listings.json, a scan refreshes only price, status, price history and open houses. Full research runs only for listings not yet in the file, and for "check" fields still open. Before researching any address, confirm its key isn't already in data/listings.json or an open scan-*/added-* pull request. The page already blocks repeat entries: it highlights the existing row and saves nothing.
+**Standing scan rule: research once, refresh cheaply (new in 8.14.0).** Fixed facts never change once set with a source: address, zip, beds, baths, sf, lot_sf, year built, property type, pool, terrain, school and rent comps (cf). Scans don't re-research them; they change only to correct a cited error. For a listing already in data/listings.json, a scan refreshes only price, status, price history and open houses. Full research runs only for listings not yet in the file, and for "check" fields still open. Before researching any address, confirm its key isn't already in data/listings.json or an open scan-*/added-* pull request. The page already blocks repeat entries: it highlights the existing row and saves nothing.
 
 **Standing scan step: zip.** Every scan fills `zip` for any active listing without one, from the listing URL or a listing/record page it opens; never guessed.
 
-**Standing scan step: valuation.** For every listing with 2+ stars that has no `val`, add `val`: status; list_date; list_hist (each listing, relist and price cut with date and price); avm (Zillow/Redfin/Trulia estimates); comps = 5–7 recent sales (last 12 months) within about 1 mile with similar beds, baths and size, each with address, price, date, beds, baths, sf and source; note on anything that skews value (fixer, location edge). Cite only pages you opened.
+**Valuation: removed (8.18.0).** The buyer removed fair value, break-even, ceiling and offer range on Nov 28, 2026: the suggested value was wrong. Scans no longer gather sold comps (`val`); existing `val` data was deleted.
 
 **Data contract**
 
@@ -77,7 +77,7 @@ Read this section before changing Listing check. The rest of the PRD is the spec
 
 **Defaults for terms the buyer hasn't defined**
 
-- Grocery "walking distance" (buyer decision Nov 26, 2026): a full grocery within 1 mile (about 20 minutes on foot). Pass when the scan names the store and a distance of 1 mile or less; Fail when the nearest full grocery is farther; otherwise Check.
+- Grocery (buyer decision Nov 28, 2026): not researched and not a filter. Each listing links to a Google Maps search for groceries near its address.
 - School "highly rated" (buyer decision Nov 26, 2026): the assigned elementary within 2 miles rates GreatSchools 8/10 or higher. Pass at 8+, Fail below 8. With only a SchoolDigger percentile, the 85th and above passes and lower is Check. Ivanhoe Elementary counts as highly rated.
 - "Steep hillside": Check when the scan flags hillside; otherwise Pass.
 - Pool "room to build": Check unless lot size and yard layout are known (buyer confirmed Nov 26, 2026: room counts only when confirmed).
@@ -151,7 +151,7 @@ All P0 requirements below ship in v8.2.0. A listing is "Fit" only when every nee
 | Size | 3+ bedrooms and 2+ baths |
 | Office proxy (changed in 8.5.0) | 2,400+ sq ft living area, or a 7,000+ sq ft lot. Computed from `sf` and `lot_sf`; Fail when both are known and under; Check when either is missing |
 | Pool | An existing full in-ground pool, or room for a new 18×20 pool with access to build it; a plunge pool never counts |
-| Grocery | A full grocery within walking distance |
+| Grocery | Google Maps link only (8.18.0) |
 | School | A highly rated elementary within 2 miles |
 | Terrain | Not a steep hillside |
 | No HOA (new in 8.5.0) | No HOA. Listings with an HOA are not added by the scan; a buyer-added listing with a known HOA fails this row. The row shows only when HOA is known. |
@@ -201,7 +201,7 @@ Mortgage = principal and interest on price minus $1M cash, 7.3%, 30 years.
     - Financing screen: every eligible path × loan, ranked by 5-year after-tax profit vs the same cash in the market; the best 6 show with cash at close, after-tax monthly cash flow, DSCR, profit and annualized ROI. Loans tested: 30-yr fixed at 20%, 25%, 30% down and $1M down; 7/6 ARM; 1 and 2 discount points; conforming 10% and 5% down with PMI; FHA 3.5% down with MIP; conventional investment 25% down; DSCR 25% and 20% down.
     - PMI, MIP and points surface only when they beat the same path without them. Loans over the 2026 LA County limit for the unit count (1 unit $1,249,125; 2 units $1,599,375; 3 units $1,933,200; 4 units $2,402,625) and DSCR below the minimum are listed under “Not surfaced” with the reason.
 
-- [ ] **Offer-first drawer (new in 8.11.0).** The drawer leads with the offer decision. Top: Ready to offer / Not yet: n to resolve / Pass, with the offer range, walk-away price and list price. Then four tiles: fair value from sold comps (median $/sf × living area, with the 25th–75th percentile range, count and confidence), break-even vs market (highest price at which the best path and loan match the market return, found by bisection on price), ceiling (the lower of the two, buyer decision Nov 27, 2026) and leverage (days on market and price cuts, up to −4%). Then the best path at the opening offer (cash at close, after-tax monthly, 5-year vs market), the list of what must be resolved (failing or unconfirmed filters, fewer than 2 stars, missing comps, status), the sold comps with automated estimates and listing history, and finally Basics, Exit and Financing detail as collapsed sections.
+- [x] **Offer-first drawer (8.11.0): removed in 8.18.0.** The drawer now opens on the note, then Basics, Exit and Financing detail.
     - Opening offer = lower of ceiling and fair-value low, less leverage, never above list. Pass when a filter fails, when no price beats the market, or when the ceiling is more than 15% under list.
     - Rent saved: living there saves the rent for the same home, so owner paths count this home’s rent comps for the share you live in (input; 0 turns it off). Without rent comps, the price isn’t tested against the market and the listing shows “Needs comps”.
     - Resale uses the listing’s own trend if set, else the area trend (`area_trend`), else the LA fallback.
@@ -295,6 +295,7 @@ Next builds go in order of value to the buyer; each is one 0.1.0 increment.
 
 | Version | What changed |
 | --- | --- |
+| v8.18.0 | Removed suggested value (fair value, break-even, offer range) and sold-comps research; grocery is a Google Maps link, not a filter |
 | v8.17.0 | Free queue Action decides when Claude runs; one lean scan prompt (docs/scan-prompt.md) |
 | v8.16.1 | Pages deploys straight from the Action (no index.html commits, one deploy per change); scan PRs that change only data/listings.json and build without WARN merge themselves |
 | v8.16.0 | Pipeline view; data/config.json as the single source of scan criteria; geocoder checks zips; CHANGELOG.md |

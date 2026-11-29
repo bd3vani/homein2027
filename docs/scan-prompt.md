@@ -17,8 +17,8 @@ Listing check scan. Do only what data/queue.json lists.
    Never re-research config "fixed_facts". Then, with leftover budget, search config "search_areas" for new
    active listings meeting config criteria (skip "dropped_areas" and any HOA).
 4. For each item in "research" (and each new listing from step 3): open its input URL if it has one, else
-   search Zillow, Redfin, homes.com. Full research per PRD standing steps: filters, zip, rent comps (cf),
-   sold comps (val); reuse comps already in the same zip. Not found after 3 searches: add with price null and
+   search Zillow, Redfin, homes.com. Full research per PRD standing steps: filters, zip, rent comps (cf);
+   reuse rent comps already in the same zip. Not found after 3 searches: add with price null and
    note "Listing link not found"; never "not for sale".
 5. Ship early: after step 3's refresh and again after step 4, run python3 build.py, fix any WARN line,
    delete listing-check.html, commit only data/listings.json on branch scan-YYYY-MM-DD-HHMM, open a PR
