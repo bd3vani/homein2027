@@ -1,14 +1,386 @@
 {
+ "1080-los": {
+  "detail": "Trader Joe's, about 0.8 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.8
+ },
+ "112-avenue": {
+  "detail": "Superior Grocers, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Superior Grocers",
+  "result": "pass",
+  "walk_mi": 0.39
+ },
+ "11400-laurelcrest": {
+  "detail": "Nearest full grocery is Ralphs, about 1.0 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.02
+ },
+ "1163-geneva": {
+  "detail": "Trader Joe's, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.61
+ },
+ "11701-washington": {
+  "detail": "Northgate Market, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Northgate Market",
+  "result": "pass",
+  "walk_mi": 0.57
+ },
  "1221-lima": {
   "detail": "Smart & Final, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Smart & Final",
   "result": "pass",
   "walk_mi": 0.35
  },
+ "12507-westminster": {
+  "detail": "Mitsuwa Marketplace, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Mitsuwa Marketplace",
+  "result": "pass",
+  "walk_mi": 0.48
+ },
+ "12701-westminster": {
+  "detail": "Mitsuwa Marketplace, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Mitsuwa Marketplace",
+  "result": "pass",
+  "walk_mi": 0.62
+ },
+ "1356-journeys": {
+  "detail": "Nearest full grocery is Lotte Market, about 1.2 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Lotte Market",
+  "result": "fail",
+  "walk_mi": 1.16
+ },
+ "1417-ardmore": {
+  "detail": "Nearest full grocery is Ralphs, about 1.0 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.05
+ },
+ "1523-colina": {
+  "detail": "Nearest full grocery is Ralphs, about 2.0 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 2.01
+ },
+ "1606-glenmont": {
+  "detail": "Ralphs, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.6
+ },
+ "1740-foothill": {
+  "detail": "Vons, about 0.7 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.68
+ },
+ "1800-mountain": {
+  "detail": "Stater Bros., about 0.7 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Stater Bros.",
+  "result": "pass",
+  "walk_mi": 0.72
+ },
+ "1837-ayers": {
+  "detail": "Nearest full grocery is Raffi's Market, about 1.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Raffi's Market",
+  "result": "fail",
+  "walk_mi": 1.5
+ },
+ "1861-oakmont": {
+  "detail": "Nearest full grocery is Vons, about 2.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "fail",
+  "walk_mi": 2.41
+ },
+ "2018-kenneth": {
+  "detail": "Smart & Final Extra!, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Smart & Final Extra!",
+  "result": "pass",
+  "walk_mi": 0.52
+ },
+ "2265-23rd": {
+  "detail": "Whole Foods Market, about 0.3 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Whole Foods Market",
+  "result": "pass",
+  "walk_mi": 0.25
+ },
+ "2704-3rd": {
+  "detail": "Food 4 Less, about 0.2 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Food 4 Less",
+  "result": "pass",
+  "walk_mi": 0.18
+ },
+ "2961-angus": {
+  "detail": "Trader Joe's, about 0.1 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.1
+ },
  "329-niagara": {
   "detail": "Whole Foods Market, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Whole Foods Market",
   "result": "pass",
   "walk_mi": 0.56
+ },
+ "3305-community": {
+  "detail": "Vons, about 0.2 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.21
+ },
+ "3512-greenwood": {
+  "detail": "Mitsuwa Marketplace, about 0.9 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Mitsuwa Marketplace",
+  "result": "pass",
+  "walk_mi": 0.95
+ },
+ "3552-mevel": {
+  "detail": "Albertsons, about 0.9 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Albertsons",
+  "result": "pass",
+  "walk_mi": 0.94
+ },
+ "359-ridgewood": {
+  "detail": "HK Market, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "HK Market",
+  "result": "pass",
+  "walk_mi": 0.51
+ },
+ "369-san": {
+  "detail": "Trader Joe's, about 0.2 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.21
+ },
+ "3726-berwick": {
+  "detail": "Nearest full grocery is Trader Joe's, about 1.7 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "fail",
+  "walk_mi": 1.72
+ },
+ "3755-bentley": {
+  "detail": "Trader Joe's, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.62
+ },
+ "3830-buena": {
+  "detail": "Trader Joe's, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.42
+ },
+ "3835-shadow": {
+  "detail": "Whole Foods Market, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Whole Foods Market",
+  "result": "pass",
+  "walk_mi": 0.64
+ },
+ "3851-karen": {
+  "detail": "Nearest full grocery is Trader Joe's, about 1.9 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "fail",
+  "walk_mi": 1.91
+ },
+ "387-santa": {
+  "detail": "Ralphs, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.5
+ },
+ "3929-el": {
+  "detail": "Albertsons, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Albertsons",
+  "result": "pass",
+  "walk_mi": 0.38
+ },
+ "401-brockmont": {
+  "detail": "Ralphs, about 0.8 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.82
+ },
+ "4026-vista": {
+  "detail": "Albertsons, about 0.1 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Albertsons",
+  "result": "pass",
+  "walk_mi": 0.14
+ },
+ "404-randolph": {
+  "detail": "Ralphs, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.39
+ },
+ "4139-wilkinson": {
+  "detail": "Vons, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.59
+ },
+ "4161-marcasel": {
+  "detail": "Vons, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.51
+ },
+ "4217-stewart": {
+  "detail": "Vons, about 0.3 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.29
+ },
+ "4343-shadyglade": {
+  "detail": "Vons, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.58
+ },
+ "4520-kingswell": {
+  "detail": "Jon's Marketplace, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Jon's Marketplace",
+  "result": "pass",
+  "walk_mi": 0.4
+ },
+ "4799-bonvue": {
+  "detail": "Albertsons, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Albertsons",
+  "result": "pass",
+  "walk_mi": 0.63
+ },
+ "4805-alta": {
+  "detail": "Lotte Market, about 0.9 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Lotte Market",
+  "result": "pass",
+  "walk_mi": 0.93
+ },
+ "4845-denny": {
+  "detail": "Ralphs, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.53
+ },
+ "500-allen": {
+  "detail": "Nearest full grocery is Vons, about 1.2 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Vons",
+  "result": "fail",
+  "walk_mi": 1.15
+ },
+ "5045-willowcrest": {
+  "detail": "Ralphs, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.41
+ },
+ "507-venado": {
+  "detail": "Gelson's, about 1.0 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Gelson's",
+  "result": "pass",
+  "walk_mi": 0.97
+ },
+ "5107-ledge": {
+  "detail": "Ralphs, about 0.8 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.76
+ },
+ "520-citrus": {
+  "detail": "Sprouts Farmers Market, about 0.7 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Sprouts Farmers Market",
+  "result": "pass",
+  "walk_mi": 0.67
+ },
+ "5368-ocean": {
+  "detail": "Nearest full grocery is Ralphs, about 1.1 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.1
+ },
+ "5373-ocean": {
+  "detail": "Nearest full grocery is Ralphs, about 1.1 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.1
+ },
+ "5519-terrace": {
+  "detail": "Nearest full grocery is Ralphs, about 1.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.44
+ },
+ "631-pier": {
+  "detail": "Gelson's, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Gelson's",
+  "result": "pass",
+  "walk_mi": 0.4
+ },
+ "640-bohlig": {
+  "detail": "Ralphs, about 0.8 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.8
+ },
+ "6729-radford": {
+  "detail": "Trader Joe's, about 1.0 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.97
+ },
+ "706-navy": {
+  "detail": "Whole Foods Market, about 0.2 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Whole Foods Market",
+  "result": "pass",
+  "walk_mi": 0.25
+ },
+ "713-brown": {
+  "detail": "Nearest full grocery is Walmart Supercenter, about 1.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Walmart Supercenter",
+  "result": "fail",
+  "walk_mi": 1.45
+ },
+ "737-fuller": {
+  "detail": "Sprouts Farmers Market, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Sprouts Farmers Market",
+  "result": "pass",
+  "walk_mi": 0.47
+ },
+ "753-micheltorena": {
+  "detail": "El C Lollo Meat Market, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "El C Lollo Meat Market",
+  "result": "pass",
+  "walk_mi": 0.5
+ },
+ "805-crestmoore": {
+  "detail": "Erewhon, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Erewhon",
+  "result": "pass",
+  "walk_mi": 0.51
+ },
+ "814-kellogg": {
+  "detail": "Ani Grocery, about 1.0 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Ani Grocery",
+  "result": "pass",
+  "walk_mi": 0.96
+ },
+ "870-euclid": {
+  "detail": "Trader Joe's, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.47
+ },
+ "925-monarch": {
+  "detail": "Nearest full grocery is Trader Joe's, about 1.6 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "fail",
+  "walk_mi": 1.64
+ },
+ "975-pepperhill": {
+  "detail": "Trader Joe's, about 0.9 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.87
  }
 }
