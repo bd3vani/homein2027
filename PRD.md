@@ -1,4 +1,4 @@
-# Listing check v8.18.0 — PRD
+# Listing check v8.19.0 — PRD
 
 Nov 22, 2026 · Exported from the Claude Doc "Listing check v8.2.0 — PRD"
 
@@ -77,7 +77,7 @@ Read this section before changing Listing check. The rest of the PRD is the spec
 
 **Defaults for terms the buyer hasn't defined**
 
-- Grocery (buyer decision Nov 28, 2026): not researched and not a filter. Each listing links to a Google Maps search for groceries near its address.
+- Grocery (buyer decision Nov 28, 2026, 8.19.0): a filter again. Pass when a full grocery (OpenStreetMap shop=supermarket) is within a 1-mile walk, estimated as straight-line distance × 1.25; fail otherwise. The build looks it up once per listing from its coordinates and keeps it in data/grocery.json; scans don't research grocery. A manual "grocery" field on a listing wins. Each drawer links to a Google Maps grocery search to confirm by eye.
 - School "highly rated" (buyer decision Nov 26, 2026): the assigned elementary within 2 miles rates GreatSchools 8/10 or higher. Pass at 8+, Fail below 8. With only a SchoolDigger percentile, the 85th and above passes and lower is Check. Ivanhoe Elementary counts as highly rated.
 - "Steep hillside": Check when the scan flags hillside; otherwise Pass.
 - Pool "room to build": Check unless lot size and yard layout are known (buyer confirmed Nov 26, 2026: room counts only when confirmed).
@@ -151,7 +151,7 @@ All P0 requirements below ship in v8.2.0. A listing is "Fit" only when every nee
 | Size | 3+ bedrooms and 2+ baths |
 | Office proxy (changed in 8.5.0) | 2,400+ sq ft living area, or a 7,000+ sq ft lot. Computed from `sf` and `lot_sf`; Fail when both are known and under; Check when either is missing |
 | Pool | An existing full in-ground pool, or room for a new 18×20 pool with access to build it; a plunge pool never counts |
-| Grocery | Google Maps link only (8.18.0) |
+| Grocery | Full grocery within a 1-mile walk (OpenStreetMap, looked up once; Google Maps link to confirm) |
 | School | A highly rated elementary within 2 miles |
 | Terrain | Not a steep hillside |
 | No HOA (new in 8.5.0) | No HOA. Listings with an HOA are not added by the scan; a buyer-added listing with a known HOA fails this row. The row shows only when HOA is known. |
@@ -295,6 +295,7 @@ Next builds go in order of value to the buyer; each is one 0.1.0 increment.
 
 | Version | What changed |
 | --- | --- |
+| v8.19.0 | Grocery is a filter again: OpenStreetMap lookup once per listing at build, cached in data/grocery.json; Google Maps link kept |
 | v8.18.0 | Removed suggested value (fair value, break-even, offer range) and sold-comps research; grocery is a Google Maps link, not a filter |
 | v8.17.0 | Free queue Action decides when Claude runs; one lean scan prompt (docs/scan-prompt.md) |
 | v8.16.1 | Pages deploys straight from the Action (no index.html commits, one deploy per change); scan PRs that change only data/listings.json and build without WARN merge themselves |

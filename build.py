@@ -78,6 +78,47 @@ def _origin():
     except Exception as e: print("NOTE origin lookup failed:",str(e)[:80])
     return GEO.get("_origin")
 
+# Grocery: looked up once per listing from OpenStreetMap (free, no key) and kept in data/grocery.json.
+# Rule (buyer, Nov 28, 2026): a full grocery (OSM shop=supermarket) within a 1-mile walk.
+# Walk estimate = straight-line distance x 1.25 (assumption). The drawer also links to Google Maps to confirm.
+_GROF="data/grocery.json"
+try: GRO=json.load(open(_GROF))
+except Exception: GRO={}
+_GRO_NEW=False
+WALK=1.25
+def _mi(a,b):
+    import math
+    r=math.pi/180; dl=(b[0]-a[0])*r; dg=(b[1]-a[1])*r
+    h=math.sin(dl/2)**2+math.cos(a[0]*r)*math.cos(b[0]*r)*math.sin(dg/2)**2
+    return 2*3958.8*math.asin(math.sqrt(h))
+def grocery(addr,area,x):
+    """(result, detail) from the cache, else one OpenStreetMap lookup; None when no coordinates or no network."""
+    global _GRO_NEW
+    k=key(addr)
+    if k in GRO: return GRO[k]["result"],GRO[k]["detail"]
+    g=geo(addr,area,x)
+    if not g or not _GEO_NET[0]: return None
+    q=f'[out:json][timeout:25];(node["shop"="supermarket"](around:2400,{g["lat"]},{g["lng"]});way["shop"="supermarket"](around:2400,{g["lat"]},{g["lng"]}););out center tags;'
+    import time; time.sleep(1.5)  # be polite to the free Overpass server
+    try:
+        req=urllib.request.Request("https://overpass-api.de/api/interpreter",data=urllib.parse.urlencode({"data":q}).encode(),headers={"User-Agent":"listing-check (github.com/bd3vani/homein2027)"})
+        with urllib.request.urlopen(req,timeout=40) as r: els=json.load(r).get("elements",[])
+    except Exception as e:
+        print("NOTE grocery lookup failed; using cached results only:",str(e)[:80]); _GEO_NET[0]=False; return None
+    best=None
+    for el in els:
+        c=(el.get("lat"),el.get("lon")) if "lat" in el else ((el.get("center") or {}).get("lat"),(el.get("center") or {}).get("lon"))
+        if c[0] is None: continue
+        d=_mi((g["lat"],g["lng"]),c)*WALK
+        name=(el.get("tags") or {}).get("name") or "Unnamed supermarket"
+        if best is None or d<best[0]: best=(d,name)
+    today=datetime.now().strftime("%b %-d, %Y")
+    if best and best[0]<=1.0: res=("pass",f"{best[1]}, about {best[0]:.1f} mi walk (OpenStreetMap, {today})")
+    elif best: res=("fail",f"Nearest full grocery is {best[1]}, about {best[0]:.1f} mi walk (OpenStreetMap, {today})")
+    else: res=("fail",f"No full grocery within about 1.9 mi walk (OpenStreetMap, {today})")
+    GRO[k]={"result":res[0],"detail":res[1],"name":best[1] if best else None,"walk_mi":round(best[0],2) if best else None}; _GRO_NEW=True
+    return res
+
 def _geoattr(addr,area,x):
     g=geo(addr,area,x)
     return f' data-lat="{g["lat"]}" data-lng="{g["lng"]}" data-q="{E(g["q"])}"' if g else ""
@@ -109,6 +150,7 @@ def rows(price,x):
      ("3+ bed, 2+ bath","pass",size),
      ("2,400+ sf or 7,000+ sf lot",*office(x)),
      ("Pool: full in-ground, or room for 18×20 with access",*x.get("pool",("pass","In-ground pool stated in listing"))),
+     ("Full grocery within a 1-mile walk",*(x.get("grocery") or grocery(x["_addr"],x["_area"],x) or ("check","Not checked yet: no map location yet"))),
      ("Highly rated elementary within 2 mi",*x.get("school",("check","Not checked yet"))),
      ("Not a steep hillside",*x.get("terrain",("pass","Not flagged"))),
     ]+([("No HOA",*x["hoa"])] if x.get("hoa") else [])
@@ -163,6 +205,7 @@ def verdict(r):
 VT={"pass":"Fit","check":"Needs check","fail":"Not a fit"}
 panels=[];opts=[];groups={};keys={}
 for area,addr,price,url,x in L:
+    x["_addr"],x["_area"]=addr,area
     sid=slug(addr); r=rows(price,x); v=verdict(r)
     n=sum(1 for q in r if q[1]=="check")
     sub={"pass":"Meets every filter.","check":f"{n} filter{'s' if n>1 else ''} still to confirm.","fail":"Fails at least one filter."}[v]
@@ -182,7 +225,7 @@ for area,addr,price,url,x in L:
     ohp=("Open houses: "+"; ".join(o[1] for o in oh)+".") if oh else "No open house found."
     note=f'<p class="note">{E(ohp)}{(" "+E(x["note"])) if x.get("note") else ""}</p>'
     gq=urllib.parse.quote_plus(f"grocery store near {addr}, {x['zip'] if x.get('zip') else area}")
-    grocery=f' · <a href="https://www.google.com/maps/search/?api=1&amp;query={gq}" rel="noopener" target="_blank">Groceries nearby (Google Maps)</a>'
+    grolink=f' · <a href="https://www.google.com/maps/search/?api=1&amp;query={gq}" rel="noopener" target="_blank">Groceries nearby (Google Maps)</a>'
     link=f'<a href="{E(url)}" rel="noopener" target="_blank">Open listing</a>' if url else '<span class="muted">Listing link not captured in scan</span>'
     panels.append(f'''<article class="panel" id="{sid}" data-key="{key(addr)}" tabindex="-1">
 <p class="where">{E(area)}</p><h2>{E(addr)}</h2><div class="stars" role="group" aria-label="Your rating"><button type="button" class="star" data-n="1" aria-label="1 of 3 stars" aria-pressed="false">★</button><button type="button" class="star" data-n="2" aria-label="2 of 3 stars" aria-pressed="false">★</button><button type="button" class="star" data-n="3" aria-label="3 of 3 stars" aria-pressed="false">★</button><span class="shint">Each star is one person’s yes; 2 moves it to financing.</span></div>
@@ -193,7 +236,7 @@ for area,addr,price,url,x in L:
 <p class="ss2">{f"Mortgage is about ${m:,.0f} a month, so 3 months is about ${goal:,.0f}." if m is not None else "Mortgage not computed: list price not found."}</p>
 <div class="scroll"><table><thead><tr><th scope="col">Path</th><th scope="col">Result</th><th scope="col">Details</th></tr></thead><tbody>{etr}</tbody></table></div></details>
 <details class="dtl sup"><summary><span class="sk">Financing detail</span> <span class="ss">Income paths, loan screen, comps</span></summary><div class="finbox"></div></details>
-<p class="links">{link}{grocery}</p></article>''')
+<p class="links">{link}{grolink}</p></article>''')
 items=[]
 for area,lis in groups.items():
     lis.sort(key=lambda t:t[0])
@@ -229,5 +272,7 @@ tpl=open("src/index.template.html").read().replace("%SCANLABEL%",f"{_sd:%b} {_sd
 out=tpl.replace("%OPTS%","".join(opts)).replace("%ITEMS%","\n".join(items)).replace("%PANELS%","\n".join(panels)).replace("%COUNT%",str(len(L))).replace("%KEYS%",__import__("json").dumps(keys)).replace("%ORIGIN%",json.dumps(_origin()))
 open("listing-check.html","w").write(out)
 print(len(out))
+if _GRO_NEW:
+    json.dump(GRO,open(_GROF,"w"),indent=1,ensure_ascii=False,sort_keys=True)
 if _GEO_NEW and _GEO_NET[0]:
     json.dump(GEO,open(_GEOF,"w"),indent=1,ensure_ascii=False,sort_keys=True)
