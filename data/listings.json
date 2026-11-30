@@ -5189,7 +5189,6 @@
    "out": "Dropped by buyer Nov 30, 2026 (805 Crest / 805 Crestmoore Pl)"
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5227,7 +5226,6 @@
    "note": "Listed Nov 23, 2026 (MLS 26109569, Compass). Source: homes.com listing page, Nov 28, 2026."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5265,7 +5263,6 @@
    "note": "Listed Oct 4, 2026 at $1,649,000; cut to $1,599,000 Nov 11 (MLS 26875249, Beverly & Company). Source: homes.com listing page, Nov 28, 2026."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5303,7 +5300,6 @@
    "note": "Listed Nov 13, 2026 (MLS 26108119, Sotheby's); price history also shows Sep 20 at the same price. Source: homes.com listing page, Nov 28, 2026."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5341,7 +5337,6 @@
    "note": "Listed Nov 25, 2026 (MLS AR26249713, Keller Williams). Sold Apr 27, 2026 for $1,600,000. Source: homes.com listing page, Nov 28, 2026."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Assigned elementary listed as Carpenter (homes.com); rating not checked yet"
@@ -5370,7 +5365,6 @@
    "note": "Probate sale. Listed Oct 21, 2026 (MLS SR26225208, The Agency). No open house listed. Source: homes.com listing page, Nov 28, 2026."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5403,7 +5397,6 @@
    "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5436,7 +5429,6 @@
    "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5469,7 +5461,6 @@
    "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5502,7 +5493,6 @@
    "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5535,7 +5525,6 @@
    "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5568,7 +5557,6 @@
    "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5601,7 +5589,6 @@
    "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
   },
   {
-   "new": true,
    "school": {
     "result": "check",
     "detail": "Not checked yet"
@@ -5633,6 +5620,438 @@
    ],
    "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed.",
    "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 1.4 mi walk (limit 1.2)"
+  },
+  {
+   "neighborhood": "Burbank",
+   "address": "124 S Beachwood Dr",
+   "price": 1499000,
+   "zip": "91506",
+   "url": "https://www.zillow.com/homedetails/124-S-Beachwood-Dr-Burbank-CA-91506/20049793_zpid",
+   "size": "3 bd / 2 ba, 1,750 sf, 6,752 sf lot, built 1938",
+   "sf": 1750,
+   "lot_sf": 6752,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground gunite pool, replastered and retiled (Zillow, MLS PW26196111) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "William McKinley Elementary, GreatSchools 8/10, 0.5 mi (opened Nov 30, 2026); meets your 8+ bar"
+   },
+   "va": {
+    "result": "check",
+    "detail": "ADU plans approved, not built (Zillow)"
+   },
+   "note": "Zillow: listed Sep 14, 2026 at $1,699,999, now $1,499,000 (last cut Nov 24). Renovated, move-in ready. No HOA stated. No open house listed.",
+   "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "4445 Vantage Ave",
+   "price": 2150000,
+   "zip": "91604",
+   "url": "https://www.zillow.com/homedetails/4445-Vantage-Ave-Studio-City-CA-91604/20024117_zpid/",
+   "size": "3 bd / 3 ba, 2,200 sf, 9,347 sf lot, built 1953",
+   "sf": 2200,
+   "lot_sf": 9347,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground pool (Zillow facts, MLS 26867815) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Carpenter Community Charter, GreatSchools 10/10, 0.8 mi (opened Nov 30, 2026); meets your 8+ bar"
+   },
+   "note": "Zillow: one-level, cul-de-sac, HOA none. Listed Aug 3, 2026. No open house listed.",
+   "new": true
+  },
+  {
+   "neighborhood": "Burbank",
+   "address": "902 E Walnut Ave",
+   "price": 2589000,
+   "zip": "91501",
+   "url": "https://www.zillow.com/homedetails/902-E-Walnut-Ave-Burbank-CA-91501/20059047_zpid",
+   "size": "4 bd / 3.5 ba, 2,356 sf, 9,321 sf lot, built 1947",
+   "sf": 2356,
+   "lot_sf": 9321,
+   "pool": {
+    "result": "check",
+    "detail": "Pool, waterfall and jacuzzi stated; in-ground not explicit (Zillow) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing says 'located above Kenneth Rd'; slope not stated"
+   },
+   "note": "Price conflict: Zillow $2,589,000, Redfin pool page $2,495,000; Zillow may show an older listing. Confirm price and status. No HOA stated.",
+   "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "3102 Dona Sofia Dr",
+   "price": 2649000,
+   "zip": "91604",
+   "url": "https://www.zillow.com/homedetails/3102-Dona-Sofia-Dr-Studio-City-CA-91604/20031367_zpid/",
+   "size": "4 bd / 2.5 ba, 3,159 sf, 23,605 sf lot, built 1965",
+   "sf": 3159,
+   "lot_sf": 23605,
+   "pool": {
+    "result": "check",
+    "detail": "Private pool stated; in-ground not explicit (Zillow, MLS SR26207993) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Carpenter Community Charter, GreatSchools 10/10, 1.4 mi (opened Nov 30, 2026); meets your 8+ bar"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Cul-de-sac end with mountain view; slope not stated"
+   },
+   "note": "Zillow: listed Sep 24, 2026; 'opportunity to update, reimagine'. No HOA stated. No open house listed.",
+   "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "11944 Briarvale Ln",
+   "price": 2400000,
+   "zip": "91604",
+   "fixer": true,
+   "url": "https://www.century21.com/homes/detail/ca/studio-city/11944-briarvale-ln/lid-P00800000H2vIgCgnKRYdii9GtXMqHPRl2BYtxgK",
+   "size": "5 bd / 3.5–4 ba, 3,102 sf, 0.54 ac lot, built 1963",
+   "sf": 3102,
+   "lot_sf": 23522,
+   "pool": {
+    "result": "check",
+    "detail": "Swimming pool stated; in-ground not explicit (Century 21) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Carpenter Community Charter named 'just down the hill'; rating and assignment not shown"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Private driveway up to a flat pad, Fryman Canyon; hillside"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA not stated"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Needs TLC, sold as is (Century 21)"
+   },
+   "note": "Century 21 page (MLS SR25272721, last updated Mar 9, 2026) said $2,550,000; homes.com Studio City pool page shows $2,400,000 active. Status lower confidence; confirm.",
+   "new": true
+  },
+  {
+   "neighborhood": "Pasadena",
+   "address": "1070 Medford Rd",
+   "price": 1385000,
+   "zip": "91107",
+   "url": "https://www.compass.com/homedetails/1070-Medford-Rd-Pasadena-CA-91107/689427581501972945_lid/",
+   "size": "3 bd / 2 ba, 1,445 sf, 0.17 ac lot, built 1951",
+   "sf": 1445,
+   "lot_sf": 7405,
+   "pool": {
+    "result": "pass",
+    "detail": "Pool features: In Ground, Heated (Compass, MLS P1-29278) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Don Benito Fundamental School, GreatSchools 8/10, 0.4 mi (opened Nov 30, 2026); meets your 8+ bar"
+   },
+   "note": "Compass: Active, listed Oct 17, 2026, Association: No, one story, turnkey. Peek-a-boo mountain view, driveway slopes up. No open house listed.",
+   "new": true
+  },
+  {
+   "neighborhood": "Pasadena",
+   "address": "1563 Sierra Madre Villa Ave",
+   "price": 2000000,
+   "zip": "91107",
+   "url": "https://www.redfin.com/CA/Pasadena/1563-Sierra-Madre-Villa-Ave-91107/home/7266337",
+   "size": "3 bd / 2 ba, 2,227 sf, 21,973 sf lot, built 1958",
+   "sf": 2227,
+   "lot_sf": 21973,
+   "pool": {
+    "result": "pass",
+    "detail": "'Sparkling in-ground pool' (Redfin; Coldwell Banker: In-Ground, Private) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Don Benito Fundamental School, GreatSchools 8/10, 0.6 mi (opened Nov 30, 2026); meets your 8+ bar"
+   },
+   "note": "Redfin: listed Sep 14, 2026, $0 HOA. Room to expand. No upcoming open house.",
+   "new": true
+  },
+  {
+   "neighborhood": "Pasadena",
+   "address": "1038 La Presa Dr",
+   "price": 1990000,
+   "zip": "91107",
+   "url": "https://www.coldwellbankerhomes.com/ca/pasadena/1038-la-presa/pid_74313568/",
+   "size": "3 bd / 3 ba, 2,167 sf, 13,044 sf lot, built 1976",
+   "sf": 2167,
+   "lot_sf": 13044,
+   "pool": {
+    "result": "check",
+    "detail": "Pool: Yes, Private; in-ground not stated (Coldwell Banker, MLS AR26224883) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Carver Elementary (San Marino Unified), 0.5 mi; no rating shown. Confirm district."
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA not listed"
+   },
+   "note": "Coldwell Banker: Active, listed Oct 16, 2026. Pasadena address, San Marino schools. No upcoming open house.",
+   "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "1315 Beaudry Blvd",
+   "price": 2549000,
+   "zip": "91208",
+   "url": "https://www.soldbyarbi.com/idx/mls-sr26212624-1315_beaudry_blvd_glendale_ca_91208",
+   "size": "5 bd / 4 ba, 3,420 sf, 10,211 sf lot, built 1965",
+   "sf": 3420,
+   "lot_sf": 10211,
+   "pool": {
+    "result": "pass",
+    "detail": "Private in-ground pool (MLS SR26212624) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Glendale foothills, mountain views; slope not stated"
+   },
+   "note": "Active; cut from $2.65M on Nov 17, 2026. Oakmont CC area. No HOA stated. No open house listed.",
+   "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "2770 Mira Vista Dr",
+   "price": 1898000,
+   "zip": "91208",
+   "url": "https://www.movoto.com/glendale-ca/2770-mira-vista-dr-glendale-ca-91208-205_12017087/",
+   "size": "3 bd / 2 ba, 2,154 sf, 13,461 sf lot, built 1958",
+   "sf": 2154,
+   "lot_sf": 13461,
+   "pool": {
+    "result": "check",
+    "detail": "Pool stated; in-ground not specified (Movoto) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "fail",
+    "detail": "John C. Fremont Elementary, GreatSchools 7/10 (opened Nov 30, 2026); below your 8+ bar"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "'Perched high above the street', city-light views"
+   },
+   "note": "Movoto: Active, relisted Oct 14, 2026 after $2.19M and $2.0M. $0 HOA. Turnkey.",
+   "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "3614 E Chevy Chase Dr",
+   "price": 1900000,
+   "zip": "91206",
+   "url": "https://www.movoto.com/glendale-ca/3614-e-chevy-chase-dr-glendale-ca-91206/pid_ihtk9tv38g/",
+   "size": "4 bd / 3 ba, 2,340 sf, 19,967 sf lot, built 1973",
+   "sf": 2340,
+   "lot_sf": 19967,
+   "pool": {
+    "result": "check",
+    "detail": "Pool and spa stated; in-ground not specified (Movoto, MLS BB26234449) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Glenoaks Elementary, GreatSchools 6/10 (opened Nov 30, 2026); below your 8+ bar"
+   },
+   "note": "Movoto: Active, listed Nov 18, 2026. $0 HOA. Level lot, driveway slopes up.",
+   "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "2727 Hollister Ter",
+   "price": 1799000,
+   "zip": "91206",
+   "url": "https://www.movoto.com/glendale-ca/2727-hollister-ter-glendale-ca-91206-205_1202647/",
+   "size": "3 bd / 3.5 ba, 1,846–2,108 sf, 20,225 sf lot, built 1939",
+   "sf": 2108,
+   "lot_sf": 20225,
+   "pool": {
+    "result": "check",
+    "detail": "Private pool and spa; in-ground not specified (Movoto) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Glenoaks Elementary, GreatSchools 6/10 (opened Nov 30, 2026); below your 8+ bar"
+   },
+   "note": "Movoto: Active, listed Nov 18, 2026, $0 HOA. Sold Oct 24, 2025 for $1.443M (resale).",
+   "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "3600 Shannon Way",
+   "price": 1699000,
+   "zip": "91206",
+   "url": "https://www.movoto.com/glendale-ca/3600-shannon-way-glendale-ca-91206-205_2902549/",
+   "size": "4 bd / 2 ba, 1,848 sf, 11,437 sf lot, built 1969",
+   "sf": 1848,
+   "lot_sf": 11437,
+   "pool": {
+    "result": "check",
+    "detail": "'Sparkling pool', solar heat; in-ground not specified (Movoto, MLS GD26228278) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Glenoaks Elementary, GreatSchools 6/10 (opened Nov 30, 2026); below your 8+ bar"
+   },
+   "note": "Movoto: Active, cut from $1.85M on Nov 13, 2026. $0 HOA. Seller offers rate buy-down.",
+   "new": true
+  },
+  {
+   "neighborhood": "La Cañada Flintridge",
+   "address": "4812 Indianola Way",
+   "price": 1700000,
+   "zip": "91011",
+   "fixer": true,
+   "url": "https://www.weichert.com/139638394/",
+   "size": "3 bd / 2 ba, 2,430 sf, 11,185 sf lot, built 1948",
+   "sf": 2430,
+   "lot_sf": 11185,
+   "pool": {
+    "result": "pass",
+    "detail": "Private in-ground pool (Weichert, MLS P129694) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Elementary listed only by ID; not checked yet"
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Listed as Fixer: renovate, reconfigure or rebuild on an 11,185 sf flat lot (Weichert)"
+   },
+   "open_houses": [
+    {
+     "sort": 10110,
+     "label": "Tue Dec 1, 10 AM–2 PM"
+    },
+    {
+     "sort": 10514,
+     "label": "Sat Dec 5, 2–4 PM"
+    },
+    {
+     "sort": 10614,
+     "label": "Sun Dec 6, 2–4 PM"
+    }
+   ],
+   "note": "Weichert: Active, new Nov 30, 2026. HOA: no. Flat lot, single story.",
+   "new": true
+  },
+  {
+   "neighborhood": "La Crescenta",
+   "address": "3240 Los Olivos Ln",
+   "price": 1379000,
+   "zip": "91214",
+   "url": "https://www.homes.com/la-crescenta-ca/",
+   "size": "3 bd / 2 ba, 1,797 sf; lot not captured",
+   "sf": 1797,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground pool (homes.com La Crescenta results card) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA and property type not stated"
+   },
+   "note": "From homes.com search card only; listing page not read. Card shows 'Open house Sat 12–3 PM' with no date (likely Dec 5, unconfirmed).",
+   "new": true
+  },
+  {
+   "neighborhood": "Fairfax / Melrose",
+   "address": "6636 Colgate Ave",
+   "price": 2095000,
+   "zip": "90048",
+   "url": "https://www.nestseekers.com/5822423/6636-colgate-ave-los-angeles-ca-3br",
+   "size": "3 bd / 3 ba, 2,090 sf (homes.com), 0.1 ac lot",
+   "sf": 2090,
+   "lot_sf": 4356,
+   "pool": {
+    "result": "pass",
+    "detail": "Private, gated pool area off the primary suite (Nest Seekers) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "note": "Nest Seekers: For sale, single story, converted garage. Nest Seekers lists 6,050 sf (conflict). homes.com shows a $230K cut. No HOA stated.",
+   "new": true
+  },
+  {
+   "neighborhood": "Fairfax / Melrose",
+   "address": "345 N Martel Ave",
+   "price": 2495000,
+   "zip": "90036",
+   "url": "https://www.homes.com/los-angeles-ca/melrose-neighborhood/houses-for-sale/",
+   "size": "3 bd / 2 ba, 1,794 sf; lot not captured",
+   "sf": 1794,
+   "pool": {
+    "result": "check",
+    "detail": "homes.com card says '+ pool'; Compass card no pool mention (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA not stated"
+   },
+   "open_houses": [
+    {
+     "sort": 10111,
+     "label": "Tue Dec 1, 11 AM–2 PM"
+    }
+   ],
+   "note": "From homes.com and Compass search cards only; listing page not read. Open house date inferred from Tue on the card; confirm.",
+   "new": true
+  },
+  {
+   "neighborhood": "Palms",
+   "address": "3671 Tilden Ave",
+   "price": 2225000,
+   "zip": "90034",
+   "url": "https://www.redfin.com/CA/Los-Angeles/3671-Tilden-Ave-90034/home/6751596",
+   "size": "3–4 bd / 2–3 ba, 1,476 sf house plus 478 sf studio, 7,400 sf lot, built 1950",
+   "sf": 1954,
+   "lot_sf": 7400,
+   "pool": {
+    "result": "pass",
+    "detail": "'Swimmer's pool' on a large lot (Redfin) (opened Nov 30, 2026)"
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Charnock Road Elementary, GreatSchools 6/10, 0.2 mi (opened Nov 30, 2026); below your 8+ bar"
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Newly built 478 sf studio on site (Redfin)"
+   },
+   "note": "Redfin: listed Oct 5, 2026, $0 HOA. Page data looks stale; active status not reconfirmed.",
+   "new": true
   }
  ],
  "voters": [
