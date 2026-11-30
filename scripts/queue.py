@@ -18,6 +18,7 @@ def key(a):
 
 data = json.load(open("data/listings.json"))
 have = {key(x["address"]) for x in data["listings"]}
+have |= set(json.load(open("data/config.json")).get("ignore_keys", {}))
 scan = date.fromisoformat(data["scan_date"])
 today = datetime.now(ZoneInfo("America/Los_Angeles")).date()
 age = (today - scan).days
