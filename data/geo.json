@@ -1,4 +1,16 @@
 {
+ "1038-la": {
+  "lat": 34.130783,
+  "lng": -118.085119,
+  "q": "1038 LA PRESA DR, PASADENA, CA, 91107",
+  "src": "US Census geocoder"
+ },
+ "1070-medford": {
+  "lat": 34.164838,
+  "lng": -118.071599,
+  "q": "1070 MEDFORD RD, PASADENA, CA, 91107",
+  "src": "US Census geocoder"
+ },
  "1080-los": {
   "lat": 34.127154,
   "lng": -118.14117,
@@ -29,10 +41,22 @@
   "q": "11701 WASHINGTON BLVD, LOS ANGELES, CA, 90066",
   "src": "US Census geocoder"
  },
+ "11944-briarvale": {
+  "lat": 34.129287,
+  "lng": -118.392732,
+  "q": "11944 BRIARVALE LN, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
  "1221-lima": {
   "lat": 34.172987,
   "lng": -118.345998,
   "q": "1221 N LIMA ST, BURBANK, CA, 91505",
+  "src": "US Census geocoder"
+ },
+ "124-beachwood": {
+  "lat": 34.167707,
+  "lng": -118.320751,
+  "q": "124 S BEACHWOOD DR, BURBANK, CA, 91506",
   "src": "US Census geocoder"
  },
  "12507-westminster": {
@@ -45,6 +69,12 @@
   "lat": 34.006847,
   "lng": -118.441989,
   "q": "12701 WESTMINSTER AVE, LOS ANGELES, CA, 90066",
+  "src": "US Census geocoder"
+ },
+ "1315-beaudry": {
+  "lat": 34.193447,
+  "lng": -118.240747,
+  "q": "1315 BEAUDRY BLVD, GLENDALE, CA, 91208",
   "src": "US Census geocoder"
  },
  "1356-journeys": {
@@ -63,6 +93,12 @@
   "lat": 34.176119,
   "lng": -118.232096,
   "q": "1523 COLINA DR, GLENDALE, CA, 91208",
+  "src": "US Census geocoder"
+ },
+ "1563-sierra": {
+  "lat": 34.173044,
+  "lng": -118.081547,
+  "q": "1563 SIERRA MADRE VILLA AVE, PASADENA, CA, 91107",
   "src": "US Census geocoder"
  },
  "1606-glenmont": {
@@ -113,10 +149,34 @@
   "q": "2704 E 3RD ST, LOS ANGELES, CA, 90033",
   "src": "US Census geocoder"
  },
+ "2727-hollister": {
+  "lat": 34.154395,
+  "lng": -118.206976,
+  "q": "2727 HOLLISTER TER, GLENDALE, CA, 91206",
+  "src": "US Census geocoder"
+ },
+ "2770-mira": {
+  "lat": 34.187179,
+  "lng": -118.22508,
+  "q": "2770 MIRA VISTA DR, GLENDALE, CA, 91208",
+  "src": "US Census geocoder"
+ },
  "2961-angus": {
   "lat": 34.107304,
   "lng": -118.270384,
   "q": "2961 ANGUS ST, LOS ANGELES, CA, 90039",
+  "src": "US Census geocoder"
+ },
+ "3102-dona": {
+  "lat": 34.127247,
+  "lng": -118.374226,
+  "q": "3102 DONA SOFIA DR, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
+ "3240-los": {
+  "lat": 34.233722,
+  "lng": -118.249611,
+  "q": "3240 LOS OLIVOS LN, LA CRESCENTA, CA, 91214",
   "src": "US Census geocoder"
  },
  "329-niagara": {
@@ -129,6 +189,12 @@
   "lat": 34.228795,
   "lng": -118.25094,
   "q": "3305 COMMUNITY AVE, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
+ "345-martel": {
+  "lat": 34.077091,
+  "lng": -118.351161,
+  "q": "345 N MARTEL AVE, LOS ANGELES, CA, 90036",
   "src": "US Census geocoder"
  },
  "3512-greenwood": {
@@ -147,6 +213,24 @@
   "lat": 34.077554,
   "lng": -118.31466,
   "q": "359 N RIDGEWOOD PL, LOS ANGELES, CA, 90004",
+  "src": "US Census geocoder"
+ },
+ "3600-shannon": {
+  "lat": 34.178969,
+  "lng": -118.19905,
+  "q": "3600 SHANNON WAY, GLENDALE, CA, 91206",
+  "src": "US Census geocoder"
+ },
+ "3614-chevy": {
+  "lat": 34.179666,
+  "lng": -118.197262,
+  "q": "3614 E CHEVY CHASE DR, GLENDALE, CA, 91206",
+  "src": "US Census geocoder"
+ },
+ "3671-tilden": {
+  "lat": 34.016777,
+  "lng": -118.416946,
+  "q": "3671 TILDEN AVE, LOS ANGELES, CA, 90034",
   "src": "US Census geocoder"
  },
  "369-san": {
@@ -239,6 +323,12 @@
   "q": "4343 SHADYGLADE AVE, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
+ "4445-vantage": {
+  "lat": 34.150848,
+  "lng": -118.397636,
+  "q": "4445 VANTAGE AVE, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
  "4520-kingswell": {
   "lat": 34.10264,
   "lng": -118.287892,
@@ -255,6 +345,12 @@
   "lat": 34.214582,
   "lng": -118.211115,
   "q": "4805 ALTA CANYADA RD, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
+ "4812-indianola": {
+  "lat": 34.20482,
+  "lng": -118.190618,
+  "q": "4812 INDIANOLA WAY, LA CANADA FLINTRIDGE, CA, 91011",
   "src": "US Census geocoder"
  },
  "4845-denny": {
@@ -323,6 +419,12 @@
   "q": "640 BOHLIG RD, GLENDALE, CA, 91207",
   "src": "US Census geocoder"
  },
+ "6636-colgate": {
+  "lat": 34.07015,
+  "lng": -118.371607,
+  "q": "6636 COLGATE AVE, LOS ANGELES, CA, 90048",
+  "src": "US Census geocoder"
+ },
  "6729-radford": {
   "lat": 34.192947,
   "lng": -118.392215,
@@ -369,6 +471,12 @@
   "lat": 34.130935,
   "lng": -118.14271,
   "q": "870 S EUCLID AVE, PASADENA, CA, 91106",
+  "src": "US Census geocoder"
+ },
+ "902-walnut": {
+  "lat": 34.195245,
+  "lng": -118.309076,
+  "q": "902 E WALNUT AVE, BURBANK, CA, 91501",
   "src": "US Census geocoder"
  },
  "925-monarch": {
