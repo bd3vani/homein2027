@@ -1,11 +1,12 @@
 name: Queue scan work
 
-# Free, no-AI. Hourly: read the shared sheet and write data/queue.json,
+# Free, no-AI. Before each scan: read the shared sheet and write data/queue.json,
 # the exact list of work that needs Claude. Scans read it first and stop when it's empty.
 on:
   schedule:
-    # Hourly: GitHub delays or skips scheduled runs, so run often to keep the queue fresh before each scan.
-    - cron: "17 * * * *"
+    # About 45 min before each scan (7 AM, 11 AM, 5 PM, 9 PM Pacific). GitHub cron is UTC and can run late;
+    # these match Pacific Standard Time (until Mar 14, 2027).
+    - cron: "17 0,4,14,18 * * *"
   workflow_dispatch:
 
 permissions:

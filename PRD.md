@@ -42,7 +42,7 @@ Read this section before changing Listing check. The rest of the PRD is the spec
 
 **Standing scan step: cash-flow comps.** Every scheduled scan (daily and Thursday) also reads the Sheet's "stars" tab. For each starred listing (any rating, not removed) with no `cf` object in `data/listings.json`, research and add `cf`: city; units [{beds, baths, rent}] from rental comps; rent_src; adr (whole-home nightly rate for that size and area, from AirDNA, AirROI or BNBCalc); adr_src; cagr5 (neighborhood or city 5-year annual price growth from Zillow ZHVI or Redfin, as a decimal); cagr_src; pool_add {room, access, note} when there's no pool (true/false only when confirmed); hoa_mo; str_note; as_of. Cite only pages you opened and leave out what you can't find. List them in the PR under "Cash-flow comps added".
 
-**Scan queue (new in 8.17.0).** A free GitHub Action (`.github/workflows/queue.yml`, hourly, because GitHub delays scheduled runs) runs `scripts/queue.py`: it reads the shared sheet and writes `data/queue.json` with `research` (added addresses not yet in listings.json and not rejected), `refresh_due` (Monday or Thursday Pacific if not refreshed today, or data 4+ days old) and `work`. Scans read the queue first and stop when `work` is false. One scan task at those four times, prompt in `docs/scan-prompt.md`, replaces the daily and weekly tasks; other runs are on demand.
+**Scan queue (new in 8.17.0).** A free GitHub Action (`.github/workflows/queue.yml`, about 45 min before each scan at 7 AM, 11 AM, 5 PM and 9 PM Pacific) runs `scripts/queue.py`: it reads the shared sheet and writes `data/queue.json` with `research` (added addresses not yet in listings.json and not rejected), `refresh_due` (Monday or Thursday Pacific if not refreshed today, or data 4+ days old) and `work`. Scans read the queue first and stop when `work` is false. One scan task at those four times, prompt in `docs/scan-prompt.md`, replaces the daily and weekly tasks; other runs are on demand.
 
 **Single source of truth (new in 8.16.0).** `data/config.json` holds search areas, dropped areas, price range, beds, baths, the HOA rule, pool, school, grocery and office rules, fixed facts, refresh fields, comps rules and route settings. Scans read it; change criteria there. Where a scheduled task's own prompt disagrees with config.json, config.json wins.
 
@@ -295,7 +295,7 @@ Next builds go in order of value to the buyer; each is one 0.1.0 increment.
 
 | Version | What changed |
 | --- | --- |
-| v8.19.2 | Queue hourly; refresh and new-listing search Mon and Thu; ignore_keys |
+| v8.19.2 | Queue 45 min before each scan; refresh and new-listing search Mon and Thu; ignore_keys |
 | v8.19.1 | Grocery limit 1.2-mile walk; 8 listings over it dropped |
 | v8.19.0 | Grocery is a filter again: OpenStreetMap lookup once per listing at build, cached in data/grocery.json; Google Maps link kept |
 | v8.18.0 | Removed suggested value (fair value, break-even, offer range) and sold-comps research; grocery is a Google Maps link, not a filter |

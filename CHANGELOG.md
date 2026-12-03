@@ -3,7 +3,7 @@
 Newest first. Full history is in PRD.md under "Version history".
 
 ## 8.19.2 (Dec 3, 2026)
-- Queue runs hourly: GitHub had delayed it by up to 6 hours, so scans read a stale queue.
+- Queue runs about 45 min before each scan (6:17 AM, 10:17 AM, 4:17 PM, 8:17 PM Pacific), up from 13 min, since GitHub runs scheduled jobs late.
 - Refresh and new-listing search run Monday and Thursday, not just Thursday.
 - 805 Crest no longer re-queued.
 
