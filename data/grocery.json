@@ -143,6 +143,12 @@
   "result": "pass",
   "walk_mi": 0.25
  },
+ "238-bicknell": {
+  "detail": "Trader Joe's, about 0.8 mi walk (OpenStreetMap, Dec 3, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.83
+ },
  "2704-3rd": {
   "detail": "Food 4 Less, about 0.2 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Food 4 Less",

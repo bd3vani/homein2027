@@ -143,6 +143,12 @@
   "q": "2265 23RD ST, SANTA MONICA, CA, 90405",
   "src": "US Census geocoder"
  },
+ "238-bicknell": {
+  "lat": 34.006772,
+  "lng": -118.487453,
+  "q": "238 BICKNELL AVE, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
  "2704-3rd": {
   "lat": 34.039633,
   "lng": -118.207411,
