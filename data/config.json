@@ -67,5 +67,8 @@
   "start": "first open window"
  },
  "grocery": "Filter: a full grocery (OpenStreetMap shop=supermarket) within a 1.2-mile walk (raised from 1 mile Nov 29, 2026) (straight line x 1.25). Looked up once at build when a listing has coordinates, kept in data/grocery.json. A manual \"grocery\" field on a listing wins. Drawer links to Google Maps to confirm.",
- "grocery_max_walk_mi": 1.2
+ "grocery_max_walk_mi": 1.2,
+ "ignore_keys": {
+  "805-crest": "Buyer dropped 805 Crest / 805 Crestmoore Pl, Nov 30, 2026"
+ }
 }
