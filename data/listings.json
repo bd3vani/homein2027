@@ -6014,6 +6014,101 @@
    },
    "note": "Redfin: listed Oct 5, 2026, $0 HOA. Page data looks stale; active status not reconfirmed. Under contract Dec 3, 2026 (Zillow shows Contingent since Nov 18, 2026).",
    "new": true
+  },
+  {
+   "neighborhood": "La Cañada Flintridge",
+   "address": "1715 La Barranca Rd",
+   "price": 1388500,
+   "zip": "91011",
+   "url": "https://www.redfin.com/CA/La-Canada-Flintridge/1715-La-Barranca-Rd-91011/home/7246540",
+   "size": "3 bd / 2 ba, 1,722 sf, 6,216 sf lot, built 1955",
+   "sf": 1722,
+   "lot_sf": 6216,
+   "pool": {
+    "result": "pass",
+    "detail": "'Refinished pool' (Redfin listing, MLS P1-28912); public record Pool: Yes (PropertyShark) (opened Dec 3, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Palm Crest Elementary, GreatSchools 10/10, 0.9 mi (Redfin, opened Dec 3, 2026); meets your GreatSchools 8+ bar"
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "End of a quiet cul-de-sac; no hillside language (Redfin)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "1,722 sf on a 6,216 sf lot; no ADU or fixer language (Redfin)"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "$0 HOA (Redfin)"
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 3,
+      "baths": 2.0,
+      "rent": 6031,
+      "n": 6,
+      "comps": [
+       {
+        "addr": "4450 St Francis Pl, La Cañada Flintridge 91011",
+        "rent": 6000,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1640,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "4828 Grand Ave, La Cañada Flintridge 91011",
+        "rent": 5888,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1760,
+        "src": "homes.com"
+       },
+       {
+        "addr": "2260 Los Amigos St, La Cañada Flintridge 91011",
+        "rent": 7500,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1912,
+        "src": "homes.com"
+       },
+       {
+        "addr": "5036 Westslope Ln, La Cañada Flintridge 91011",
+        "rent": 6700,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1617,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "2279 Saranne St, La Cañada Flintridge 91011",
+        "rent": 4600,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1547,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "4913 Revlon Dr, La Cañada Flintridge 91011",
+        "rent": 5500,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1480,
+        "src": "apartments.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2–2.5 ba, 1,550–2,000 sf, La Cañada Flintridge; same neighborhood or zip, distance not measured)",
+    "as_of": "2026-11-27",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "Redfin La Cañada pool page shows For sale at $1,388,500 (Dec 3, 2026). The Redfin listing page is a stale Coming Soon snapshot at $1,548,500 (Sep 20, 2026), so the cut and Active status are not confirmed on the listing itself. Ramsey Shilling. Rent comps reused from 369 San Juan Way (same zip, 3 bd / 2 ba). No open house found Dec 3–13.",
+   "new": true
   }
  ],
  "voters": [
