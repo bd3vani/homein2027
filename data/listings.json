@@ -6211,7 +6211,8 @@
    },
    "fixer": true,
    "note": "New listing at $2,399,999, MLS PW26197113, Reaz Realty. Tenant-occupied and sold with tenants in place: you couldn't move in right away. Sources: Redfin, homes.com, RE/MAX snippets, Dec 3, 2026.",
-   "new": true
+   "new": true,
+   "out": "Dropped by buyer Dec 3, 2026: freeway noise (between the 101 and 170)"
   }
  ],
  "voters": [
