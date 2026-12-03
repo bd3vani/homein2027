@@ -1,5 +1,5 @@
 {
- "scan_date": "2026-11-28",
+ "scan_date": "2026-12-03",
  "_fields": "open_houses.sort encodes date+hour: 2114 = Nov 21 at 14:00; 10613 = Dec 6 at 13:00. pool/grocery/school/terrain/va/str_ = {result: pass|check|fail, detail}. size, note, new are plain values. price_exempt: text; when set, a price outside $1.3M–$2.75M passes (buyer exemption). price may be null when no listing link is found (price row shows Check). hoa: optional {result, detail}; when set it adds a \"No HOA\" row (fail = has an HOA). sf and lot_sf: living area and lot in square feet (numbers) for the 2,400 sf / 7,000 sf lot row; missing = Check. fixer: true tags a fixer (Fixer chip; listed first in its open-house slot, office-proxy passes first). cf: cash-flow comps for starred listings {city, units:[{beds,baths,rent}], rent_src, adr (whole-home nightly), adr_src, cagr5 (5-yr annual price growth, decimal), cagr_src, pool_add:{room,access:true|false|null,note}, hoa_mo, str_note, as_of}. Missing cf = comps not filled yet. out: text; listing ruled out by the buyer. Kept in the data, left off the page. cf.units[].rent: average of the comps listed in cf.units[].comps [{addr,rent,beds,baths,sf,src}] (actual rental listings); cf.units[].n = comp count. voters (top level): the three group voters, in order. val: valuation inputs {status, list_date, list_hist:[{date,price,event}], avm:[{src,value}], comps:[{addr,price,date,beds,baths,sf,src}] (recent sales within ~1 mi, similar beds/size), note, as_of}. area_trend (top level): 5-yr annual price growth by neighborhood, _default for the rest; cf.cagr5 overrides it.",
  "listings": [
   {
@@ -478,7 +478,13 @@
     "rent_as_of": "2026-11-27"
    },
    "zip": "91505",
-   "note": "Active Nov 28, 2026 (homes.com Burbank pool page, Nov 28, 2026)."
+   "note": "Active Dec 3, 2026 (homes.com Burbank houses-for-sale; card shows Sun 12–3 PM, taken as Dec 6).",
+   "open_houses": [
+    {
+     "sort": 10612,
+     "label": "Sun Dec 6, 12–3 PM"
+    }
+   ]
   },
   {
    "neighborhood": "Burbank",
@@ -684,7 +690,7 @@
     "result": "check",
     "detail": "Small 1,493 sf house; lot size unknown"
    },
-   "note": "42 days on Zillow. Property page not opened. Active Nov 28, 2026 (homes.com Burbank pool page, Nov 28, 2026).",
+   "note": "42 days on Zillow. Property page not opened. Active Dec 3, 2026 (homes.com Burbank houses-for-sale).",
    "sf": 1493,
    "cf": {
     "units": [
@@ -765,7 +771,7 @@
     "result": "check",
     "detail": "Listing headline mentions an ADU but gives no details. An existing ADU is not added room"
    },
-   "note": "A search snippet from Orchard says Off Market (page not opened); confirm status. Active Nov 28, 2026 (homes.com Studio City pool page (shows $49K drop), Nov 28, 2026).",
+   "note": "A search snippet from Orchard says Off Market (page not opened); confirm status. Active Dec 3, 2026 (homes.com Toluca Terrace pool page).",
    "sf": 2797,
    "lot_sf": 8276,
    "cf": {
@@ -843,16 +849,6 @@
     "result": "check",
     "detail": "3,012 sf on a 6,261 sf lot. No guest house or ADU"
    },
-   "open_houses": [
-    {
-     "sort": 2813,
-     "label": "Sat Nov 28, 1–4 PM"
-    },
-    {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–4 PM"
-    }
-   ],
    "sf": 3012,
    "lot_sf": 6261,
    "cf": {
@@ -911,7 +907,7 @@
     "rent_as_of": "2026-11-27"
    },
    "zip": "91601",
-   "note": "Active Nov 28, 2026 (homes.com North Hollywood open houses (Sat 1–4 PM), Nov 28, 2026; Sun from Nov 26 scan)."
+   "note": "Active Dec 3, 2026 (homes.com Toluca Terrace pool page)."
   },
   {
    "neighborhood": "Studio City",
@@ -985,7 +981,7 @@
     "rent_as_of": "2026-11-27"
    },
    "zip": "91604",
-   "note": "Active Nov 28, 2026 (homes.com Studio City pool page (shows $100K drop), Nov 28, 2026)."
+   "note": "Status not reconfirmed Dec 3, 2026 (not on homes.com Studio City pool or houses-for-sale pages; Coldwell Banker shows only a 2025 lease)."
   },
   {
    "neighborhood": "Glendale",
@@ -1063,7 +1059,7 @@
     "rent_as_of": "2026-11-27"
    },
    "zip": "91202",
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
+   "note": "Active Dec 3, 2026 (Zillow 91202 houses page)."
   },
   {
    "neighborhood": "Glendale",
@@ -1083,7 +1079,7 @@
     "result": "pass",
     "detail": "40-ft pool and spa; private in-ground black-bottom pool (listing description)"
    },
-   "note": "Price cut $100,000 on Nov 12 (Zillow). Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Price cut $100,000 on Nov 12 (Zillow). Active Dec 3, 2026 (Zillow 91207 page).",
    "sf": 2585,
    "lot_sf": 7018,
    "cf": {
@@ -1252,7 +1248,7 @@
     "result": "pass",
     "detail": "Private in-ground pool plus in-ground spa"
    },
-   "note": "Price dropped to $1,775,000 (homes.com, Zillow, Nov 26). Price $1,775,000 → $1,895,000 (homes.com Glendale pool page, Nov 28, 2026). Active Nov 28, 2026 (homes.com Glendale pool page, Nov 28, 2026).",
+   "note": "Price dropped to $1,775,000 (homes.com, Zillow, Nov 26). Price $1,775,000 → $1,895,000 (homes.com Glendale pool page, Nov 28, 2026). Active Dec 3, 2026 (Zillow 91202 houses page shows $1,775,000 against $1,895,000 on homes.com Nov 28; price conflict, confirm).",
    "sf": 2320,
    "lot_sf": 10291,
    "cf": {
@@ -1330,7 +1326,7 @@
     "result": "pass",
     "detail": "Private in-ground pool ('sparkling sun filled pool' in rear yard)"
    },
-   "note": "One Elliman field lists 1 bath against 2 in the details; confirm. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "One Elliman field lists 1 bath against 2 in the details; confirm. Active Dec 3, 2026 (Zillow 91202 houses page).",
    "sf": 1788,
    "lot_sf": 7207,
    "fixer": true,
@@ -1394,7 +1390,8 @@
     "str_note": "Glendale allows hosted home-sharing only; whole-home rentals banned (Ord. 5941)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "91202"
   },
   {
    "neighborhood": "Glendale",
@@ -1581,7 +1578,7 @@
     "result": "check",
     "detail": "Lot size unknown"
    },
-   "note": "35 days on Zillow. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "35 days on Zillow. Active Dec 3, 2026 (Zillow listing page).",
    "sf": 1752,
    "cf": {
     "units": [
@@ -1637,7 +1634,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2 ba, 1,750–2,300 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "91201"
   },
   {
    "neighborhood": "Glendale",
@@ -1661,7 +1659,7 @@
     "result": "check",
     "detail": "Not checked yet"
    },
-   "note": "$196K price drop (homes.com); 127 days on Zillow. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "$196K price drop (homes.com); 127 days on Zillow. Active Dec 3, 2026 (Zillow listing page).",
    "sf": 2137,
    "cf": {
     "units": [
@@ -1725,15 +1723,16 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Glendale; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "91207"
   },
   {
    "neighborhood": "La Crescenta",
    "address": "3305 Community Ave",
-   "price": 1500000,
+   "price": 1575575,
    "url": "",
    "size": "4 bd / 3 ba, 1,951–2,542 sf (Redfin cache, conflicting)",
-   "note": "Status not re-confirmed in the Nov 26 scan (listing pages blocked or stale); confirm it is still active. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Status not re-confirmed in the Nov 26 scan (listing pages blocked or stale); confirm it is still active. Active Dec 3, 2026 (homes.com 91214 page shows $1,575,575, up from $1,500,000; date of change not shown).",
    "pool": {
     "result": "pass",
     "detail": "In-ground pool stated in listing (Nov 21 scan; not re-confirmed Nov 26)"
@@ -1793,7 +1792,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2.5–3 ba, ~1,950–2,150 sf, La Crescenta; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "91214"
   },
   {
    "neighborhood": "La Crescenta",
@@ -1817,7 +1817,7 @@
     "result": "check",
     "detail": "Not checked yet"
    },
-   "note": "Price cut $100,000 on Nov 21, 2026 (Zillow). Active Nov 28, 2026 (homes.com La Crescenta pool page, Nov 28, 2026).",
+   "note": "Price cut $100,000 on Nov 21, 2026 (Zillow). Active Dec 3, 2026 (homes.com 91214 pool page).",
    "sf": 2872,
    "lot_sf": 9244,
    "cf": {
@@ -1893,11 +1893,11 @@
    },
    "open_houses": [
     {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–3 PM"
+     "sort": 10513,
+     "label": "Sat Dec 5, 1–3 PM"
     }
    ],
-   "note": "Zillow uses the 'Glendale, CA 91214' address; homes.com says La Crescenta. Active Nov 28, 2026 (homes.com La Crescenta pool page, Nov 28, 2026).",
+   "note": "Zillow uses the 'Glendale, CA 91214' address; homes.com says La Crescenta. Active Dec 3, 2026 (Compass Crescenta Highlands and homes.com La Crescenta open houses).",
    "sf": 1600,
    "cf": {
     "units": [
@@ -1970,7 +1970,7 @@
     "result": "check",
     "detail": "Not checked yet"
    },
-   "note": "$100K price drop; 100 days on Zillow. Active Nov 28, 2026 (homes.com La Crescenta pool page, Nov 28, 2026).",
+   "note": "$100K price drop; 100 days on Zillow. Active Dec 3, 2026 (homes.com 91214 pool page).",
    "sf": 2130,
    "cf": {
     "units": [
@@ -2177,7 +2177,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
+   "note": "Active Dec 3, 2026 (Redfin La Cañada pool page).",
+   "zip": "91011"
   },
   {
    "neighborhood": "Pasadena",
@@ -2250,7 +2251,9 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
+   "note": "Off market Dec 3, 2026 (Compass listing page).",
+   "zip": "91106",
+   "out": "Not for sale: withdrawn Nov 30, 2026 at $2,375,000 (Compass; homes.com shows not listed for sale). Scan Dec 3, 2026"
   },
   {
    "neighborhood": "Pasadena",
@@ -2327,7 +2330,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
+   "note": "Active Dec 3, 2026 (homes.com Pasadena private-pool page only; moderate confidence).",
+   "zip": "91106"
   },
   {
    "neighborhood": "Pasadena",
@@ -2351,7 +2355,7 @@
     "result": "check",
     "detail": "New ADU and a 12x20 workshop already built, so less upside"
    },
-   "note": "Price cut to $1,898,000 on Oct 11 (Trulia). Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Price cut to $1,898,000 on Oct 11 (Trulia). Active Dec 3, 2026 (homes.com listing page).",
    "sf": 2340,
    "lot_sf": 9256,
    "cf": {
@@ -2408,7 +2412,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2.5–3 ba, 2,300–2,650 sf, Pasadena; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "91106"
   },
   {
    "neighborhood": "Pasadena",
@@ -2432,7 +2437,7 @@
     "result": "pass",
     "detail": "0.38-acre lot with rear alley; listing mentions a possible second dwelling, subject to city approval"
    },
-   "note": "Listed Nov 19, 2026 (MLS P1-29639, eXp). 1924 Wallace Neff Spanish Revival in the North Pasadena Heights Landmark District (design limits). It last housed a preschool (closed 2026), so confirm residential use and condition. Only 1 full bath. Trust sale; cash or cash to new loan. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Listed Nov 19, 2026 (MLS P1-29639, eXp). 1924 Wallace Neff Spanish Revival in the North Pasadena Heights Landmark District (design limits). It last housed a preschool (closed 2026), so confirm residential use and condition. Only 1 full bath. Trust sale; cash or cash to new loan. Active Dec 3, 2026 (Zillow listing page; private tours only).",
    "sf": 3887,
    "lot_sf": 16552,
    "cf": {
@@ -2490,7 +2495,7 @@
     "result": "check",
     "detail": "Updated ranch; no ADU mentioned"
    },
-   "note": "MLS 26102157, 1948 ranch in Hastings Ranch, 14 days on market. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "MLS 26102157, 1948 ranch in Hastings Ranch, 14 days on market. Active Dec 3, 2026 (homes.com 91107 open houses; card shows Sat 2–4 PM, taken as Dec 5).",
    "sf": 2639,
    "lot_sf": 13716,
    "cf": {
@@ -2548,12 +2553,18 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "zip": "91107"
+   "zip": "91107",
+   "open_houses": [
+    {
+     "sort": 10514,
+     "label": "Sat Dec 5, 2–4 PM"
+    }
+   ]
   },
   {
    "neighborhood": "Pasadena",
    "address": "975 Pepperhill Rd",
-   "price": 1525000,
+   "price": 1499000,
    "url": "https://www.homes.com/pasadena-ca/pool/p2",
    "size": "3 bd / 2 ba, 1,594 sf, about 8,500 sf lot",
    "pool": {
@@ -2572,7 +2583,7 @@
     "result": "check",
     "detail": "Small house on an about 8,500 sf lot; ADU room not confirmed"
    },
-   "note": "Price per the homes.com pool search ($50K drop, 'New Price!'). Last sold Mar 2023 for $1,480,000 (Nourmand). I could not open its own listing page. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Price per the homes.com pool search ($50K drop, 'New Price!'). Last sold Mar 2023 for $1,480,000 (Nourmand). I could not open its own listing page. Active Dec 3, 2026 (three homes.com Pasadena pages show $1,499,000, down from $1,525,000 (date not shown), open Sun 1–4 PM, taken as Dec 6).",
    "sf": 1594,
    "lot_sf": 8500,
    "cf": {
@@ -2629,7 +2640,14 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2 ba, 1,600–2,400 sf, Pasadena; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "open_houses": [
+    {
+     "sort": 10613,
+     "label": "Sun Dec 6, 1–4 PM"
+    }
+   ],
+   "zip": "91107"
   },
   {
    "neighborhood": "Larchmont / Hancock Park",
@@ -2655,7 +2673,7 @@
     "result": "pass",
     "detail": "Listed as a fixer-style opportunity needing updating"
    },
-   "note": "The Sun Dec 6 open house is from the Nov 21 scan (homes.com) and could not be reconfirmed Nov 26. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "The Sun Dec 6 open house is from the Nov 21 scan (homes.com) and could not be reconfirmed Nov 26. Active Dec 3, 2026 (Pacific Playa listing page; the Sun Dec 6 open house is not reconfirmed).",
    "sf": 2476,
    "lot_sf": 6802,
    "fixer": true,
@@ -2713,7 +2731,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Hancock Park / Larchmont; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "90004"
   },
   {
    "neighborhood": "Larchmont / Hancock Park",
@@ -2737,7 +2756,7 @@
     "result": "check",
     "detail": "Small 1,519 sf house; lot size unknown"
    },
-   "note": "Two homes.com pages disagree on price: $1,825,000 vs $1,849,000. Hancock Park-adjacent (90036). Confirm price and status on the listing itself. Active Nov 28, 2026 (homes.com Hancock Park pool page ($1,825,000; shows a $30K price increase), Nov 28, 2026).",
+   "note": "Two homes.com pages disagree on price: $1,825,000 vs $1,849,000. Hancock Park-adjacent (90036). Confirm price and status on the listing itself. Active Dec 3, 2026 (homes.com Hancock Park pool page and Compass).",
    "sf": 1519,
    "cf": {
     "units": [
@@ -2843,7 +2862,14 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
+   "note": "Active Dec 3, 2026 (Zillow listing page and Zillow Silver Lake open houses (Sun Dec 6, 2–4 PM)).",
+   "open_houses": [
+    {
+     "sort": 10614,
+     "label": "Sun Dec 6, 2–4 PM"
+    }
+   ],
+   "zip": "90026"
   },
   {
    "neighborhood": "Los Feliz",
@@ -2854,12 +2880,6 @@
     "result": "check",
     "detail": "8,805 sf lot, but hillside, so building costs more"
    },
-   "open_houses": [
-    {
-     "sort": 10111,
-     "label": "Tue Dec 1, 11 AM–2 PM"
-    }
-   ],
    "size": "8,805 sf lot",
    "pool": {
     "result": "pass",
@@ -2873,7 +2893,7 @@
     "result": "fail",
     "detail": "Los Feliz STEMM Magnet 5/10, 0.7 mi (GreatSchools via Zillow); below your GreatSchools 8+ bar"
    },
-   "note": "homes.com lists the Tuesday 11 AM–2 PM open house without a date; taken as Tue Dec 1. Active Nov 28, 2026 (homes.com Los Feliz open houses ($195K drop shown), Nov 28, 2026).",
+   "note": "homes.com lists the Tuesday 11 AM–2 PM open house without a date; taken as Tue Dec 1. Active Dec 3, 2026 (Zillow listing page).",
    "lot_sf": 8805,
    "zip": "90027",
    "sf": 2272
@@ -2892,7 +2912,7 @@
     "result": "pass",
     "detail": "Franklin Ave Elementary, 93.5th pct, about 0.3 mi"
    },
-   "note": "Price cut from $2,149,500. Zillow lists Los Feliz STEMM (5/10, 0.3 mi) as the nearest school; confirm the assigned school before relying on the school pass. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Price cut from $2,149,500. Zillow lists Los Feliz STEMM (5/10, 0.3 mi) as the nearest school; confirm the assigned school before relying on the school pass. Active Dec 3, 2026 (Zillow listing page; relisted Nov 16 at $1,995,000).",
    "terrain": {
     "result": "pass",
     "detail": "No slope described; landscaped lot with long driveway"
@@ -2956,19 +2976,14 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3–4.5 ba, 2,000–3,300 sf, Silver Lake / Los Feliz; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "90027"
   },
   {
    "neighborhood": "Fairfax / Melrose",
    "address": "737 N Fuller Ave",
    "price": 2550000,
    "url": "https://www.homes.com/property/737-n-fuller-ave-los-angeles-ca/vggqyhpwj9qqy/",
-   "open_houses": [
-    {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–4 PM"
-    }
-   ],
    "size": "3 bd / 3 ba, sf not stated, 8,246 sf lot",
    "pool": {
     "result": "pass",
@@ -3038,7 +3053,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read)."
+   "note": "Active Dec 3, 2026 (Compass listing page).",
+   "zip": "90046"
   },
   {
    "neighborhood": "Mar Vista",
@@ -3108,7 +3124,13 @@
     "rent_as_of": "2026-11-27"
    },
    "zip": "90066",
-   "note": "Active Nov 28, 2026 (homes.com Mar Vista pool page, Nov 28, 2026)."
+   "note": "Active Dec 3, 2026 (Zillow listing page and Zillow 90066 page (open Sun 1–3 PM, 12/6)).",
+   "open_houses": [
+    {
+     "sort": 10613,
+     "label": "Sun Dec 6, 1–3 PM"
+    }
+   ]
   },
   {
    "neighborhood": "Mar Vista",
@@ -3124,7 +3146,7 @@
     "result": "pass",
     "detail": "Fully permitted detached ADU of about 400 sf with its own bath and separate address"
    },
-   "note": "Private tours only. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Private tours only. Off market Dec 3, 2026 (Movoto listing page).",
    "sf": 1580,
    "lot_sf": 8354,
    "cf": {
@@ -3174,7 +3196,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "zip": "90066"
+   "zip": "90066",
+   "out": "Not for sale: Movoto shows it off market after an Oct 15, 2026 cut to $1,850,000. Scan Dec 3, 2026"
   },
   {
    "neighborhood": "Cheviot Hills",
@@ -3491,7 +3514,7 @@
     "result": "check",
     "detail": "10,464 sf lot with a 3,200 sf house just renovated with permitted additions; ADU room depends on the slope"
    },
-   "note": "Added by you Nov 22, 2026. Listed at $3,495,000 (MLS SB26242175). A 1–5 PM open house is listed; date not confirmed. Status not re-confirmed in the Nov 26 scan (listing pages blocked or stale); confirm it is still active. Not re-confirmed Nov 26 (Redfin returned an error). Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Added by you Nov 22, 2026. Listed at $3,495,000 (MLS SB26242175). A 1–5 PM open house is listed; date not confirmed. Status not re-confirmed in the Nov 26 scan (listing pages blocked or stale); confirm it is still active. Not re-confirmed Nov 26 (Redfin returned an error). Active Dec 3, 2026 (Zillow Silver Lake open houses (Sat Dec 5, 1–4 PM)).",
    "sf": 3200,
    "lot_sf": 10464,
    "cf": {
@@ -3549,7 +3572,13 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "zip": "90039"
+   "zip": "90039",
+   "open_houses": [
+    {
+     "sort": 10513,
+     "label": "Sat Dec 5, 1–4 PM"
+    }
+   ]
   },
   {
    "neighborhood": "La Cañada Flintridge",
@@ -3718,7 +3747,7 @@
     "result": "check",
     "detail": "0.42 ac lot may allow an ADU; slope unknown"
    },
-   "note": "Seen Nov 26, 2026 on Redfin only, which may be a cached page. Not on Zillow's LCF pool page 1 (two cards did not load). Confirm it is still active. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Seen Nov 26, 2026 on Redfin only, which may be a cached page. Not on Zillow's LCF pool page 1 (two cards did not load). Confirm it is still active. Active Dec 3, 2026 (Redfin La Cañada pool page; no open-house info there).",
    "sf": 2265,
    "lot_sf": 18295,
    "cf": {
@@ -3759,7 +3788,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 3–4 ba, ~2,265 sf+, La Cañada Flintridge; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "91011"
   },
   {
    "neighborhood": "La Cañada Flintridge",
@@ -3783,7 +3813,7 @@
     "result": "pass",
     "detail": "1,975 sf house on a nearly 11,000 sf flat lot; room for an ADU or addition"
    },
-   "note": "Fronts Foothill Blvd, a busy arterial; check traffic noise. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Fronts Foothill Blvd, a busy arterial; check traffic noise. Active Dec 3, 2026 (Compass listing page; homes.com card shows Sun 2–4 PM (taken as Dec 6) but Compass shows none, so confirm).",
    "sf": 1975,
    "lot_sf": 11000,
    "cf": {
@@ -3848,7 +3878,14 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (3 bd / 2–2.5 ba, 1,550–2,000 sf, La Cañada Flintridge; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "open_houses": [
+    {
+     "sort": 10614,
+     "label": "Sun Dec 6, 2–4 PM"
+    }
+   ],
+   "zip": "91011"
   },
   {
    "neighborhood": "Mar Vista",
@@ -3872,7 +3909,7 @@
     "result": "check",
     "detail": "Listing cites a possible ADU and garage conversion, subject to City approval"
    },
-   "note": "Added by you Nov 23, 2026. Not a single-family home: a 4-unit income property (MLS 26105806, Active, listed Nov 2) with 3 units rented for $4,207/mo. Listing says it is subject to Culver City rent control. Price is below your $1.3M floor. No open house listed. Status not re-confirmed in the Nov 26 scan (listing pages blocked or stale); confirm it is still active. Not re-confirmed Nov 26 (Trulia blocked). Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Added by you Nov 23, 2026. Not a single-family home: a 4-unit income property (MLS 26105806, Active, listed Nov 2) with 3 units rented for $4,207/mo. Listing says it is subject to Culver City rent control. Price is below your $1.3M floor. No open house listed. Status not re-confirmed in the Nov 26 scan (listing pages blocked or stale); confirm it is still active. Not re-confirmed Nov 26 (Trulia blocked). Pending Dec 3, 2026 (Trulia shows MLS status Pending).",
    "price_exempt": "buyer exemption (Nov 22, 2026)",
    "sf": 2780,
    "lot_sf": 4879,
@@ -4099,13 +4136,7 @@
     "result": "pass",
     "detail": "Detached guest house / rear unit with kitchenette and bath"
    },
-   "open_houses": [
-    {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–4 PM"
-    }
-   ],
-   "note": "Listed Aug 31 at $2,495,000. Weichert says it was cut on Sep 23; Compass dates the cut Oct 30. Weichert and the Compass search page show the Nov 29 open house, but the Compass detail page does not. Weichert says to confirm with the agent. Active Nov 28, 2026 (homes.com Mar Vista pool page ($245K drop shown), Nov 28, 2026).",
+   "note": "Listed Aug 31 at $2,495,000. Weichert says it was cut on Sep 23; Compass dates the cut Oct 30. Weichert and the Compass search page show the Nov 29 open house, but the Compass detail page does not. Weichert says to confirm with the agent. Active Dec 3, 2026 (Zillow 90066 page and Weichert).",
    "sf": 1672,
    "lot_sf": 5022,
    "cf": {
@@ -4179,7 +4210,7 @@
     "result": "pass",
     "detail": "Condition listed as Fixer; small house on a 10k sf lot; listing cites ADU potential"
    },
-   "note": "Listed Aug 23. Description notes a $245k price adjustment around Nov 8–9. Price is at the $2.75M ceiling. No open house. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Listed Aug 23. Description notes a $245k price adjustment around Nov 8–9. Price is at the $2.75M ceiling. No open house. Active Dec 3, 2026 (Zillow 90066 page).",
    "sf": 1514,
    "lot_sf": 10017,
    "fixer": true,
@@ -4254,7 +4285,7 @@
     "result": "check",
     "detail": "Service kitchen with 'ADU potential' only"
    },
-   "note": "Listed Sep 18 at $2,700,000. The Compass search page shows $2,599,000, but the detail page still shows $2.7M (last updated Oct 15). Don Swiers architectural home. The only open house was Oct 18 (past). Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Listed Sep 18 at $2,700,000. The Compass search page shows $2,599,000, but the detail page still shows $2.7M (last updated Oct 15). Don Swiers architectural home. The only open house was Oct 18 (past). Off market Dec 3, 2026 (Prevu and Nest Seekers).",
    "sf": 2614,
    "lot_sf": 6752,
    "cf": {
@@ -4304,7 +4335,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "zip": "90066"
+   "zip": "90066",
+   "out": "Not for sale: Prevu says no longer on the market; Nest Seekers shows Inactive. Scan Dec 3, 2026"
   },
   {
    "neighborhood": "Palms",
@@ -4328,7 +4360,7 @@
     "result": "pass",
     "detail": "Offered as-is by a motivated seller; listing cites potential ADU addition"
    },
-   "note": "Listed Aug 14 at $1,700,000 and cut to $1,580,000 on Nov 3. MLS area is 'Palms - Mar Vista (C13)'. The block has many apartment buildings. No open house. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Listed Aug 14 at $1,700,000 and cut to $1,580,000 on Nov 3. MLS area is 'Palms - Mar Vista (C13)'. The block has many apartment buildings. No open house. Active Dec 3, 2026 (Zillow listing page).",
    "sf": 2247,
    "lot_sf": 7561,
    "fixer": true,
@@ -4411,7 +4443,7 @@
     "result": "check",
     "detail": "Fully restored 1888 Queen Anne (Cole Mansion), not a fixer. Inside the Highland Park-Garvanza HPOZ, which limits additions; ADU room not checked yet"
    },
-   "note": "Added by you Nov 23, 2026. Active (Movoto, Nov 26); listed Oct 14–15 (MLS 26102327). Trulia places it in Highland Park (Sycamore Grove), not Cypress Park. No open house listed. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Added by you Nov 23, 2026. Active (Movoto, Nov 26); listed Oct 14–15 (MLS 26102327). Trulia places it in Highland Park (Sycamore Grove), not Cypress Park. No open house listed. Active Dec 3, 2026 (Zillow listing page).",
    "sf": 3345,
    "lot_sf": 5811,
    "cf": {
@@ -4481,7 +4513,7 @@
     "result": "check",
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
-   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). MULTI-UNIT, not single-family. MLS CLW-C122196 (Coldwell Banker shows MLS CL26837951 at $2,995,000). Price cut from $2,995,000 to $2,895,000 on Nov 6, 2026. 176 DOM, so listed about early June 2026 (exact date not stated). Page updated Nov 20, 2026. The seller may carry a 1st trust deed. Prevu shows 'no longer on the market', which conflicts. Crown Coastal (updated Nov 20) shows Active. No open houses listed ('Book Visit' only). No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). MULTI-UNIT, not single-family. MLS CLW-C122196 (Coldwell Banker shows MLS CL26837951 at $2,995,000). Price cut from $2,995,000 to $2,895,000 on Nov 6, 2026. 176 DOM, so listed about early June 2026 (exact date not stated). Page updated Nov 20, 2026. The seller may carry a 1st trust deed. Prevu shows 'no longer on the market', which conflicts. Crown Coastal (updated Nov 20) shows Active. No open houses listed ('Book Visit' only). No open house listed Nov 26–Dec 6. Active Dec 3, 2026 (shenrealty IDX, data as of Nov 20; not confirmed today).",
    "sf": 2850,
    "lot_sf": 5496,
    "cf": {
@@ -4671,7 +4703,7 @@
     "result": "check",
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
-   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). TIC, NOT fee-simple single-family. Relisted as MLS CL26989727, added Sep 17, 2026, at $2,625,000 (homefront, updated Nov 26, 2026 5:08 PM). Prior MLS 26669881 listed Mar 27, 2026 at $2,995,000 by Compass. Offered furnished if wanted. No open houses listed. No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). TIC, NOT fee-simple single-family. Relisted as MLS CL26989727, added Sep 17, 2026, at $2,625,000 (homefront, updated Nov 26, 2026 5:08 PM). Prior MLS 26669881 listed Mar 27, 2026 at $2,995,000 by Compass. Offered furnished if wanted. No open houses listed. No open house listed Nov 26–Dec 6. Status not reconfirmed Dec 3, 2026 (sources conflict: Nest Seekers $2,625,000, homefront $2,750,000, Zillow shows a $19,000/mo rental).",
    "hoa": {
     "result": "fail",
     "detail": "TIC with a $527/mo HOA (homefront, Nov 26, 2026); you don't want HOA listings"
@@ -4708,7 +4740,8 @@
     "rent_src": "Average of actual rental listings found Nov 27, 2026 (4 bd / 2–3 ba, Santa Monica 90405; same neighborhood or zip, distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "90405"
   },
   {
    "neighborhood": "Other",
@@ -4736,7 +4769,7 @@
     "result": "check",
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
-   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). Over $2.75M budget. Current MLS 26103760, listed Oct 22, 2026 at $3,996,000. History: MLS 26664905 listed Mar 16, 2026 at $3,395,000, withdrawn Apr 9, expired May 1, and shown Active again Jul 21, 2026 (Prevu). MLS 26691751 listed Apr 2026 at $4,395,000. Weichert's title shows $4,196,000, which may be a stale price. Sold Jun 22, 2018 for $3,400,000. Includes the 702 Navy lot. No open houses listed for Nov 26–Dec 6. No open house listed Nov 26–Dec 6. Price $3,996,000 → $4,196,000 (homes.com Santa Monica open houses, Nov 28, 2026). Active Nov 28, 2026 (homes.com Santa Monica open houses, Nov 28, 2026).",
+   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). Over $2.75M budget. Current MLS 26103760, listed Oct 22, 2026 at $3,996,000. History: MLS 26664905 listed Mar 16, 2026 at $3,395,000, withdrawn Apr 9, expired May 1, and shown Active again Jul 21, 2026 (Prevu). MLS 26691751 listed Apr 2026 at $4,395,000. Weichert's title shows $4,196,000, which may be a stale price. Sold Jun 22, 2018 for $3,400,000. Includes the 702 Navy lot. No open houses listed for Nov 26–Dec 6. No open house listed Nov 26–Dec 6. Price $3,996,000 → $4,196,000 (homes.com Santa Monica open houses, Nov 28, 2026). Off market Dec 3, 2026 (Weichert listing page).",
    "sf": 2301,
    "lot_sf": 5554,
    "cf": {
@@ -4786,13 +4819,8 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "open_houses": [
-    {
-     "sort": 10111,
-     "label": "Tue Dec 1, 11 AM–2 PM"
-    }
-   ],
-   "zip": "90405"
+   "zip": "90405",
+   "out": "Not for sale: Weichert says no longer available (CRMLS data Dec 3, 2026). Scan Dec 3, 2026"
   },
   {
    "neighborhood": "Other",
@@ -4820,7 +4848,7 @@
     "result": "check",
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
-   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). MULTI-UNIT, not single-family. MLS SR26068002, added Mar 30, 2026 (homefront, updated Nov 26, 2026 5:16 PM). Current price $1,599,000 (MLSListings shows 241 DOM). An early IDX page showed $2,100,000, which suggests a large cut. Sale is subject to court confirmation, so overbid and court timing apply. Prevu says 'no longer on the market', which conflicts. Public record calls it a duplex, but the listing says 4 units. No open houses listed. No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). MULTI-UNIT, not single-family. MLS SR26068002, added Mar 30, 2026 (homefront, updated Nov 26, 2026 5:16 PM). Current price $1,599,000 (MLSListings shows 241 DOM). An early IDX page showed $2,100,000, which suggests a large cut. Sale is subject to court confirmation, so overbid and court timing apply. Prevu says 'no longer on the market', which conflicts. Public record calls it a duplex, but the listing says 4 units. No open houses listed. No open house listed Nov 26–Dec 6. Active Dec 3, 2026 (Fisher Real Estate listing page; court-supervised partition sale, subject to court confirmation).",
    "sf": 2369,
    "lot_sf": 6006,
    "cf": {
@@ -5013,7 +5041,8 @@
     "rent_src": "Each unit priced at the average of actual rental listings for that unit size nearby, found Nov 27, 2026 (distance not measured)",
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
-   }
+   },
+   "zip": "90405"
   },
   {
    "neighborhood": "Other",
@@ -5041,7 +5070,7 @@
     "result": "check",
     "detail": "Santa Monica allows only hosted home-sharing (host lives on site, business license and Home-Share permit); whole-home vacation rentals are banned (santamonica.gov, opened Nov 26, 2026)"
    },
-   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). Active per Zillow: listed Nov 16, 2026 at $2,100,000 (MLS 226005321, Century 21 Masters). No open house listed Nov 26–Dec 6. Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Added by you Nov 25, 2026 (zip 90405, outside your search areas). Active per Zillow: listed Nov 16, 2026 at $2,100,000 (MLS 226005321, Century 21 Masters). No open house listed Nov 26–Dec 6. Status not reconfirmed Dec 3, 2026 (no listing page found; Zillow blocked).",
    "sf": 1434,
    "lot_sf": 6534,
    "cf": {
@@ -5215,15 +5244,11 @@
    },
    "open_houses": [
     {
-     "sort": 2813,
-     "label": "Sat Nov 28, 1–4 PM"
-    },
-    {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–4 PM"
+     "sort": 10513,
+     "label": "Sat Dec 5, 1–4 PM"
     }
    ],
-   "note": "Listed Nov 23, 2026 (MLS 26109569, Compass). Source: homes.com listing page, Nov 28, 2026."
+   "note": "Listed Nov 23, 2026 (MLS 26109569, Compass). Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com North Hollywood open houses; card shows Sat 1–4 PM, taken as Dec 5)."
   },
   {
    "school": {
@@ -5250,17 +5275,7 @@
     "result": "check",
     "detail": "Listing says the rec room 'offers potential for conversion into an ADU', subject to city approvals (homes.com)"
    },
-   "open_houses": [
-    {
-     "sort": 2812,
-     "label": "Sat Nov 28, 12–3 PM"
-    },
-    {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–4 PM"
-    }
-   ],
-   "note": "Listed Oct 4, 2026 at $1,649,000; cut to $1,599,000 Nov 11 (MLS 26875249, Beverly & Company). Source: homes.com listing page, Nov 28, 2026."
+   "note": "Listed Oct 4, 2026 at $1,649,000; cut to $1,599,000 Nov 11 (MLS 26875249, Beverly & Company). Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com North Hollywood pool page)."
   },
   {
    "school": {
@@ -5287,17 +5302,7 @@
     "result": "check",
     "detail": "Already has a newly built, permitted detached ADU and converted garage; little room left"
    },
-   "open_houses": [
-    {
-     "sort": 2813,
-     "label": "Sat Nov 28, 1–4 PM"
-    },
-    {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–4 PM"
-    }
-   ],
-   "note": "Listed Nov 13, 2026 (MLS 26108119, Sotheby's); price history also shows Sep 20 at the same price. Source: homes.com listing page, Nov 28, 2026."
+   "note": "Listed Nov 13, 2026 (MLS 26108119, Sotheby's); price history also shows Sep 20 at the same price. Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com Studio City pool page)."
   },
   {
    "school": {
@@ -5326,15 +5331,11 @@
    },
    "open_houses": [
     {
-     "sort": 2913,
-     "label": "Sun Nov 29, 1–4 PM"
-    },
-    {
      "sort": 10613,
      "label": "Sun Dec 6, 1–4 PM"
     }
    ],
-   "note": "Listed Nov 25, 2026 (MLS AR26249713, Keller Williams). Sold Apr 27, 2026 for $1,600,000. Source: homes.com listing page, Nov 28, 2026."
+   "note": "Listed Nov 25, 2026 (MLS AR26249713, Keller Williams). Sold Apr 27, 2026 for $1,600,000. Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com Studio City pool page and North Hollywood open houses)."
   },
   {
    "school": {
@@ -5362,7 +5363,7 @@
     "result": "pass",
     "detail": "Marketed as a fixer, sold as-is, 'an extraordinary development opportunity' on 0.96 acre; buyer to verify zoning (homes.com)"
    },
-   "note": "Probate sale. Listed Oct 21, 2026 (MLS SR26225208, The Agency). No open house listed. Source: homes.com listing page, Nov 28, 2026."
+   "note": "Probate sale. Listed Oct 21, 2026 (MLS SR26225208, The Agency). No open house listed. Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com Studio City pool page)."
   },
   {
    "school": {
@@ -5388,13 +5389,8 @@
     "result": "check",
     "detail": "Lot not captured; ADU room not checked yet"
    },
-   "open_houses": [
-    {
-     "sort": 2812,
-     "label": "Sat Nov 28, 12–3 PM"
-    }
-   ],
-   "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed. Sold Dec 3, 2026 (Zillow listing page).",
+   "out": "Not for sale: Zillow shows it sold May 28, 2026 for $2,025,000; absent from the Zillow 91207 page Dec 3. The tracked listing came from a stale index card. Scan Dec 3, 2026"
   },
   {
    "school": {
@@ -5420,13 +5416,8 @@
     "result": "check",
     "detail": "Lot not captured; ADU room not checked yet"
    },
-   "open_houses": [
-    {
-     "sort": 2811,
-     "label": "Sat Nov 28, 11 AM–2 PM"
-    }
-   ],
-   "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com Glendale pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed. Sold Dec 3, 2026 (Trulia listing page).",
+   "out": "Not for sale: Trulia shows it sold Oct 20, 2026 for $1,950,000; absent from the Zillow 91207 page Dec 3. Scan Dec 3, 2026"
   },
   {
    "school": {
@@ -5452,13 +5443,8 @@
     "result": "check",
     "detail": "Lot not captured; ADU room not checked yet"
    },
-   "open_houses": [
-    {
-     "sort": 2914,
-     "label": "Sun Nov 29, 2–4 PM"
-    }
-   ],
-   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed. Sold Dec 3, 2026 (homes.com listing page).",
+   "out": "Not for sale: homes.com shows it sold May 29, 2025 for $2,600,000; the tracked entry was a stale 2025 listing. Scan Dec 3, 2026"
   },
   {
    "school": {
@@ -5484,13 +5470,8 @@
     "result": "check",
     "detail": "Lot not captured; ADU room not checked yet"
    },
-   "open_houses": [
-    {
-     "sort": 2912,
-     "label": "Sun Nov 29, 12–3 PM"
-    }
-   ],
-   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed. Sold Dec 3, 2026 (Compass listing page).",
+   "out": "Not for sale: Compass shows it closed May 7, 2025 at $2,700,000; stale 2025 listing. Scan Dec 3, 2026"
   },
   {
    "school": {
@@ -5516,13 +5497,7 @@
     "result": "check",
     "detail": "Lot not captured; ADU room not checked yet"
    },
-   "open_houses": [
-    {
-     "sort": 2911,
-     "label": "Sun Nov 29, 11 AM–2 PM"
-    }
-   ],
-   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed. Status not reconfirmed Dec 3, 2026 (not on homes.com or Redfin La Cañada pages; Redfin failed twice; may be a stale 2025 listing like its neighbors)."
   },
   {
    "school": {
@@ -5548,13 +5523,8 @@
     "result": "check",
     "detail": "Lot not captured; ADU room not checked yet"
    },
-   "open_houses": [
-    {
-     "sort": 2914,
-     "label": "Sun Nov 29, 2–4 PM"
-    }
-   ],
-   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed. Off market Dec 3, 2026 (Compass listing page).",
+   "out": "Not for sale: Compass shows it withdrawn Sep 17, 2025 and expired Sep 22, 2025; stale listing. Scan Dec 3, 2026"
   },
   {
    "school": {
@@ -5580,13 +5550,8 @@
     "result": "check",
     "detail": "Lot not captured; ADU room not checked yet"
    },
-   "open_houses": [
-    {
-     "sort": 2914,
-     "label": "Sun Nov 29, 2–5 PM"
-    }
-   ],
-   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed."
+   "note": "Source: homes.com La Cañada Flintridge pool index card only, Nov 28, 2026; listing page not read. HOA, lot, pool type not confirmed. Sold Dec 3, 2026 (Compass listing page).",
+   "out": "Not for sale: Compass shows it closed Jun 10, 2025 at $2,750,000; stale 2025 listing. Scan Dec 3, 2026"
   },
   {
    "school": {
@@ -5642,8 +5607,9 @@
     "result": "check",
     "detail": "ADU plans approved, not built (Zillow)"
    },
-   "note": "Zillow: listed Sep 14, 2026 at $1,699,999, now $1,499,000 (last cut Nov 24). Renovated, move-in ready. No HOA stated. No open house listed.",
-   "new": true
+   "note": "Zillow: listed Sep 14, 2026 at $1,699,999, now $1,499,000 (last cut Nov 24). Renovated, move-in ready. No HOA stated. No open house listed. Off market Dec 3, 2026 (Zillow listing page).",
+   "new": true,
+   "out": "Not for sale: Zillow says currently not for sale (last sold Sep 26, 2025, $1,205,000); the $1,499,000 tracked was likely the Zestimate. Scan Dec 3, 2026"
   },
   {
    "neighborhood": "Studio City",
@@ -5662,7 +5628,7 @@
     "result": "pass",
     "detail": "Carpenter Community Charter, GreatSchools 10/10, 0.8 mi (opened Nov 30, 2026); meets your 8+ bar"
    },
-   "note": "Zillow: one-level, cul-de-sac, HOA none. Listed Aug 3, 2026. No open house listed.",
+   "note": "Zillow: one-level, cul-de-sac, HOA none. Listed Aug 3, 2026. No open house listed. Active Dec 3, 2026 (homes.com Studio City pool page).",
    "new": true
   },
   {
@@ -5686,7 +5652,7 @@
     "result": "check",
     "detail": "Listing says 'located above Kenneth Rd'; slope not stated"
    },
-   "note": "Price conflict: Zillow $2,589,000, Redfin pool page $2,495,000; Zillow may show an older listing. Confirm price and status. No HOA stated.",
+   "note": "Price conflict: Zillow $2,589,000, Redfin pool page $2,495,000; Zillow may show an older listing. Confirm price and status. No HOA stated. Active Dec 3, 2026 (Zillow listing page; private tours only; not on homes.com Burbank pages, so confirm it is not pending).",
    "new": true
   },
   {
@@ -5710,7 +5676,7 @@
     "result": "check",
     "detail": "Cul-de-sac end with mountain view; slope not stated"
    },
-   "note": "Zillow: listed Sep 24, 2026; 'opportunity to update, reimagine'. No HOA stated. No open house listed.",
+   "note": "Zillow: listed Sep 24, 2026; 'opportunity to update, reimagine'. No HOA stated. No open house listed. Active Dec 3, 2026 (homes.com Studio City pool page).",
    "new": true
   },
   {
@@ -5743,7 +5709,7 @@
     "result": "check",
     "detail": "Needs TLC, sold as is (Century 21)"
    },
-   "note": "Century 21 page (MLS SR25272721, last updated Mar 9, 2026) said $2,550,000; homes.com Studio City pool page shows $2,400,000 active. Status lower confidence; confirm.",
+   "note": "Century 21 page (MLS SR25272721, last updated Mar 9, 2026) said $2,550,000; homes.com Studio City pool page shows $2,400,000 active. Status lower confidence; confirm. Active Dec 3, 2026 (homes.com Studio City pool page).",
    "new": true
   },
   {
@@ -5763,7 +5729,7 @@
     "result": "pass",
     "detail": "Don Benito Fundamental School, GreatSchools 8/10, 0.4 mi (opened Nov 30, 2026); meets your 8+ bar"
    },
-   "note": "Compass: Active, listed Oct 17, 2026, Association: No, one story, turnkey. Peek-a-boo mountain view, driveway slopes up. No open house listed.",
+   "note": "Compass: Active, listed Oct 17, 2026, Association: No, one story, turnkey. Peek-a-boo mountain view, driveway slopes up. No open house listed. Active Dec 3, 2026 (Compass listing page).",
    "new": true
   },
   {
@@ -5783,7 +5749,7 @@
     "result": "pass",
     "detail": "Don Benito Fundamental School, GreatSchools 8/10, 0.6 mi (opened Nov 30, 2026); meets your 8+ bar"
    },
-   "note": "Redfin: listed Sep 14, 2026, $0 HOA. Room to expand. No upcoming open house.",
+   "note": "Redfin: listed Sep 14, 2026, $0 HOA. Room to expand. No upcoming open house. Active Dec 3, 2026 (homes.com Pasadena pool page).",
    "new": true
   },
   {
@@ -5807,7 +5773,7 @@
     "result": "check",
     "detail": "HOA not listed"
    },
-   "note": "Coldwell Banker: Active, listed Oct 16, 2026. Pasadena address, San Marino schools. No upcoming open house.",
+   "note": "Coldwell Banker: Active, listed Oct 16, 2026. Pasadena address, San Marino schools. No upcoming open house. Active Dec 3, 2026 (Coldwell Banker listing page).",
    "new": true
   },
   {
@@ -5831,7 +5797,7 @@
     "result": "check",
     "detail": "Glendale foothills, mountain views; slope not stated"
    },
-   "note": "Active; cut from $2.65M on Nov 17, 2026. Oakmont CC area. No HOA stated. No open house listed.",
+   "note": "Active; cut from $2.65M on Nov 17, 2026. Oakmont CC area. No HOA stated. No open house listed. Status not reconfirmed Dec 3, 2026 (Redfin failed twice; not on the Zillow 91208 page).",
    "new": true
   },
   {
@@ -5855,7 +5821,7 @@
     "result": "check",
     "detail": "'Perched high above the street', city-light views"
    },
-   "note": "Movoto: Active, relisted Oct 14, 2026 after $2.19M and $2.0M. $0 HOA. Turnkey.",
+   "note": "Movoto: Active, relisted Oct 14, 2026 after $2.19M and $2.0M. $0 HOA. Turnkey. Active Dec 3, 2026 (Zillow listing page).",
    "new": true
   },
   {
@@ -5875,7 +5841,7 @@
     "result": "fail",
     "detail": "Glenoaks Elementary, GreatSchools 6/10 (opened Nov 30, 2026); below your 8+ bar"
    },
-   "note": "Movoto: Active, listed Nov 18, 2026. $0 HOA. Level lot, driveway slopes up.",
+   "note": "Movoto: Active, listed Nov 18, 2026. $0 HOA. Level lot, driveway slopes up. Status not reconfirmed Dec 3, 2026 (Redfin failed twice; not on the Zillow 91206 houses page).",
    "new": true
   },
   {
@@ -5895,7 +5861,7 @@
     "result": "fail",
     "detail": "Glenoaks Elementary, GreatSchools 6/10 (opened Nov 30, 2026); below your 8+ bar"
    },
-   "note": "Movoto: Active, listed Nov 18, 2026, $0 HOA. Sold Oct 24, 2025 for $1.443M (resale).",
+   "note": "Movoto: Active, listed Nov 18, 2026, $0 HOA. Sold Oct 24, 2025 for $1.443M (resale). Active Dec 3, 2026 (Zillow 91206 houses page).",
    "new": true
   },
   {
@@ -5915,8 +5881,14 @@
     "result": "fail",
     "detail": "Glenoaks Elementary, GreatSchools 6/10 (opened Nov 30, 2026); below your 8+ bar"
    },
-   "note": "Movoto: Active, cut from $1.85M on Nov 13, 2026. $0 HOA. Seller offers rate buy-down.",
-   "new": true
+   "note": "Movoto: Active, cut from $1.85M on Nov 13, 2026. $0 HOA. Seller offers rate buy-down. Active Dec 3, 2026 (Zillow 91206 houses page, open Sat 1–4 PM (12/5)).",
+   "new": true,
+   "open_houses": [
+    {
+     "sort": 10513,
+     "label": "Sat Dec 5, 1–4 PM"
+    }
+   ]
   },
   {
    "neighborhood": "La Cañada Flintridge",
@@ -5942,10 +5914,6 @@
    },
    "open_houses": [
     {
-     "sort": 10110,
-     "label": "Tue Dec 1, 10 AM–2 PM"
-    },
-    {
      "sort": 10514,
      "label": "Sat Dec 5, 2–4 PM"
     },
@@ -5954,7 +5922,7 @@
      "label": "Sun Dec 6, 2–4 PM"
     }
    ],
-   "note": "Weichert: Active, new Nov 30, 2026. HOA: no. Flat lot, single story.",
+   "note": "Weichert: Active, new Nov 30, 2026. HOA: no. Flat lot, single story. Active Dec 3, 2026 (homes.com 91011 open houses shows Sat 2–4 PM (Dec 5); Sun Dec 6 is from Weichert Nov 30, not reconfirmed).",
    "new": true
   },
   {
@@ -5977,7 +5945,7 @@
     "result": "check",
     "detail": "HOA and property type not stated"
    },
-   "note": "From homes.com search card only; listing page not read. Card shows 'Open house Sat 12–3 PM' with no date (likely Dec 5, unconfirmed).",
+   "note": "From homes.com search card only; listing page not read. Card shows 'Open house Sat 12–3 PM' with no date (likely Dec 5, unconfirmed). Status not reconfirmed Dec 3, 2026 (not on homes.com 91214 or Compass La Crescenta pages; Redfin failed).",
    "new": true
   },
   {
@@ -5997,7 +5965,7 @@
     "result": "check",
     "detail": "Not checked yet"
    },
-   "note": "Nest Seekers: For sale, single story, converted garage. Nest Seekers lists 6,050 sf (conflict). homes.com shows a $230K cut. No HOA stated.",
+   "note": "Nest Seekers: For sale, single story, converted garage. Nest Seekers lists 6,050 sf (conflict). homes.com shows a $230K cut. No HOA stated. Active Dec 3, 2026 (Zillow listing page; also listed for rent at $9,500/mo on Dec 1).",
    "new": true
   },
   {
@@ -6020,13 +5988,7 @@
     "result": "check",
     "detail": "HOA not stated"
    },
-   "open_houses": [
-    {
-     "sort": 10111,
-     "label": "Tue Dec 1, 11 AM–2 PM"
-    }
-   ],
-   "note": "From homes.com and Compass search cards only; listing page not read. Open house date inferred from Tue on the card; confirm.",
+   "note": "From homes.com and Compass search cards only; listing page not read. Open house date inferred from Tue on the card; confirm. Active Dec 3, 2026 (Zillow listing page).",
    "new": true
   },
   {
@@ -6050,7 +6012,7 @@
     "result": "pass",
     "detail": "Newly built 478 sf studio on site (Redfin)"
    },
-   "note": "Redfin: listed Oct 5, 2026, $0 HOA. Page data looks stale; active status not reconfirmed.",
+   "note": "Redfin: listed Oct 5, 2026, $0 HOA. Page data looks stale; active status not reconfirmed. Under contract Dec 3, 2026 (Zillow shows Contingent since Nov 18, 2026).",
    "new": true
   }
  ],
