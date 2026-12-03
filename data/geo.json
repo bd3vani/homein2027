@@ -107,6 +107,12 @@
   "q": "1606 GLENMONT DR, GLENDALE, CA, 91207",
   "src": "US Census geocoder"
  },
+ "1715-la": {
+  "lat": 34.208763,
+  "lng": -118.213726,
+  "q": "1715 LA BARRANCA RD, LA CANADA FLINTRIDGE, CA, 91011",
+  "src": "US Census geocoder"
+ },
  "1740-foothill": {
   "lat": 34.21098,
   "lng": -118.214543,
