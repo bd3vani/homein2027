@@ -6109,6 +6109,109 @@
    },
    "note": "Redfin La Cañada pool page shows For sale at $1,388,500 (Dec 3, 2026). The Redfin listing page is a stale Coming Soon snapshot at $1,548,500 (Sep 20, 2026), so the cut and Active status are not confirmed on the listing itself. Ramsey Shilling. Rent comps reused from 369 San Juan Way (same zip, 3 bd / 2 ba). No open house found Dec 3–13.",
    "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "4543 Ethel Ave",
+   "price": 2595000,
+   "zip": "91604",
+   "url": "https://www.redfin.com/CA/Studio-City/4543-Ethel-Ave-91604/home/5220862",
+   "size": "3 bd / 3 ba, 2,603 sf, 8,110 sf lot, built 1941",
+   "sf": 2603,
+   "lot_sf": 8110,
+   "pool": {
+    "result": "pass",
+    "detail": "Listed on Trulia's Los Angeles homes-with-a-swimming-pool search (search snippet, Dec 3, 2026); confirm on the listing photos"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: assigned elementary and rating not confirmed"
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Single-story on a tree-lined street in the M-Street neighborhood; no hillside language (listing description snippet)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Finished detached garage with a half bath; no ADU or fixer language (listing description snippet)"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet: Zillow shows '$-- HOA'"
+   },
+   "open_houses": [
+    {
+     "sort": 10411,
+     "label": "Fri Dec 4, 11 AM–2 PM"
+    }
+   ],
+   "note": "Just listed Dec 2, 2026 at $2,595,000, MLS 26110617, Coldwell Banker (Barry Dantagnan). Sold Aug 2024 for $2,500,000. Sources: Redfin, Zillow, Coldwell Banker search snippets, Dec 3, 2026.",
+   "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "3107 Dona Marta Dr",
+   "price": 2495000,
+   "zip": "91604",
+   "url": "https://www.redfin.com/CA/Studio-City/3107-Dona-Marta-Dr-91604/home/5254838",
+   "size": "5 bd / 3.5 ba, 3,402 sf, ~13,000 sf lot, built 1964",
+   "sf": 3402,
+   "lot_sf": 13000,
+   "pool": {
+    "result": "pass",
+    "detail": "'Sparkling pool and spa' (listing description via Resnick & Nash snippet, Dec 3, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Listing says Carpenter Community Charter district; GreatSchools rating not checked yet"
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "'Expansive flat 13,000-square-foot lot' with canyon views (listing description snippet)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Large flat lot; no ADU or fixer language (listing description snippet)"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "note": "Listed late Oct 2026 at $2,495,000, MLS SR26232706, RE/MAX TerraSol (Debra O'Neill). Redfin says 3.5 baths, Zillow 4. No upcoming open house found Dec 3. Sources: Redfin, Zillow, homes.com, broker-site snippets, Dec 3, 2026.",
+   "new": true
+  },
+  {
+   "neighborhood": "North Hollywood / Toluca Lake",
+   "address": "4663 Kraft Ave",
+   "price": 2399999,
+   "zip": "91602",
+   "url": "https://www.remax.com/homes-for-sale/ca/north-hollywood/zip/91602",
+   "size": "4 bd / 4 ba, 3,114 sf, 7,923 sf lot",
+   "sf": 3114,
+   "lot_sf": 7923,
+   "pool": {
+    "result": "pass",
+    "detail": "'Pool' on Redfin's listing card (search snippet, Dec 3, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Needs significant repairs and modernization; marketed to investors and contractors (homes.com snippet)"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "fixer": true,
+   "note": "New listing at $2,399,999, MLS PW26197113, Reaz Realty. Tenant-occupied and sold with tenants in place: you couldn't move in right away. Sources: Redfin, homes.com, RE/MAX snippets, Dec 3, 2026.",
+   "new": true
   }
  ],
  "voters": [

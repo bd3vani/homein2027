@@ -70,5 +70,15 @@
  "grocery_max_walk_mi": 1.2,
  "ignore_keys": {
   "805-crest": "Buyer dropped 805 Crest / 805 Crestmoore Pl, Nov 30, 2026"
+ },
+ "listing_sources": {
+  "discover_first": "homes.com private-pool search page per search area",
+  "fallback_order": [
+   "redfin",
+   "zillow",
+   "compass",
+   "realtor.com"
+  ],
+  "note": "Buyer, Dec 3, 2026: when homes.com is blocked or thin, fall back in this order."
  }
 }
