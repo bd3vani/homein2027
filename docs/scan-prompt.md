@@ -14,10 +14,10 @@ Listing check scan. Do only what data/queue.json lists.
    "Not checked yet"); cite only pages you opened; never commit listing-check.html, passwords or tokens.
 3. If "refresh_due": for every active listing, update only config "refresh_each_scan" fields (price, status,
    price history, open houses today through +10 days, weekday evenings included). Set scan_date to today.
-   Never re-research config "fixed_facts". Then, with leftover budget, search config "search_areas" for new
-   active listings meeting config criteria (skip "dropped_areas" and any HOA).
+   Never re-research config "fixed_facts". Then search config "search_areas" for new active listings meeting config
+   criteria (skip "dropped_areas" and any HOA), using config "listing_sources" in order.
 4. For each item in "research" (and each new listing from step 3): open its input URL if it has one, else
-   search Zillow, Redfin, homes.com. Full research per PRD standing steps: filters, zip, rent comps (cf);
+   search in config "listing_sources" order (homes.com, then Redfin, Zillow, Compass, Realtor.com). Full research per PRD standing steps: filters, zip, rent comps (cf);
    reuse rent comps already in the same zip. Not found after 3 searches: add with price null and
    note "Listing link not found"; never "not for sale".
 5. Ship early: after step 3's refresh and again after step 4, run python3 build.py, fix any WARN line,
