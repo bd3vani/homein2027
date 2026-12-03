@@ -2,6 +2,11 @@
 
 Newest first. Full history is in PRD.md under "Version history".
 
+## 8.19.2 (Dec 3, 2026)
+- Queue runs hourly: GitHub had delayed it by up to 6 hours, so scans read a stale queue.
+- Refresh and new-listing search run Monday and Thursday, not just Thursday.
+- 805 Crest no longer re-queued.
+
 ## 8.19.1 (Nov 29, 2026)
 - Grocery limit raised to a 1.2-mile walk.
 - 8 listings over 1.2 miles dropped.

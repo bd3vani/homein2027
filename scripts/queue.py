@@ -3,7 +3,7 @@
 
 queue.json tells a scan exactly what to do, so it can stop at once when there's nothing:
 - research: addresses added on the page that aren't in data/listings.json and weren't rejected.
-- refresh_due: true on Thursday (LA time) if not yet refreshed today, or when scan_date is 7+ days old.
+- refresh_due: true Monday or Thursday (LA time) if not yet refreshed today, or when scan_date is 4+ days old.
 Needs LISTING_SHEET_URL and LISTING_SHEET_TOKEN (repo secrets). Without them it still writes refresh_due.
 """
 import json, os, re, sys, urllib.request, urllib.parse
@@ -22,8 +22,8 @@ have |= set(json.load(open("data/config.json")).get("ignore_keys", {}))
 scan = date.fromisoformat(data["scan_date"])
 today = datetime.now(ZoneInfo("America/Los_Angeles")).date()
 age = (today - scan).days
-# Refresh on Thursday (catches Thursday twilight and the weekend) or whenever data is a week old.
-refresh = (today.weekday() == 3 and scan < today) or age >= 7
+# Refresh and look for new listings Monday and Thursday (Thursday catches twilight and the weekend), or when data is 4+ days old.
+refresh = (today.weekday() in (0, 3) and scan < today) or age >= 4  # Mon and Thu refresh + new-listing search
 
 sheet_ok, research, note = False, [], ""
 url, tok = os.environ.get("LISTING_SHEET_URL", ""), os.environ.get("LISTING_SHEET_TOKEN", "")
