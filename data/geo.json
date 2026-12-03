@@ -185,6 +185,12 @@
   "q": "3102 DONA SOFIA DR, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
+ "3107-dona": {
+  "lat": 34.127921,
+  "lng": -118.377624,
+  "q": "3107 DONA MARTA DR, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
  "3240-los": {
   "lat": 34.233722,
   "lng": -118.249611,
@@ -345,6 +351,18 @@
   "lat": 34.10264,
   "lng": -118.287892,
   "q": "4520 KINGSWELL AVE, LOS ANGELES, CA, 90027",
+  "src": "US Census geocoder"
+ },
+ "4543-ethel": {
+  "lat": 34.152977,
+  "lng": -118.418208,
+  "q": "4543 ETHEL AVE, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
+ "4663-kraft": {
+  "lat": 34.155778,
+  "lng": -118.380157,
+  "q": "4663 KRAFT AVE, NORTH HOLLYWOOD, CA, 91602",
   "src": "US Census geocoder"
  },
  "4799-bonvue": {
