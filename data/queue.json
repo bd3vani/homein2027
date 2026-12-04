@@ -1,9 +1,9 @@
 {
  "_note": "Written by scripts/queue.py (GitHub Action, no AI). Scans read this first and stop when there's nothing to do.",
- "generated": "2026-12-04T05:14+00:00",
+ "generated": "2026-12-04T13:28+00:00",
  "sheet_ok": true,
  "research": [],
  "refresh_due": false,
- "scan_age_days": 0,
+ "scan_age_days": 1,
  "work": false
 }
