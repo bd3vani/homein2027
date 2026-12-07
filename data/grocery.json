@@ -1,4 +1,10 @@
 {
+ "1028-naomi": {
+  "detail": "Handy Market, about 0.4 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Handy Market",
+  "result": "pass",
+  "walk_mi": 0.43
+ },
  "1038-la": {
   "detail": "Trader Joe's, about 0.4 mi walk (OpenStreetMap, Nov 30, 2026)",
   "name": "Trader Joe's",
@@ -137,6 +143,12 @@
   "result": "fail",
   "walk_mi": 2.41
  },
+ "1954-bel": {
+  "detail": "Smart & Final Extra!, about 0.7 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Smart & Final Extra!",
+  "result": "pass",
+  "walk_mi": 0.73
+ },
  "2018-kenneth": {
   "detail": "Smart & Final Extra!, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Smart & Final Extra!",
@@ -154,6 +166,12 @@
   "name": "Trader Joe's",
   "result": "pass",
   "walk_mi": 0.83
+ },
+ "2566-chevy": {
+  "detail": "Nearest full grocery is Smart & Final, about 2.1 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Smart & Final",
+  "result": "fail",
+  "walk_mi": 2.07
  },
  "2704-3rd": {
   "detail": "Food 4 Less, about 0.2 mi walk (OpenStreetMap, Nov 29, 2026)",
@@ -269,8 +287,20 @@
   "result": "pass",
   "walk_mi": 0.62
  },
+ "380-cherry": {
+  "detail": "Vons, about 0.6 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.65
+ },
  "3830-buena": {
   "detail": "Trader Joe's, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.42
+ },
+ "3834-buena": {
+  "detail": "Trader Joe's, about 0.4 mi walk (OpenStreetMap, Dec 7, 2026)",
   "name": "Trader Joe's",
   "result": "pass",
   "walk_mi": 0.42
@@ -425,6 +455,12 @@
   "result": "fail",
   "walk_mi": 1.1
  },
+ "5432-vista": {
+  "detail": "Nearest full grocery is Ralphs, about 1.3 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.33
+ },
  "5519-terrace": {
   "detail": "Nearest full grocery is Ralphs, about 1.4 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Ralphs",
@@ -442,6 +478,12 @@
   "name": "Ralphs",
   "result": "pass",
   "walk_mi": 0.8
+ },
+ "662-dillon": {
+  "detail": "El C Lollo Meat Market, about 0.3 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "El C Lollo Meat Market",
+  "result": "pass",
+  "walk_mi": 0.32
  },
  "6636-colgate": {
   "detail": "Trader Joe's, about 0.4 mi walk (OpenStreetMap, Nov 30, 2026)",
@@ -478,6 +520,12 @@
   "name": "El C Lollo Meat Market",
   "result": "pass",
   "walk_mi": 0.5
+ },
+ "804-eaton": {
+  "detail": "Trader Joe's, about 1.0 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 1.0
  },
  "805-crestmoore": {
   "detail": "Erewhon, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",

@@ -1,4 +1,10 @@
 {
+ "1028-naomi": {
+  "lat": 34.175574,
+  "lng": -118.338859,
+  "q": "1028 N NAOMI ST, BURBANK, CA, 91505",
+  "src": "US Census geocoder"
+ },
  "1038-la": {
   "lat": 34.130783,
   "lng": -118.085119,
@@ -137,6 +143,12 @@
   "q": "1861 OAKMONT TER, GLENDALE, CA, 91208",
   "src": "US Census geocoder"
  },
+ "1954-bel": {
+  "lat": 34.181923,
+  "lng": -118.287773,
+  "q": "1954 BEL AIRE DR, GLENDALE, CA, 91201",
+  "src": "US Census geocoder"
+ },
  "2018-kenneth": {
   "lat": 34.180495,
   "lng": -118.291384,
@@ -153,6 +165,12 @@
   "lat": 34.006772,
   "lng": -118.487453,
   "q": "238 BICKNELL AVE, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
+ "2566-chevy": {
+  "lat": 34.161927,
+  "lng": -118.210658,
+  "q": "2566 E CHEVY CHASE DR, GLENDALE, CA, 91206",
   "src": "US Census geocoder"
  },
  "2704-3rd": {
@@ -269,10 +287,22 @@
   "q": "3755 S BENTLEY AVE, LOS ANGELES, CA, 90034",
   "src": "US Census geocoder"
  },
+ "380-cherry": {
+  "lat": 34.13471,
+  "lng": -118.18061,
+  "q": "380 CHERRY DR, PASADENA, CA, 91105",
+  "src": "US Census geocoder"
+ },
  "3830-buena": {
   "lat": 34.139363,
   "lng": -118.389327,
   "q": "3830 BUENA PARK DR, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
+ "3834-buena": {
+  "lat": 34.139386,
+  "lng": -118.389303,
+  "q": "3834 BUENA PARK DR, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
  "3835-shadow": {
@@ -431,6 +461,12 @@
   "q": "5373 OCEAN VIEW BLVD, LA CANADA FLINTRIDGE, CA, 91011",
   "src": "US Census geocoder"
  },
+ "5432-vista": {
+  "lat": 34.236385,
+  "lng": -118.226897,
+  "q": "5432 VISTA DEL ARROYO DR, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
  "5519-terrace": {
   "lat": 34.237896,
   "lng": -118.227061,
@@ -447,6 +483,12 @@
   "lat": 34.168686,
   "lng": -118.246615,
   "q": "640 BOHLIG RD, GLENDALE, CA, 91207",
+  "src": "US Census geocoder"
+ },
+ "662-dillon": {
+  "lat": 34.079982,
+  "lng": -118.278049,
+  "q": "662 N DILLON ST, LOS ANGELES, CA, 90026",
   "src": "US Census geocoder"
  },
  "6636-colgate": {
@@ -483,6 +525,12 @@
   "lat": 34.081615,
   "lng": -118.279638,
   "q": "753 MICHELTORENA ST, LOS ANGELES, CA, 90026",
+  "src": "US Census geocoder"
+ },
+ "804-eaton": {
+  "lat": 34.160284,
+  "lng": -118.089784,
+  "q": "804 EATON DR, PASADENA, CA, 91107",
   "src": "US Census geocoder"
  },
  "805-crestmoore": {
