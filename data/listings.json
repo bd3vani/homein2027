@@ -6131,6 +6131,529 @@
    "note": "New listing at $2,399,999, MLS PW26197113, Reaz Realty. Tenant-occupied and sold with tenants in place: you couldn't move in right away. Sources: Redfin, homes.com, RE/MAX snippets, Dec 3, 2026.",
    "new": true,
    "out": "Dropped by buyer Dec 3, 2026: freeway noise (between the 101 and 170)"
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "2566 E Chevy Chase Dr",
+   "price": 1895000,
+   "zip": "91206",
+   "url": "https://www.trulia.com/p/ca/glendale/2566-e-chevy-chase-dr-glendale-ca-91206--2122363235",
+   "size": "4 bd / 5 ba, 3,123 sf, 17,542 sf lot, built 2018",
+   "sf": 3123,
+   "lot_sf": 17542,
+   "pool": {
+    "result": "check",
+    "detail": "No pool: Zillow facts list pool and spa as none (Zillow, MLS 26991377, cached Oct 26, 2026) and soldbyarbi.com IDX says Pool: None (opened Dec 7, 2026). Conflicts with the house showing on the homes.com Glendale 4BR private-pool page. Multi-level hillside lot; room for 18x20 not confirmed."
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Glenoaks Elementary (K–6), GreatSchools 9/10, 1 mi (Zillow assigned schools, cached Oct 26, 2026) (opened Dec 7, 2026). Not cross-checked against the GUSD boundary lookup."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing places the home in the 'foothills' of Chevy Chase Estates with areas 'tucked away into the hillside'; 3+ stories with an elevator (soldbyarbi.com IDX, MLS 26991377) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU, guest house or ADU potential stated (Zillow cached Oct 26; soldbyarbi.com IDX) (opened Dec 7, 2026)."
+   },
+   "note": "Active Dec 7, 2026 (Trulia MLS status, 73 days; homes.com Chevy Chase for-sale page, '$224K price drop'). MLS 26991377 (CLAW), Compass (Andrea and Kayla Shink). Listed Sep 25, 2026 at $2,119,000; cut to $1,995,000 Oct 2 and $1,895,000 Oct 21 (Zillow). HOA none (Zillow). No open house posted Dec 7–17. Pool conflict: ask the agent. Rent comps not filled: no 4 bd rentals found in 91206 before the search limit.",
+   "new": true
+  },
+  {
+   "neighborhood": "La Crescenta",
+   "address": "5432 Vista Del Arroyo Dr",
+   "price": 1998000,
+   "zip": "91214",
+   "url": "https://getmoregetedwin.com/home-search/listings/3231873920742112071-5432-Vista-Del-Arroyo-Drive",
+   "size": "5 bd / 3.5 ba, 3,244 sf, 10,396 sf lot, built 1958",
+   "sf": 3244,
+   "lot_sf": 10396,
+   "pool": {
+    "result": "check",
+    "detail": "Not checked yet: no pool mentioned (Coldwell Banker IDX on getmoregetedwin.com; Douglas Elliman; MLS P1-28828) (opened Dec 7, 2026). 10,396 sf foothill lot with patio, outdoor kitchen and raised garden; room for 18x20 not confirmed."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: listing says only 'award-winning La Crescenta school district' (getmoregetedwin.com, elliman.com) (opened Dec 7, 2026)."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "'Perched high in the foothills' on a cul-de-sac; Elliman tags Mountainous, Foothills (getmoregetedwin.com, elliman.com) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU stated; second primary suite on the main level, no separate unit (elliman.com) (opened Dec 7, 2026)."
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet: HOA field shows '--' (getmoregetedwin.com); Elliman shows no fee (opened Dec 7, 2026)."
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 5,
+      "baths": 3.5,
+      "rent": 7561,
+      "n": 4,
+      "comps": [
+       {
+        "addr": "2906 Mountain Pine Dr, La Crescenta 91214",
+        "rent": 9000,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2446,
+        "src": "renthop.com"
+       },
+       {
+        "addr": "2915 Hopeton Rd, La Crescenta 91214",
+        "rent": 6995,
+        "beds": 4,
+        "baths": 3,
+        "sf": null,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "3820 Honolulu Ave, La Crescenta 91214",
+        "rent": 7000,
+        "beds": 4,
+        "baths": 2.5,
+        "sf": 3400,
+        "src": "renthop.com (no longer available)"
+       },
+       {
+        "addr": "Compass listing, La Crescenta (address not shown)",
+        "rent": 7250,
+        "beds": 4,
+        "baths": null,
+        "sf": 2434,
+        "src": "compass.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 4026 Vista Ct (same zip 91214). Actual rental listings found Nov 27, 2026. All comps are 4 bd, so 5 bd rent may be understated.",
+    "as_of": "2026-12-07",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "Active per Coldwell Banker IDX (MLS data as of Nov 24, 2026; listed Sep 14, 2026); not reconfirmed on a Dec 7 page. MLS P1-28828, eXp Realty (Brent Ballard). No price change found. Bath count conflicts across sources (3.5 vs 4). No open house posted Dec 7–17.",
+   "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "1954 Bel Aire Dr",
+   "price": 1750000,
+   "zip": "91201",
+   "url": "https://thomaswpowell.sites.cbmoxi.com/listing/CA/Glendale/1954-Bel-Aire-91201/232579439",
+   "size": "3 bd / 2 ba, 2,076 sf, 8,703 sf lot, built 1948",
+   "sf": 2076,
+   "lot_sf": 8703,
+   "pool": {
+    "result": "check",
+    "detail": "No pool: soldbyarbi.com IDX lists Pool: None; Coldwell Banker listing doesn't mention one (MLS BB26189237) (opened Dec 7, 2026). 8,703 sf lot with single-story house, patio, garage and carport; room for 18x20 not confirmed."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: listing names only Glendale Unified (Coldwell Banker, MLS BB26189237) (opened Dec 7, 2026)."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Single story; no hillside language (Coldwell Banker; soldbyarbi.com IDX) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Listing says the lot may allow an ADU, subject to permits (Coldwell Banker, MLS BB26189237) (opened Dec 7, 2026)."
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet: no HOA listed on Coldwell Banker or soldbyarbi.com IDX (opened Dec 7, 2026)."
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 3,
+      "baths": 2,
+      "rent": 5710,
+      "n": 5,
+      "comps": [
+       {
+        "addr": "1207 Reynolds Dr, Glendale 91205",
+        "rent": 5900,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1709,
+        "src": "forrentuniversity.com"
+       },
+       {
+        "addr": "1201 Imperial Dr, Glendale 91207",
+        "rent": 5750,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1887,
+        "src": "hotpads.com"
+       },
+       {
+        "addr": "3050 Honolulu Ave, Glendale 91214",
+        "rent": 4200,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1644,
+        "src": "hotpads.com"
+       },
+       {
+        "addr": "Address not disclosed (Rossmoyne), Glendale 91206",
+        "rent": 8900,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1600,
+        "src": "trulia.com"
+       },
+       {
+        "addr": "126 E Garfield Ave, Glendale 91205",
+        "rent": 3800,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1490,
+        "src": "apartments.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 2018 W Kenneth Rd (same zip 91201). Actual rental listings found Nov 27, 2026 (3 bd / 2 ba, Glendale).",
+    "as_of": "2026-12-07",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "Active Dec 7, 2026 (Coldwell Banker listing site, 97 days; homes.com 91201 page, '$49K price drop'). MLS BB26189237, Coldwell Banker Hallmark (Gigi Santoro). Listed Aug 27, 2026 at $1,799,000; cut to $1,750,000 Nov 6. Seller offers a home inspection. No open house posted Dec 7–17.",
+   "new": true
+  },
+  {
+   "neighborhood": "Pasadena",
+   "address": "804 Eaton Dr",
+   "price": 1688000,
+   "zip": "91107",
+   "url": "https://vanguardproperties.com/home-search/listings/6081609944128534335-804-Eaton-DR",
+   "size": "4 bd / 3 ba total (3 bd / 2 ba house + 1 bd / 1 ba ADU), 2,856 sf, 10,903 sf lot, built 1947",
+   "sf": 2856,
+   "lot_sf": 10903,
+   "pool": {
+    "result": "pass",
+    "detail": "Private long lap pool with raised spa (Coldwell Banker, MLS WS26237093; Vanguard Properties IDX) (opened Dec 7, 2026). 'In-ground' not stated."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: listing shows Norma Coombs Elementary, Pasadena Unified, 0.5 mi, no rating (Coldwell Banker, cached Nov 26, 2026) (opened Dec 7, 2026)."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "One story on a 'large and square' lot; no hillside language (Coldwell Banker, MLS WS26237093) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Existing permitted 716 sf ADU (1 bd / 1 ba, full kitchen) behind the front house (Coldwell Banker; Vanguard Properties IDX) (opened Dec 7, 2026)."
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet: HOA field blank; Vanguard shows 'None listed' (opened Dec 7, 2026)."
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 4,
+      "baths": 3,
+      "rent": 7090,
+      "n": 5,
+      "comps": [
+       {
+        "addr": "2241 Brigden Rd, Pasadena 91104",
+        "rent": 6650,
+        "beds": 4,
+        "baths": 2.5,
+        "sf": 2381,
+        "src": "homes.com"
+       },
+       {
+        "addr": "3949 Sycamore Ave, Pasadena 91107",
+        "rent": 6800,
+        "beds": 4,
+        "baths": 4.5,
+        "sf": 2300,
+        "src": "homes.com"
+       },
+       {
+        "addr": "420 Tamarac Dr, Pasadena",
+        "rent": 9500,
+        "beds": 4,
+        "baths": 3,
+        "sf": null,
+        "src": "rentcafe.com"
+       },
+       {
+        "addr": "1542 Pepper Dr, Pasadena 91104",
+        "rent": 6500,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2168,
+        "src": "rentler.com"
+       },
+       {
+        "addr": "426 Santa Paula Ave, Pasadena",
+        "rent": 6000,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2000,
+        "src": "apartments.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 3835 Shadow Grove Rd (same zip 91107). Actual rental listings found Nov 27, 2026. This is a 3 bd house plus a 1 bd ADU, so renting as two units may differ.",
+    "as_of": "2026-12-07",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "NOT SINGLE-FAMILY: MLS lists it as a duplex / multi-family (3 bd / 2 ba front house + permitted 1 bd / 1 ba ADU). Active per Vanguard Properties IDX, updated Dec 7, 2026. MLS WS26237093, Pinnacle Real Estate Group (Jing Fan). Listed Nov 4, 2026 at $1,688,000, no change. Sold Feb 2021 for $1,000,000. No open house posted Dec 7–17.",
+   "new": true
+  },
+  {
+   "neighborhood": "Pasadena",
+   "address": "380 Cherry Dr",
+   "price": 1974000,
+   "zip": "91105",
+   "url": "https://www.trulia.com/home/380-cherry-dr-pasadena-ca-91105-20857304",
+   "size": "3 bd / 2.5 ba, 2,060 sf, 6,042 sf lot, built 1964",
+   "sf": 2060,
+   "lot_sf": 6042,
+   "pool": {
+    "result": "check",
+    "detail": "Trulia and Redfin show an in-ground spa only, no pool, in a tiered backyard (Trulia, MLS 26994653) (opened Dec 7, 2026). The 2025 sale record says 'in-ground pool' (mlslistings.com, MLS PF25224909). Not checked yet: whether a pool exists now."
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Redfin lists McKinley School (K–8) as assigned, GreatSchools 2/10, 2.6 mi (Redfin) (opened Dec 7, 2026). Below your 8+ bar."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "'Nestled high in the highly coveted San Rafael Hills'; tiered multi-level backyard (Redfin; Trulia) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU, addition or lot-upside language (Redfin; Trulia) (opened Dec 7, 2026)."
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet: Redfin shows HOA '—'; Trulia lists none (opened Dec 7, 2026)."
+   },
+   "note": "Active Dec 7, 2026 (Trulia, MLS data Dec 7). MLS 26994653, The Core Agency (Rosa A. Garcia). Sold Nov 6, 2025 for $1,300,000; relisted Oct 19, 2026 at $1,986,000, now $1,974,000. No open house posted Dec 7–17. Rent comps not filled (no 91105 comps on file; search limit reached).",
+   "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "3834 Buena Park Dr",
+   "price": 2249000,
+   "zip": "91604",
+   "url": "https://pacificplayarealty.com/property/3834-buena-park-dr-studio-city-los-angeles-ca-us-91604/",
+   "size": "3 bd / 2 ba, 1,972 sf, 5,456 sf lot, built 1960",
+   "sf": 1972,
+   "lot_sf": 5456,
+   "pool": {
+    "result": "pass",
+    "detail": "'Heated salt-water pool, jacuzzi, and fire pit' (Pacific Playa Realty mirror, MLS 26108578); Century 21 copy says in-ground (opened Dec 7, 2026)."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: listing cites the 'Carpenter Elementary school district' (Pacific Playa Realty) (opened Dec 7, 2026); rating and distance not opened."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "'Nestled in the hills above Studio City' with valley views; one level (Pacific Playa Realty) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or addition language (Pacific Playa Realty) (opened Dec 7, 2026)."
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet: HOA not mentioned on the current page; a Feb–Mar 2025 copy of an earlier listing says 'Gated Community' (kaserealestate.com, MLS 25499689) (opened Dec 7, 2026)."
+   },
+   "note": "Active at $2,249,000 (Pacific Playa Realty mirror, updated Dec 2, 2026; also on the Zillow Studio City with-pool page Dec 7, 19 days). MLS 26108578 (Andrew Dinsky). Earlier listings: Feb 2025 at $2,599,000; early 2026 at $2,349,000. No open house posted Dec 7–17. Rent comps not filled (91604 comps on file are 4 bd).",
+   "new": true
+  },
+  {
+   "neighborhood": "Burbank",
+   "address": "1028 N Naomi St",
+   "price": 1699000,
+   "zip": "91505",
+   "url": "https://www.zillow.com/homedetails/1028-N-Naomi-St-Burbank-CA-91505/20062905_zpid/",
+   "size": "3 bd / 2 ba, 2,264 sf, 7,138 sf lot, built 1946",
+   "sf": 2264,
+   "lot_sf": 7138,
+   "pool": {
+    "result": "pass",
+    "detail": "Private in-ground pool, gas heat (Zillow facts, MLS SR26249055) (opened Dec 7, 2026)."
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Thomas Edison Elementary, GreatSchools 8/10, 0.3 mi (Zillow) (opened Dec 7, 2026)."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "No hillside language; rectangular landscaped lot (Zillow) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Listing says the garage bonus room could become guest quarters or an ADU, 'subject to buyer verification and city approval' (Zillow) (opened Dec 7, 2026)."
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 3,
+      "baths": 2,
+      "rent": 4933,
+      "n": 6,
+      "comps": [
+       {
+        "addr": "849 Lima St, Burbank 91505",
+        "rent": 4500,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1500,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "1440 N Pass Ave, Burbank 91505",
+        "rent": 4650,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1500,
+        "src": "forrent.com"
+       },
+       {
+        "addr": "1527 N Screenland Dr, Burbank 91505",
+        "rent": 6000,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1477,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "2431 N Lamer St, Burbank 91504",
+        "rent": 4800,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1700,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "808 N Valley St, Burbank 91505",
+        "rent": 4900,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1589,
+        "src": "homes.com"
+       },
+       {
+        "addr": "522 E Angeleno Ave, Burbank 91501",
+        "rent": 4750,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1500,
+        "src": "rentler.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 1221 N Lima St (same zip 91505). Actual rental listings found Nov 27, 2026 (3 bd / 2 ba, Burbank). Comps are smaller than this 2,264 sf home.",
+    "as_of": "2026-12-07",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "Active, listed Dec 1, 2026 at $1,699,000 (Zillow, 6 days). MLS SR26249055, Park Regency Realty (Jose Regner). Flip: sold Sep 2, 2026 for $1,135,000 as a fixer. Remodeled: new HVAC, tankless water heater, two fireplaces, two-car garage; two stories. HOA none ($0, neighborhoods.com). No open house posted Dec 7–17.",
+   "new": true
+  },
+  {
+   "neighborhood": "Silver Lake",
+   "address": "662 N Dillon St",
+   "price": 1600000,
+   "zip": "90026",
+   "url": "https://carolinakramer.com/home-search/listings/1827480218725935060-662-N-DILLON-ST",
+   "size": "4 bd / 3 ba, 1,887 sf, 7,003 sf lot, built 1922",
+   "sf": 1887,
+   "lot_sf": 7003,
+   "pool": {
+    "result": "pass",
+    "detail": "'Sparkling pool and spa' in a fenced backyard (carolinakramer.com IDX, MLS 26875565; Pacific Playa Realty) (opened Dec 7, 2026)."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: no assigned school on carolinakramer.com or Pacific Playa Realty (opened Dec 7, 2026)."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "No hillside language; one level with large deck and fenced backyard (Pacific Playa Realty; carolinakramer.com) (opened Dec 7, 2026)."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Listing says the detached bonus room (shown as the 4th bedroom) 'could easily convert to studio or ADU' (Pacific Playa Realty, MLS 26875565) (opened Dec 7, 2026)."
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "Not checked yet: HOA shown as '--' or not listed (carolinakramer.com; Pacific Playa Realty) (opened Dec 7, 2026)."
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 4,
+      "baths": 3,
+      "rent": 7449,
+      "n": 5,
+      "comps": [
+       {
+        "addr": "2132 Cove Ave, Los Angeles 90039",
+        "rent": 7500,
+        "beds": 4,
+        "baths": 3,
+        "sf": null,
+        "src": "westsiderentals.com"
+       },
+       {
+        "addr": "1510 Benton Wy, Los Angeles 90026",
+        "rent": 7495,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2026,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "2724 Locksley Pl, Los Angeles 90039",
+        "rent": 8200,
+        "beds": 4,
+        "baths": 2,
+        "sf": null,
+        "src": "westsiderentals.com"
+       },
+       {
+        "addr": "1376 Edgecliffe Dr, Los Angeles 90026",
+        "rent": 6300,
+        "beds": 4,
+        "baths": 4,
+        "sf": null,
+        "src": "zillow.com"
+       },
+       {
+        "addr": "1508 Elevado St, Los Angeles 90026",
+        "rent": 7750,
+        "beds": 4,
+        "baths": 3.5,
+        "sf": null,
+        "src": "renthop.com (inactive)"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 753 Micheltorena St (same zip 90026). Actual rental listings found Nov 27, 2026 (4 bd, Silver Lake / Los Feliz). Comps are larger than this 1,887 sf home.",
+    "as_of": "2026-12-07",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "Active (carolinakramer.com IDX, MLS data Dec 1, 2026). Listed Aug 27, 2026; about 100 days on market. MLS 26875565, Estate Properties (Dan Christian). homes.com card shows $1,600,000 with a '$150K price drop' (start price not confirmed). Remodeled 1922 bungalow. Pacific Playa detail fields show 1 full bath vs 3 in the headline: check. No open house posted Dec 7–17.",
+   "new": true
   }
  ],
  "voters": [
