@@ -107,6 +107,12 @@
   "result": "pass",
   "walk_mi": 0.6
  },
+ "1715-la": {
+  "detail": "Vons, about 0.6 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.62
+ },
  "1740-foothill": {
   "detail": "Vons, about 0.7 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Vons",
@@ -178,6 +184,12 @@
   "name": "Ralphs",
   "result": "pass",
   "walk_mi": 1.19
+ },
+ "3107-dona": {
+  "detail": "Nearest full grocery is Ralphs, about 1.3 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.26
  },
  "3240-los": {
   "detail": "Vons, about 0.2 mi walk (OpenStreetMap, Nov 30, 2026)",
@@ -340,6 +352,12 @@
   "name": "Jon's Marketplace",
   "result": "pass",
   "walk_mi": 0.4
+ },
+ "4543-ethel": {
+  "detail": "Whole Foods Market, about 0.5 mi walk (OpenStreetMap, Dec 7, 2026)",
+  "name": "Whole Foods Market",
+  "result": "pass",
+  "walk_mi": 0.52
  },
  "4799-bonvue": {
   "detail": "Albertsons, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
