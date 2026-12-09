@@ -89,10 +89,28 @@
   "q": "1356 JOURNEYS END DR, LA CANADA FLINTRIDGE, CA, 91011",
   "src": "US Census geocoder"
  },
+ "1415-manhattan": {
+  "lat": 34.046153,
+  "lng": -118.310219,
+  "q": "1415 S MANHATTAN PL, LOS ANGELES, CA, 90019",
+  "src": "US Census geocoder"
+ },
  "1417-ardmore": {
   "lat": 34.168472,
   "lng": -118.270304,
   "q": "1417 ARDMORE AVE, GLENDALE, CA, 91202",
+  "src": "US Census geocoder"
+ },
+ "1427-laveta": {
+  "lat": 34.077955,
+  "lng": -118.254687,
+  "q": "1427 LAVETA TER, LOS ANGELES, CA, 90026",
+  "src": "US Census geocoder"
+ },
+ "1511-columbia": {
+  "lat": 34.12736,
+  "lng": -118.240659,
+  "q": "1511 COLUMBIA DR, GLENDALE, CA, 91205",
   "src": "US Census geocoder"
  },
  "1523-colina": {
@@ -113,6 +131,12 @@
   "q": "1606 GLENMONT DR, GLENDALE, CA, 91207",
   "src": "US Census geocoder"
  },
+ "1643-san": {
+  "lat": 34.101392,
+  "lng": -118.423823,
+  "q": "1643 SAN YSIDRO DR, BEVERLY HILLS, CA, 90210",
+  "src": "US Census geocoder"
+ },
  "1715-la": {
   "lat": 34.208763,
   "lng": -118.213726,
@@ -129,6 +153,12 @@
   "lat": 34.161745,
   "lng": -118.113168,
   "q": "1800 E MOUNTAIN ST, PASADENA, CA, 91104",
+  "src": "US Census geocoder"
+ },
+ "1815-10th": {
+  "lat": 34.015102,
+  "lng": -118.482469,
+  "q": "1815 10TH ST, SANTA MONICA, CA, 90404",
   "src": "US Census geocoder"
  },
  "1837-ayers": {
@@ -149,6 +179,12 @@
   "q": "1954 BEL AIRE DR, GLENDALE, CA, 91201",
   "src": "US Census geocoder"
  },
+ "2001-holly": {
+  "lat": 34.107215,
+  "lng": -118.332238,
+  "q": "2001 HOLLY HILL TER, LOS ANGELES, CA, 90068",
+  "src": "US Census geocoder"
+ },
  "2018-kenneth": {
   "lat": 34.180495,
   "lng": -118.291384,
@@ -159,6 +195,12 @@
   "lat": 34.019294,
   "lng": -118.464986,
   "q": "2265 23RD ST, SANTA MONICA, CA, 90405",
+  "src": "US Census geocoder"
+ },
+ "2284-holly": {
+  "lat": 34.112568,
+  "lng": -118.330731,
+  "q": "2284 HOLLY DR, LOS ANGELES, CA, 90068",
   "src": "US Census geocoder"
  },
  "238-bicknell": {
@@ -185,10 +227,22 @@
   "q": "2727 HOLLISTER TER, GLENDALE, CA, 91206",
   "src": "US Census geocoder"
  },
+ "2743-woodstock": {
+  "lat": 34.120707,
+  "lng": -118.371526,
+  "q": "2743 WOODSTOCK RD, LOS ANGELES, CA, 90046",
+  "src": "US Census geocoder"
+ },
  "2770-mira": {
   "lat": 34.187179,
   "lng": -118.22508,
   "q": "2770 MIRA VISTA DR, GLENDALE, CA, 91208",
+  "src": "US Census geocoder"
+ },
+ "2805-rinconia": {
+  "lat": 34.116633,
+  "lng": -118.326322,
+  "q": "2805 RINCONIA DR, LOS ANGELES, CA, 90068",
   "src": "US Census geocoder"
  },
  "2961-angus": {
@@ -543,6 +597,12 @@
   "lat": 34.159373,
   "lng": -118.277992,
   "q": "814 KELLOGG AVE, GLENDALE, CA, 91202",
+  "src": "US Census geocoder"
+ },
+ "816-dunsmuir": {
+  "lat": 34.060283,
+  "lng": -118.348976,
+  "q": "816 S DUNSMUIR AVE, LOS ANGELES, CA, 90036",
   "src": "US Census geocoder"
  },
  "870-euclid": {
