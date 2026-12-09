@@ -1,9 +1,80 @@
 {
  "_note": "Written by scripts/queue.py (GitHub Action, no AI). Scans read this first and stop when there's nothing to do.",
- "generated": "2026-12-08T15:39+00:00",
+ "generated": "2026-12-09T03:48+00:00",
  "sheet_ok": true,
- "research": [],
+ "research": [
+  {
+   "key": "1415-manhattan",
+   "street": "1415 South Manhattan Place",
+   "nbhd": "Mid-City / Country Club Park",
+   "input": "1415 South Manhattan Place, Los Angeles 90019",
+   "added": "2026-12-09T01:12:05.396Z"
+  },
+  {
+   "key": "1427-laveta",
+   "street": "1427 Laveta Terrace",
+   "nbhd": "Echo Park",
+   "input": "1427 Laveta Terrace, Los Angeles 90026",
+   "added": "2026-12-09T01:11:36.334Z"
+  },
+  {
+   "key": "1511-columbia",
+   "street": "1511 Columbia Drive",
+   "nbhd": "Glendale",
+   "input": "1511 Columbia Drive, Glendale 91205",
+   "added": "2026-12-09T01:11:27.960Z"
+  },
+  {
+   "key": "1643-san",
+   "street": "1643 San Ysidro Drive",
+   "nbhd": "Other",
+   "input": "1643 San Ysidro Drive, Beverly Hills 90210",
+   "added": "2026-12-09T01:11:48.697Z"
+  },
+  {
+   "key": "1815-10th",
+   "street": "1815 North 10th Street",
+   "nbhd": "Other",
+   "input": "1815 North 10th Street, Santa Monica 90404",
+   "added": "2026-12-09T01:11:40.478Z"
+  },
+  {
+   "key": "2001-holly",
+   "street": "2001 Holly Hill Terrace",
+   "nbhd": "Hollywood Hills",
+   "input": "2001 Holly Hill Terrace, Los Angeles 90068",
+   "added": "2026-12-09T01:11:57.088Z"
+  },
+  {
+   "key": "2284-holly",
+   "street": "2284 Holly Drive",
+   "nbhd": "Hollywood Hills",
+   "input": "2284 Holly Drive, Los Angeles 90068",
+   "added": "2026-12-09T01:10:29.350Z"
+  },
+  {
+   "key": "2743-woodstock",
+   "street": "2743 Woodstock Road",
+   "nbhd": "Fairfax / Melrose",
+   "input": "2743 Woodstock Road, Los Angeles 90046",
+   "added": "2026-12-09T01:11:32.208Z"
+  },
+  {
+   "key": "2805-rinconia",
+   "street": "2805 Rinconia Drive",
+   "nbhd": "Hollywood Hills",
+   "input": "2805 Rinconia Drive, Los Angeles 90068",
+   "added": "2026-12-09T01:12:01.263Z"
+  },
+  {
+   "key": "816-dunsmuir",
+   "street": "816 South Dunsmuir Avenue",
+   "nbhd": "Other",
+   "input": "816 South Dunsmuir Avenue, Los Angeles 90036",
+   "added": "2026-12-09T01:11:52.921Z"
+  }
+ ],
  "refresh_due": false,
  "scan_age_days": 1,
- "work": false
+ "work": true
 }
