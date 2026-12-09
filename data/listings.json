@@ -6654,6 +6654,676 @@
    },
    "note": "Active (carolinakramer.com IDX, MLS data Dec 1, 2026). Listed Aug 27, 2026; about 100 days on market. MLS 26875565, Estate Properties (Dan Christian). homes.com card shows $1,600,000 with a '$150K price drop' (start price not confirmed). Remodeled 1922 bungalow. Pacific Playa detail fields show 1 full bath vs 3 in the headline: check. No open house posted Dec 7–17.",
    "new": true
+  },
+  {
+   "neighborhood": "Mid-City / Country Club Park",
+   "address": "1415 S Manhattan Pl",
+   "price": 2125000,
+   "zip": "90019",
+   "url": "https://about.mlslistings.com/property/CRBB26105635",
+   "size": "9 bd / 5 ba, 7,512 sf, 13,152 sf lot, built 1906; single-family (main house plus permitted 2-story ADU)",
+   "sf": 7512,
+   "lot_sf": 13152,
+   "pool": {
+    "result": "check",
+    "detail": "No pool. It has a built-in hot tub/spa, a greenhouse and an outdoor grill. The 13,152 sf lot holds a 3-story house plus a 2-story ADU, so pool room is not confirmed (MLSListings, Prevu, Ashkon Group, opened Dec 8, 2026)."
+   },
+   "school": {
+    "result": "check",
+    "detail": "No listing page names the assigned elementary. MLSListings (opened Dec 8, 2026) lists nearby Los Angeles Elementary (K-5, rated 2) and Hobart Blvd Elementary (rated 5). Rocket Homes for neighboring 1511 S Manhattan Pl (opened Dec 8, 2026) lists Los Angeles Elementary 4/10, 0.37 mi, as assigned. Likely fail; confirm with LAUSD locator."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Prevu (opened Dec 8, 2026): lot is level and landscaped, with front and back yards. The house itself is 3 stories with an interior staircase."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Fully permitted two-story ADU behind the main house. A guest house is also listed under other structures (Prevu, Ashkon Group, opened Dec 8, 2026). The listing says 'layered with opportunity' and pitches it for multigenerational living or events."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA $0 (MLSListings, opened Dec 8, 2026); neighborhoods.com also says no HOA."
+   },
+   "note": "Added by you Dec 8, 2026 (zip 90019, outside your search areas). Active Dec 8, 2026 (MLSListings (Active, 170 DOM) and Platinum PRE IDX (Active), opened Dec 8, 2026; both stored copies, so retrieval date unknown. Prevu and neighborhoods.com show For Sale.). Listing agreement May 18, 2026; on market Jun 1, 2026 at $2,280,000 (MLS BB26105635, Real Brokerage Technologies). Cut to $2,250,000 Aug 5, 2026. Cut to $2,125,000 Sep 29/30, 2026 (Prevu, Platinum PRE, opened Dec 8, 2026). About 190+ days on market. 1906 three-story Craftsman, 9 bd / 5 ba, 7,512 sf on a 13,152 sf lot, plus a permitted 2-story ADU. It was the historic Phyllis Wheatley Home, which housed Black women moving to LA. Wolf kitchen, stained glass stair window, no garage (covered off-street parking). No open house posted Dec 8–18.",
+   "cf": {
+    "city": "Los Angeles",
+    "units": [
+     {
+      "beds": 9,
+      "baths": 5,
+      "rent": 5995,
+      "n": 4,
+      "comps": [
+       {
+        "addr": "1650 S Rimpau Blvd, Los Angeles 90019",
+        "rent": 6500,
+        "beds": 8,
+        "baths": 2,
+        "sf": 1564,
+        "src": "apartments.com (single-family detached with attached guest house; available now)"
+       },
+       {
+        "addr": "1351 S Sierra Bonita Ave, Los Angeles 90019",
+        "rent": 7500,
+        "beds": 6,
+        "baths": 3,
+        "sf": 2671,
+        "src": "apartments.com (2-story house; about 3 mi west)"
+       },
+       {
+        "addr": "1737 5th Ave, Los Angeles 90019",
+        "rent": 4980,
+        "beds": 5,
+        "baths": 3,
+        "sf": null,
+        "src": "forrent.com (2-story Craftsman house; available now)"
+       },
+       {
+        "addr": "2526 W 21st St, Los Angeles 90018",
+        "rent": 5000,
+        "beds": 5,
+        "baths": 2,
+        "sf": 1225,
+        "src": "homes.com (single-family; rented Mar 1, 2026)"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Dec 8, 2026 (90019 area; distance not measured; see comps). Comp beds may differ where exact matches were scarce.",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-12-08"
+   },
+   "new": true
+  },
+  {
+   "neighborhood": "Echo Park",
+   "address": "1427 Laveta Ter",
+   "price": 1299999,
+   "zip": "90026",
+   "url": "https://www.weichert.com/107602282",
+   "size": "9 bd / 7 ba, 6,546 sf, 10,266 sf lot, built 1923; multi-unit (6-unit income property; MLS type Multi-Family / Mixed Use)",
+   "sf": 6546,
+   "lot_sf": 10266,
+   "pool": {
+    "result": "check",
+    "detail": "No pool per Weichert (opened Dec 8, 2026). Listing does not state room for a pool; 10,266 sf lot holds 3 buildings."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet. Weichert (opened Dec 8, 2026) lists only school ID numbers, no names or ratings; homefront shows no schools."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "No hillside, stairs or slope language on Weichert, homefront or estately (opened Dec 8, 2026). Lot feature listed as '6-10 Units/Acre'. Laveta Ter is an Echo Park hill street, so confirm on site."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Weichert (opened Dec 8, 2026): marketed as an 'investment and development opportunity'; condition field 'Repairs Major'; buyer to verify zoning and development potential. Two adjacent vacant lots on Fairbanks Pl (MLS AR26184587, AR26184590) offered at $395,000 each. Estately (2022 listing, opened Dec 8, 2026) gives zoning LAR2."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA fee 0 per Weichert MLS fields (opened Dec 8, 2026)."
+   },
+   "fixer": true,
+   "note": "Added by you Dec 8, 2026 (zip 90026, outside your search areas). NOT SINGLE-FAMILY: multi-unit (6-unit income property; MLS type Multi-Family / Mixed Use). Active Dec 8, 2026 (Weichert (CRMLS AR26184561), opened Dec 8, 2026; homefront also shows Active, opened Dec 8, 2026). Current: listed Aug 24, 2026 at $1,299,999 (MLS AR26184561, Coldwell Banker Envision, agent Margaret Sun); no price changes; 107 days on market (Weichert, opened Dec 8, 2026). Earlier: listed Jul 28, 2022 at $2,100,000 (MLS WS22166056), cut to $1,990,000 Jan 24, 2023; no sale recorded on that page (estately, opened Dec 8, 2026). No open houses posted Dec 8-18 on Weichert or homefront (virtual showing only). Six-unit rent-controlled income property in 3 buildings on about 10,260 sf near Downtown and Dodger Stadium: four 1bd/1ba front units and two 2bd/1ba rear units per the 2022 listing; 4 units leased, gross income $66,948/yr, about 5% cap rate. Not a single-family home. Bed/bath count conflicts: current MLS says 9 bd/7 ba, the 2022 unit mix adds to 8 bd/6 ba. Rent comps not gathered: no whole-home 9 bd comps exist, and the listing's own rent roll is the better income source. No open house posted Dec 8–18.",
+   "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "1511 Columbia Dr",
+   "price": 1749000,
+   "zip": "91205",
+   "url": "https://www.homes.com/property/1511-columbia-dr-glendale-ca/j49r7rmczqcqp/",
+   "size": "3 bd / 3 ba, 3,133 sf, 19,521 sf lot, built 1926",
+   "sf": 3133,
+   "lot_sf": 19521,
+   "pool": {
+    "result": "check",
+    "detail": "No pool: 'Pool Private: No', 'Spa: No'. Listing does not confirm room for a pool; 19,521 sf lot is hillside, up slope from street (homes.com, opened Dec 8, 2026)."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Assigned elementary for 1511 not confirmed; homes.com listing has no school section, Redfin page blocked. Neighbor 1429 Columbia Dr's Zillow page lists John Muir Elementary (K-6) 8/10 at 0.6 mi, Roosevelt MS 5/10, Glendale HS 6/10 (Zillow, opened Dec 8, 2026). Confirm with GUSD boundary lookup."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Lot is 'Up Slope from Street', 'hillside property', wooded, block retaining wall; studio reached by a 'Sky Bridge' (homes.com, opened Dec 8, 2026)."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Separate 1,100 sf split-level studio with loft ('Fox Lair', added 2002), updated kitchen and bath, private patio; marketed as guest suite / creative studio. Not described as a legal ADU (homes.com, opened Dec 8, 2026)."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA: None (homes.com, opened Dec 8, 2026)."
+   },
+   "open_houses": [
+    {
+     "sort": 11214,
+     "label": "Sat Dec 12, 2–4 PM"
+    }
+   ],
+   "note": "Added by you Dec 8, 2026. Active Dec 8, 2026 (homes.com, opened Dec 8, 2026 (For Sale, 40 days on site)). Listed Oct 30, 2026 at $1,749,000 (MLS P1-29429, Coldwell Banker Realty, agent Robin Stever); no price cuts shown. Prior record: 1999 grant deed at $42,500 (homes.com, opened Dec 8, 2026). 1926 Spanish Colonial Revival on Adams Hill: original coved ceilings, hardwood floors, hill views, updated kitchen and baths, two-car garage (not attached), plus a 1,100 sf studio with loft linked by a sky bridge. Bath count conflict: homes.com header says 3 baths, description says 'two updated baths'; Redfin search snippet shows 2 beds/2 baths (likely public record).",
+   "cf": {
+    "city": "Glendale",
+    "units": [
+     {
+      "beds": 3,
+      "baths": 3,
+      "rent": 7665,
+      "n": 3,
+      "comps": [
+       {
+        "addr": "1043 Marion Dr, Glendale 91205",
+        "rent": 6500,
+        "beds": 3,
+        "baths": 1,
+        "sf": 1590,
+        "src": "apartments.com (stored copy, listing date not shown)"
+       },
+       {
+        "addr": "612 Alta Vista Dr, Glendale 91205",
+        "rent": 5500,
+        "beds": 3,
+        "baths": 2.5,
+        "sf": 1700,
+        "src": "apartments.com (listing date not shown)"
+       },
+       {
+        "addr": "1313 Corona Dr, Glendale 91205",
+        "rent": 10995,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1637,
+        "src": "forrent.com (fully furnished; stored copy)"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Dec 8, 2026 (91205 area; distance not measured; see comps). Comp beds may differ where exact matches were scarce.",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-12-08"
+   },
+   "new": true
+  },
+  {
+   "neighborhood": "Other",
+   "address": "1643 San Ysidro Dr",
+   "price": 2849900,
+   "zip": "90210",
+   "url": "https://www.redfin.com/CA/Beverly-Hills/1643-San-Ysidro-Dr-90210/home/6823890",
+   "size": "5 bd / 3.5 ba, 2,793 sf, 8,837 sf lot, built 1953",
+   "sf": 2793,
+   "lot_sf": 8837,
+   "pool": {
+    "result": "check",
+    "detail": "No pool mentioned (Redfin, opened Dec 8, 2026). Backyard described as private and secluded; room for a pool not confirmed."
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Warner Avenue Elementary, GreatSchools 8/10, 2.3 mi (Redfin, opened Dec 8, 2026). Middle: Emerson Community Charter 7/10; High: University Senior High Charter 6/10. LAUSD address despite Beverly Hills mailing city; not BHUSD."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Hillside home in Beverly Hills Post Office; earlier listing text cited a 'lush hillside backdrop' and 'tucked into the hills' (Redfin and Coldwell Banker, opened Dec 8, 2026)."
+   },
+   "va": {
+    "result": "check",
+    "detail": "Newly renovated; bonus room above the garage (Redfin, opened Dec 8, 2026). No ADU, guest house or fixer language."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA $0 (Redfin, opened Dec 8, 2026)."
+   },
+   "note": "Added by you Dec 8, 2026 (zip 90210, outside your search areas). Active Dec 8, 2026 (Redfin, opened Dec 8, 2026 (For sale, 95 days on market); Trulia also shows Active, opened Dec 8, 2026). Sold Nov 3, 2025 for $1,925,000 (public records). Listed Nov 14, 2025 at $2,399,000 (MLS OC25260938), removed Jan 14, 2026. Relisted Sep 4, 2026 at $3,194,900 (MLS OC26188253, H & M Realty Group, agent Mikaela Nguyen); cuts to $3,144,900 Sep 28, $3,144,800 Oct 3, $3,099,900 Oct 5, $2,999,900 Oct 16, $2,999,800 Oct 22, $2,949,900 Nov 2, $2,924,900 Nov 12, $2,849,900 Dec 3 (Redfin, opened Dec 8, 2026). Nine cuts; about 11% off original. Flip of a 1953 hillside house in BHPO, sold $1.925M in Nov 2025; chef's kitchen with waterfall island, primary suite with fireplace and private patio, bonus room above garage. Sq ft conflicts: listing 2,793 vs public record 2,453; bath count also conflicts (3.5 vs 4 in description/details). No open house posted Dec 8–18.",
+   "cf": {
+    "city": "Beverly Hills",
+    "units": [
+     {
+      "beds": 5,
+      "baths": 3.5,
+      "rent": 22622,
+      "n": 4,
+      "comps": [
+       {
+        "addr": "2583 Hutton Dr, Beverly Hills 90210",
+        "rent": 10495,
+        "beds": 5,
+        "baths": 4,
+        "sf": 2376,
+        "src": "homes.com (90210 5-bed houses for rent p2, opened Dec 8, 2026)"
+       },
+       {
+        "addr": "2252 Gloaming Way, Beverly Hills 90210",
+        "rent": 35000,
+        "beds": 5,
+        "baths": 4,
+        "sf": 2868,
+        "src": "homes.com (opened Dec 8, 2026)"
+       },
+       {
+        "addr": "1300 Summitridge Dr, Beverly Hills 90210",
+        "rent": 19995,
+        "beds": 5,
+        "baths": 5,
+        "sf": 3835,
+        "src": "homes.com (opened Dec 8, 2026)"
+       },
+       {
+        "addr": "701 N Sierra Dr, Beverly Hills 90210",
+        "rent": 25000,
+        "beds": 5,
+        "baths": 4.5,
+        "sf": 3734,
+        "src": "homes.com (opened Dec 8, 2026)"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Dec 8, 2026 (90210 area; distance not measured; see comps). Comp beds may differ where exact matches were scarce.",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-12-08"
+   },
+   "new": true
+  },
+  {
+   "neighborhood": "Other",
+   "address": "1815 10th St",
+   "price": 2745000,
+   "zip": "90404",
+   "url": "https://staceyalyssonmelman.com/ca/santa-monica/1815-n-10th-st/",
+   "size": "11 bd / 11 ba, 5,355 sf, 9,079 sf lot, built 1905; multi-unit (6 units, 2 buildings per Coldwell Banker 2023 listing; 2026 MLS labels it Single Family / 'Other')",
+   "sf": 5355,
+   "lot_sf": 9079,
+   "pool": {
+    "result": "check",
+    "detail": "No pool listed; spa 'None'. No pool room stated; 9,079 sf lot holds 2 buildings (Stacey Alysson Melman IDX, Coldwell Banker; opened Dec 8, 2026)."
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Coldwell Banker page lists K-5 school at 2401 14th St, 0.7 mi (Coldwell Banker, opened Dec 8, 2026); that is Will Rogers Elementary, GreatSchools 7/10 (homes.com school page, opened Dec 8, 2026). Assignment taken from CB school list; SMMUSD boundary not checked."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "No hillside, slope or stairs language; directions say 'Pico blvd near the beach' (Coldwell Banker, opened Dec 8, 2026)."
+   },
+   "va": {
+    "result": "check",
+    "detail": "No fixer or ADU language. Income property: gross operating income $244,776, NOI $184,776 (Stacey Alysson Melman IDX, opened Dec 8, 2026). 6 units in 2 buildings (Coldwell Banker, opened Dec 8, 2026)."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA stated on any page opened (Stacey Alysson Melman IDX, Coldwell Banker, neighborhoods.com; opened Dec 8, 2026)."
+   },
+   "note": "Added by you Dec 8, 2026 (zip 90404, outside your search areas). NOT SINGLE-FAMILY: multi-unit (6 units, 2 buildings per Coldwell Banker 2023 listing; 2026 MLS labels it Single Family / 'Other'). Active Dec 8, 2026 (Stacey Alysson Melman IDX (MLS 26632253), opened Dec 8, 2026; neighborhoods.com 'For Sale', 333 days on site, opened Dec 8, 2026. Conflict: Prevu page says 'No Longer Available' (opened Dec 8, 2026).). Listed Jan 8, 2026 at $2,745,000 (MLS 26632253, listed by David Mouallem; seller is a licensed CA broker). Earlier listing Sep 26, 2023 at $3,095,000 (MLS 23-315111, David Mouallem) per Coldwell Banker. Sold Sep 29, 2017 for $2,400,000 (ratemyagent). No open houses posted. 1905 property on a 9,079 sf lot: MLS remarks describe a large front house with 6 bedrooms and 4 baths 'could be for large family'; structured data shows 11 beds/11 baths, 5,355 sf, 6 units in 2 buildings. Not a single-family home. Other sites write the address as '1815 10th St'. No open house posted Dec 8–18.",
+   "cf": {
+    "city": "Santa Monica",
+    "units": [
+     {
+      "beds": 11,
+      "baths": 11,
+      "rent": 14832,
+      "n": 3,
+      "comps": [
+       {
+        "addr": "2445 22nd St, Santa Monica 90405",
+        "rent": 14500,
+        "beds": 6,
+        "baths": 6,
+        "sf": 3997,
+        "src": "apartments.com (SFH with guest house, available now)"
+       },
+       {
+        "addr": "1126 Yale St, Santa Monica 90403",
+        "rent": 21995,
+        "beds": 6,
+        "baths": 6.5,
+        "sf": 4700,
+        "src": "apartments.com (house; total monthly price)"
+       },
+       {
+        "addr": "3117 Virginia Ave, Santa Monica 90404",
+        "rent": 8000,
+        "beds": 5,
+        "baths": 5,
+        "sf": 2600,
+        "src": "apartments.com (5 bed; listing likely stale, 'check back soon')"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Dec 8, 2026 (90404 area; distance not measured; see comps). Comp beds may differ where exact matches were scarce.",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-12-08"
+   },
+   "new": true
+  },
+  {
+   "neighborhood": "Hollywood Hills",
+   "address": "2001 Holly Hill Ter",
+   "price": 1995000,
+   "zip": "90068",
+   "url": "https://www.weichert.com/126056448",
+   "size": "5 bd / 5 ba, 4,241 sf, 8,320 sf lot, built 1932",
+   "sf": 4241,
+   "lot_sf": 8320,
+   "pool": {
+    "result": "pass",
+    "detail": "Private pool and spa per Weichert; pool and spa in terraced backyard per Nest Seekers (both opened Dec 8, 2026)."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: no page opened names the assigned elementary. Weichert lists school IDs only; Tomo lists 'Unknown'. Cheremoya Avenue Elementary (GreatSchools 6/10, Trulia, opened Dec 8, 2026) is the nearby LAUSD school, but assignment to this address is unconfirmed."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Hillside lot with entries from two streets; grand staircase rises from Holly Hill Ter to the formal entry; steps down to pool and terraced gardens (Nest Seekers, opened Dec 8, 2026). Weichert: 'hillside terraced yard'."
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lower-level guest suite with own entrance, laundry and full kitchen (Nest Seekers, opened Dec 8, 2026); not called an ADU. Whitley Heights HPOZ, LA Conservancy facade easement and Mills Act contract limit exterior changes."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA (association: false) per Weichert, opened Dec 8, 2026."
+   },
+   "note": "Added by you Dec 8, 2026 (zip 90068, outside your search areas). Active Dec 8, 2026 (Weichert (CRMLS feed), opened Dec 8, 2026; Nest Seekers also shows For Sale at $1,995,000). Listed Oct 1, 2026 at $1,995,000 (MLS 26991703 CRMLS, Douglas Elliman, agent Edward Piechocki), no cuts shown (Weichert). Earlier runs: Keller Williams Larchmont at $2,695,000 Jul 2024, removed Oct 3, 2024; relisted Jan 15, 2025 at $2,495,000 (CLAW 25483223) (Tomo); then $2,395,000 -> $2,350,000 Mar 6, 2025 -> $2,200,000 Apr 9, 2025 (MLS CL25505719, Estately). Homefront shows a stale $2,595,000 KW ask. All opened Dec 8, 2026. 1932 Mediterranean Revival villa in historic Whitley Heights with Mills Act contract (possible tax savings, buyer to verify), pool and spa, and a lower-level guest suite with kitchen and own entrance. On market about 2.5 years across several listings; now ~$700K under its 2024 ask. No open houses posted Dec 8-18 (Weichert, Nest Seekers). No open house posted Dec 8–18.",
+   "cf": {
+    "city": "Los Angeles",
+    "units": [
+     {
+      "beds": 5,
+      "baths": 5,
+      "rent": 16437,
+      "n": 4,
+      "comps": [
+       {
+        "addr": "3331 Bennett Dr, Los Angeles 90068",
+        "rent": 16500,
+        "beds": 5,
+        "baths": 3.5,
+        "sf": 2950,
+        "src": "homes.com"
+       },
+       {
+        "addr": "3062 Arrowhead Dr, Los Angeles 90068",
+        "rent": 9750,
+        "beds": 5,
+        "baths": 3,
+        "sf": 2684,
+        "src": "homes.com"
+       },
+       {
+        "addr": "7317 Caverna Dr, Los Angeles 90068",
+        "rent": 24999,
+        "beds": 5,
+        "baths": 4.5,
+        "sf": 3617,
+        "src": "homes.com"
+       },
+       {
+        "addr": "8405 Edwin Dr, Los Angeles 90046",
+        "rent": 14500,
+        "beds": 5,
+        "baths": 5,
+        "sf": 3138,
+        "src": "homes.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Dec 8, 2026 (90068 area; distance not measured; see comps). Comp beds may differ where exact matches were scarce.",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-12-08"
+   },
+   "new": true
+  },
+  {
+   "neighborhood": "Hollywood Hills",
+   "address": "2284 Holly Dr",
+   "price": 1650000,
+   "zip": "90068",
+   "url": "https://www.homefront.com/homes/ca/los-angeles/property/2284-holly-ff2dcbad-b853-3190-a6ae-7c42d5a8fad9",
+   "size": "beds/baths not stated, sf not stated, 16,786 sf lot, built 1920; multi-unit (5 units in 3 structures on two parcels, one undeveloped)",
+   "lot_sf": 16786,
+   "pool": {
+    "result": "check",
+    "detail": "Pool 'N/K' on Homefront; none mentioned elsewhere. Second parcel is undeveloped land, so room likely exists, but no page states it (opened Dec 8, 2026)."
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Nearest elementary Cheremoya Avenue Elementary, GreatSchools 6/10, 0.71 mi (MLSListings, opened Dec 8, 2026). Assignment not confirmed."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Listing says lot is 'mostly flat' with easy road access and curb parking (MLSListings, Crexi, opened Dec 8, 2026)."
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Developer/builder opportunity: remodel or replace front house with custom home, keep two rear units as rentals; adjoining undeveloped parcel for outdoor space or future building; 4 single-car garages, 2 leased (Homefront, opened Dec 8, 2026)."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA $0 per MLSListings and Homefront (opened Dec 8, 2026)."
+   },
+   "fixer": true,
+   "note": "Added by you Dec 8, 2026 (zip 90068, outside your search areas). NOT SINGLE-FAMILY: multi-unit (5 units in 3 structures on two parcels, one undeveloped). Active Dec 8, 2026 (Homefront, opened Dec 8, 2026 (MLS OC26180853, added Aug 18, 2026); RateMyAgent also shows Active. Conflict: Prevu copy stored Nov 16, 2026 says 'This home is no longer on the market'. Confirm.). Listed Mar 31, 2026 at $1,695,000 (MLS OC25236412 as land and OC26068102 as single-family; Michael Winterhalter, Broker) per Ashkon Group/James Outland pages. Relisted Aug 18, 2026 at $1,650,000 (MLS OC26180853, multi-family) per Homefront. Last sale $1,200,000 Sep 18, 2017 (RateMyAgent). All opened Dec 8, 2026. Two adjacent parcels (16,786 sf per MLS; Homefront says 13,880 + 8,660 sf): three 1920 structures, 5 units per Crexi, needing deferred maintenance, plus a vacant lot. Pitched as teardown/rebuild or remodel with rental income; owner will consider financing. Bed/bath counts and living sf not given anywhere. No open house posted Dec 8–18.",
+   "new": true
+  },
+  {
+   "neighborhood": "Fairfax / Melrose",
+   "address": "2743 Woodstock Rd",
+   "price": 1535000,
+   "zip": "90046",
+   "url": "https://brandolinogroup.com/home-search/listings/3231333125151804723-2743-Woodstock-Road",
+   "size": "2 bd / 2 ba, 1,211 sf, 17,045 sf lot, built 1962",
+   "sf": 1211,
+   "lot_sf": 17045,
+   "pool": {
+    "result": "pass",
+    "detail": "Existing kidney-shaped pool with spa, wood deck and pergola (Brandolino and Entity Realty, opened Dec 8, 2026)."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: no listing page opened shows the assigned school. Nearby Wonderland Avenue Elementary (8510 Wonderland Ave) ranks 15th of 5,862 CA elementaries, 99.7th percentile on SchoolDigger (opened Dec 8, 2026), but its attendance boundary for Woodstock Rd is not confirmed."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing has no explicit slope or stairs language, but places the home 'at the end of a long driveway in Upper Laurel Canyon' with canyon and treetop views, on a shared driveway (Entity Realty, Brandolino, opened Dec 8, 2026). Hillside canyon site; confirm grade and driveway on visit."
+   },
+   "va": {
+    "result": "check",
+    "detail": "No ADU, guest house, fixer or expansion language (Entity Realty, opened Dec 8, 2026). Remodeled kitchen and primary bath. Upside is the 0.39-acre lot (side yard, oversized 2-car garage), not stated by the listing."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA shown as N/A on Entity Realty and '--' on Brandolino IDX (opened Dec 8, 2026). Shared driveway and easement disclosure listed (Entity Realty)."
+   },
+   "note": "Added by you Dec 8, 2026. Only 2 bd / 2 ba: below your 3 bd / 2 ba minimum. Active Dec 8, 2026 (Brandolino Group IDX (CRMLS data as of Dec 2, 2026) and Entity Realty IDX, opened Dec 8, 2026). Listed Nov 16, 2026 at $1,535,000 (MLS 26108706, Compass, agent Barry Gray) per Brandolino IDX (opened Dec 8, 2026); no price changes shown; about 21 days on site (Entity Realty). No open houses posted Dec 8-18 on Brandolino, Entity Realty or Nest Seekers (opened Dec 8, 2026). Redfin page (redfin.com/CA/Los-Angeles/2743-Woodstock-Rd-90046/home/7124037) was blocked and not opened. Single-level 1962 mid-century at the end of a long shared driveway in Upper Laurel Canyon: vaulted beamed ceilings, glass walls, fireplace, remodeled kitchen and primary bath, pool and spa, side yard, oversized 2-car garage. Only 2 bd/1,211 sf. No open house posted Dec 8–18.",
+   "cf": {
+    "city": "Los Angeles",
+    "units": [
+     {
+      "beds": 2,
+      "baths": 2,
+      "rent": 4650,
+      "n": 3,
+      "comps": [
+       {
+        "addr": "8325 Lookout Mountain Ave, Los Angeles 90046",
+        "rent": 5950,
+        "beds": 2,
+        "baths": 2,
+        "sf": 1400,
+        "src": "apartments.com (house, available now, listed ~2 weeks ago; opened Dec 8, 2026)"
+       },
+       {
+        "addr": "8863 Lookout Mountain Ave, Los Angeles 90046",
+        "rent": 5000,
+        "beds": 2,
+        "baths": 1,
+        "sf": 880,
+        "src": "apartments.com (1963 split-level house, available now; opened Dec 8, 2026)"
+       },
+       {
+        "addr": "8861 Lookout Mountain Ave, Los Angeles 90046",
+        "rent": 3000,
+        "beds": 2,
+        "baths": 1,
+        "sf": 938,
+        "src": "apartments.com (cottage; no current availability posted, low outlier; opened Dec 8, 2026)"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Dec 8, 2026 (90046 area; distance not measured; see comps). Comp beds may differ where exact matches were scarce.",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-12-08"
+   },
+   "new": true
+  },
+  {
+   "neighborhood": "Hollywood Hills",
+   "address": "2805 Rinconia Dr",
+   "price": 1497000,
+   "zip": "90068",
+   "url": "https://pacificplayarealty.com/property/2805-rinconia-dr-los-angeles-los-angeles-ca-us-90068/",
+   "size": "3 bd / 2 ba, 2,119 sf, lot 7,728 (unit not stated on the listing), built 1948",
+   "sf": 2119,
+   "pool": {
+    "result": "check",
+    "detail": "Pool: No (Pacific Playa Realty, opened Dec 8, 2026). Listing cites a 'large flat backyard with mature fruit trees' that 'gently terraces down' to a lower garden; room for an ~18x20 pool not confirmed."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked for this exact address. Same-street proxy: Redfin page for 2738 Rinconia Dr (opened Dec 8, 2026) lists Cheremoya Avenue Elementary 6/10, 0.8 mi (would fail if confirmed); Le Conte Middle 3/10; Hollywood Senior High 8/10."
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Hollywood Hills East, two-story ranch with canyon and city-light views; backyard 'gently terraces down' to a lower garden; quiet dead-end street (Pacific Playa Realty, opened Dec 8, 2026). Hillside location; flat yard claimed."
+   },
+   "va": {
+    "result": "check",
+    "detail": "No ADU, guest house or fixer language. Listing notes a 'smaller bonus bedroom' off the living room and a separate home office; kitchen and baths recently remodeled (Pacific Playa Realty, opened Dec 8, 2026)."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA listed on Pacific Playa Realty page (opened Dec 8, 2026); none stated, not confirmed $0."
+   },
+   "note": "Added by you Dec 8, 2026 (zip 90068, outside your search areas). Active Dec 8, 2026 (Pacific Playa Realty IDX page, opened Dec 8, 2026 (shows 'Added 1 day ago', DOM 0, page updated 2026-12-08)). Listed about Dec 7, 2026 at $1,497,000 (MLS 26111317; listing agent Jennifer Gainey; Pacific Playa Realty shown as broker on its own IDX page, opened Dec 8, 2026). No price changes yet. No open houses posted. Prior sale history not checked (chron.com public-record page would not load). Hollywood Hills ranch-style two-story on a quiet dead-end street with canyon and city-light views, large flat backyard with fruit trees, separate home office, remodeled lower-level kitchen; near the Hollywood Bowl. Septic tank sewer; lot size unit not stated (7,728 assumed sq ft). No open house posted Dec 8–18.",
+   "cf": {
+    "city": "Los Angeles",
+    "units": [
+     {
+      "beds": 3,
+      "baths": 2,
+      "rent": 6090,
+      "n": 5,
+      "comps": [
+       {
+        "addr": "3030 Passmore Dr, Los Angeles 90068",
+        "rent": 5950,
+        "beds": 3,
+        "baths": 2.5,
+        "sf": 3738,
+        "src": "homes.com (90068 3-bed houses for rent, opened Dec 8, 2026)"
+       },
+       {
+        "addr": "2635 Hollyridge Dr, Los Angeles 90068",
+        "rent": 5500,
+        "beds": 3,
+        "baths": 3,
+        "sf": 1594,
+        "src": "homes.com (opened Dec 8, 2026)"
+       },
+       {
+        "addr": "6871 Pacific View Dr, Los Angeles 90068",
+        "rent": 5300,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1535,
+        "src": "homes.com (opened Dec 8, 2026)"
+       },
+       {
+        "addr": "1950 N Beachwood Dr, Los Angeles 90068",
+        "rent": 4750,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1564,
+        "src": "homes.com (opened Dec 8, 2026)"
+       },
+       {
+        "addr": "2641 Rinconia Dr, Los Angeles 90068",
+        "rent": 8950,
+        "beds": 3,
+        "baths": 3,
+        "sf": 1984,
+        "src": "weichert.com (Rental Pending, listed Jan 27, 2026; opened Dec 8, 2026)"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Average of actual rental listings found Dec 8, 2026 (90068 area; distance not measured; see comps). Comp beds may differ where exact matches were scarce.",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-12-08"
+   },
+   "new": true
+  },
+  {
+   "neighborhood": "Other",
+   "address": "816 S Dunsmuir Ave",
+   "price": 2580000,
+   "zip": "90036",
+   "url": "https://www.zillow.com/homedetails/816-S-Dunsmuir-Ave-Los-Angeles-CA-90036/20610487_zpid/",
+   "size": "3 bd / 3 ba, 2,555 sf, 8,324 sf lot, built 1925; single-family (detached, 2 stories)",
+   "sf": 2555,
+   "lot_sf": 8324,
+   "pool": {
+    "result": "pass",
+    "detail": "Existing pool and spa in the backyard (Nest Seekers, Pacific Playa Realty, opened Dec 8, 2026)."
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Zillow (opened Dec 8, 2026) school section: Wilshire Crest Elementary (K-5), GreatSchools 4/10, 0.3 mi. Zillow labels it 'nearby' and says to confirm assignment with LAUSD."
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "No hillside, slope or stair language in the listing (Nest Seekers, Pacific Playa Realty, opened Dec 8, 2026). Flat Miracle Mile street grid."
+   },
+   "va": {
+    "result": "check",
+    "detail": "No ADU, guest house or fixer language. The main-floor den is pitched as a possible guest retreat, and the flyer once called it a 'flexible 4-bedroom layout'. 8,324 sf lot (60x139) already has a pool and spa."
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA listed on Pacific Playa Realty or Nest Seekers (opened Dec 8, 2026). The listing does not state 'none' outright."
+   },
+   "note": "Added by you Dec 8, 2026 (zip 90036, outside your search areas). Active Dec 8, 2026 (Zillow (For sale, 92 days on market) and Pacific Playa Realty IDX (Active), opened Dec 8, 2026). Sold Apr 15, 1996 for $290,000 (public record). Listed Sep 7, 2026 at $2,688,000 (MLS 26955291, Sotheby's International Realty). Cut 4% to $2,580,000 Nov 13, 2026 (Zillow, opened Dec 8, 2026). 1925 two-story Spanish in Miracle Mile. Living room has soaring ceilings, a fireplace and a Romeo-and-Juliet balcony. Formal dining, eat-in kitchen, a main-floor bedroom plus den, and two bedrooms upstairs. Pool and spa; close to LACMA and The Grove. Listed as 3 bd + den; the earlier flyer marketed it as 4 bd. No open house posted Dec 8–18.",
+   "cf": {
+    "city": "Los Angeles",
+    "units": [
+     {
+      "beds": 3,
+      "baths": 3,
+      "rent": 10400,
+      "n": 1,
+      "comps": [
+       {
+        "addr": "379 N Ridgewood Pl, Los Angeles 90004",
+        "rent": 10400,
+        "beds": 3,
+        "baths": 3,
+        "sf": 2466,
+        "src": "apartments.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 520 N Citrus Ave (same zip 90036). Average of actual rental listings found Nov 27, 2026 (3 bd / 2 ba, ~1,500 sf, Hancock Park / Larchmont; same neighborhood or zip, distance not measured)",
+    "as_of": "2026-12-08",
+    "rent_as_of": "2026-11-27"
+   },
+   "new": true
   }
  ],
  "voters": [
