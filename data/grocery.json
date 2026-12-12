@@ -89,11 +89,29 @@
   "result": "fail",
   "walk_mi": 1.16
  },
+ "1415-manhattan": {
+  "detail": "Food 4 Less, about 0.4 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Food 4 Less",
+  "result": "pass",
+  "walk_mi": 0.36
+ },
  "1417-ardmore": {
   "detail": "Nearest full grocery is Ralphs, about 1.0 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Ralphs",
   "result": "fail",
   "walk_mi": 1.05
+ },
+ "1427-laveta": {
+  "detail": "Vons, about 0.5 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.49
+ },
+ "1511-columbia": {
+  "detail": "Nearest full grocery is Maple Market, about 1.2 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Maple Market",
+  "result": "fail",
+  "walk_mi": 1.22
  },
  "1523-colina": {
   "detail": "Nearest full grocery is Ralphs, about 2.0 mi walk (OpenStreetMap, Nov 29, 2026)",
@@ -113,6 +131,12 @@
   "result": "pass",
   "walk_mi": 0.6
  },
+ "1643-san": {
+  "detail": "Nearest full grocery is Glen Market, about 1.4 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Glen Market",
+  "result": "fail",
+  "walk_mi": 1.43
+ },
  "1715-la": {
   "detail": "Vons, about 0.6 mi walk (OpenStreetMap, Dec 7, 2026)",
   "name": "Vons",
@@ -130,6 +154,12 @@
   "name": "Stater Bros.",
   "result": "pass",
   "walk_mi": 0.72
+ },
+ "1815-10th": {
+  "detail": "Vons, about 0.6 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Vons",
+  "result": "pass",
+  "walk_mi": 0.59
  },
  "1837-ayers": {
   "detail": "Nearest full grocery is Raffi's Market, about 1.5 mi walk (OpenStreetMap, Nov 29, 2026)",
@@ -149,6 +179,12 @@
   "result": "pass",
   "walk_mi": 0.73
  },
+ "2001-holly": {
+  "detail": "Trader Joe's, about 0.7 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.75
+ },
  "2018-kenneth": {
   "detail": "Smart & Final Extra!, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Smart & Final Extra!",
@@ -160,6 +196,12 @@
   "name": "Whole Foods Market",
   "result": "pass",
   "walk_mi": 0.25
+ },
+ "2284-holly": {
+  "detail": "Beachwood Market, about 0.9 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Beachwood Market",
+  "result": "pass",
+  "walk_mi": 0.91
  },
  "238-bicknell": {
   "detail": "Trader Joe's, about 0.8 mi walk (OpenStreetMap, Dec 3, 2026)",
@@ -185,11 +227,23 @@
   "result": "fail",
   "walk_mi": 1.4
  },
+ "2743-woodstock": {
+  "detail": "Nearest full grocery is Ralphs, about 1.7 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 1.69
+ },
  "2770-mira": {
   "detail": "Nearest full grocery is Vons, about 1.6 mi walk (OpenStreetMap, Nov 30, 2026)",
   "name": "Vons",
   "result": "fail",
   "walk_mi": 1.61
+ },
+ "2805-rinconia": {
+  "detail": "Beachwood Market, about 0.4 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Beachwood Market",
+  "result": "pass",
+  "walk_mi": 0.44
  },
  "2961-angus": {
   "detail": "Trader Joe's, about 0.1 mi walk (OpenStreetMap, Nov 29, 2026)",
@@ -208,6 +262,12 @@
   "name": "Ralphs",
   "result": "fail",
   "walk_mi": 1.26
+ },
+ "3122-dona": {
+  "detail": "Ralphs, about 1.1 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 1.14
  },
  "3240-los": {
   "detail": "Vons, about 0.2 mi walk (OpenStreetMap, Nov 30, 2026)",
@@ -538,6 +598,12 @@
   "name": "Ani Grocery",
   "result": "pass",
   "walk_mi": 0.96
+ },
+ "816-dunsmuir": {
+  "detail": "Smart & Final, about 0.2 mi walk (OpenStreetMap, Dec 12, 2026)",
+  "name": "Smart & Final",
+  "result": "pass",
+  "walk_mi": 0.23
  },
  "870-euclid": {
   "detail": "Trader Joe's, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
