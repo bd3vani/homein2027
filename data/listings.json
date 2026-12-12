@@ -1144,7 +1144,7 @@
   {
    "neighborhood": "Glendale",
    "address": "1523 Colina Dr",
-   "price": 2250000,
+   "price": 2089000,
    "url": "",
    "size": "4 bd / 3 ba, 2,499 sf, 0.29 ac (~12,550 sf) lot, built 1969",
    "pool": {
@@ -1221,7 +1221,7 @@
     "rent_as_of": "2026-11-27"
    },
    "zip": "91208",
-   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read).",
+   "note": "Status not reconfirmed Nov 28, 2026 (not on homes.com area pages read). Price $2,089,000 on homes.com Glendale pool page card, Dec 11 evening scan (was $2,250,000).",
    "out": "Dropped by buyer Nov 29, 2026: nearest full grocery about 2.0 mi walk (limit 1.2)"
   },
   {
@@ -2832,8 +2832,14 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "note": "Active Dec 3, 2026 (Zillow listing page and Zillow Silver Lake open houses (Sun Dec 6, 2–4 PM)). Active Dec 7, 2026 (Zillow listing page, updated Dec 3). No open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status.",
-   "zip": "90026"
+   "note": "Active Dec 3, 2026 (Zillow listing page and Zillow Silver Lake open houses (Sun Dec 6, 2–4 PM)). Active Dec 7, 2026 (Zillow listing page, updated Dec 3). No open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Open house Sun Dec 13, 11 AM–1 PM from homes.com Silver Lake pool page card (card shows weekday only; date taken as the coming Sun), Dec 11 evening scan.",
+   "zip": "90026",
+   "open_houses": [
+    {
+     "sort": 11311,
+     "label": "Sun Dec 13, 11 AM–1 PM"
+    }
+   ]
   },
   {
    "neighborhood": "Los Feliz",
@@ -5189,7 +5195,13 @@
     "result": "check",
     "detail": "2,600 sf on 6,866 sf lot, remodeled ('Turnkey'); no ADU or guest house stated"
    },
-   "note": "Listed Nov 23, 2026 (MLS 26109569, Compass). Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com North Hollywood open houses; card shows Sat 1–4 PM, taken as Dec 5). Active Dec 7, 2026 (homes.com and Zillow search pages). No open house posted Dec 7–13. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status."
+   "note": "Listed Nov 23, 2026 (MLS 26109569, Compass). Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com North Hollywood open houses; card shows Sat 1–4 PM, taken as Dec 5). Active Dec 7, 2026 (homes.com and Zillow search pages). No open house posted Dec 7–13. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Open house Sun Dec 13, 1–4 PM from homes.com North Hollywood pool page card (card shows weekday only; date taken as the coming Sun), Dec 11 evening scan.",
+   "open_houses": [
+    {
+     "sort": 11313,
+     "label": "Sun Dec 13, 1–4 PM"
+    }
+   ]
   },
   {
    "school": {
@@ -5276,7 +5288,13 @@
     "result": "check",
     "detail": "2,258 sf on a 5,357 sf hillside lot; no ADU or fixer angle stated"
    },
-   "note": "Listed Nov 25, 2026 (MLS AR26249713, Keller Williams). Sold Apr 27, 2026 for $1,600,000. Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com Studio City pool page and North Hollywood open houses). Active Dec 7, 2026 (homes.com and Zillow Studio City pool pages). No open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status."
+   "note": "Listed Nov 25, 2026 (MLS AR26249713, Keller Williams). Sold Apr 27, 2026 for $1,600,000. Source: homes.com listing page, Nov 28, 2026. Active Dec 3, 2026 (homes.com Studio City pool page and North Hollywood open houses). Active Dec 7, 2026 (homes.com and Zillow Studio City pool pages). No open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Open house Sun Dec 13, 1–4 PM from homes.com North Hollywood pool page card (card shows weekday only; date taken as the coming Sun), Dec 11 evening scan.",
+   "open_houses": [
+    {
+     "sort": 11313,
+     "label": "Sun Dec 13, 1–4 PM"
+    }
+   ]
   },
   {
    "school": {
@@ -5823,8 +5841,14 @@
     "result": "fail",
     "detail": "Glenoaks Elementary, GreatSchools 6/10 (opened Nov 30, 2026); below your 8+ bar"
    },
-   "note": "Movoto: Active, cut from $1.85M on Nov 13, 2026. $0 HOA. Seller offers rate buy-down. Active Dec 3, 2026 (Zillow 91206 houses page, open Sat 1–4 PM (12/5)). Active Dec 7, 2026 (Zillow 91206, homes.com). No new open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status.",
-   "new": true
+   "note": "Movoto: Active, cut from $1.85M on Nov 13, 2026. $0 HOA. Seller offers rate buy-down. Active Dec 3, 2026 (Zillow 91206 houses page, open Sat 1–4 PM (12/5)). Active Dec 7, 2026 (Zillow 91206, homes.com). No new open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Open house Sat Dec 12, 1–4 PM from homes.com Glendale pool page card (card shows weekday only; date taken as the coming Sat), Dec 11 evening scan.",
+   "new": true,
+   "open_houses": [
+    {
+     "sort": 11213,
+     "label": "Sat Dec 12, 1–4 PM"
+    }
+   ]
   },
   {
    "neighborhood": "La Cañada Flintridge",
@@ -6160,8 +6184,14 @@
     "result": "check",
     "detail": "Not checked yet: no ADU, guest house or ADU potential stated (Zillow cached Oct 26; soldbyarbi.com IDX) (opened Dec 7, 2026)."
    },
-   "note": "Active Dec 7, 2026 (Trulia MLS status, 73 days; homes.com Chevy Chase for-sale page, '$224K price drop'). MLS 26991377 (CLAW), Compass (Andrea and Kayla Shink). Listed Sep 25, 2026 at $2,119,000; cut to $1,995,000 Oct 2 and $1,895,000 Oct 21 (Zillow). HOA none (Zillow). No open house posted Dec 7–17. Pool conflict: ask the agent. Rent comps not filled: no 4 bd rentals found in 91206 before the search limit. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status.",
-   "new": true
+   "note": "Active Dec 7, 2026 (Trulia MLS status, 73 days; homes.com Chevy Chase for-sale page, '$224K price drop'). MLS 26991377 (CLAW), Compass (Andrea and Kayla Shink). Listed Sep 25, 2026 at $2,119,000; cut to $1,995,000 Oct 2 and $1,895,000 Oct 21 (Zillow). HOA none (Zillow). No open house posted Dec 7–17. Pool conflict: ask the agent. Rent comps not filled: no 4 bd rentals found in 91206 before the search limit. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Open house Sat Dec 12, 1–3 PM from homes.com Glendale pool page card (card shows weekday only; date taken as the coming Sat), Dec 11 evening scan.",
+   "new": true,
+   "open_houses": [
+    {
+     "sort": 11213,
+     "label": "Sat Dec 12, 1–3 PM"
+    }
+   ]
   },
   {
    "neighborhood": "La Crescenta",
@@ -7338,6 +7368,34 @@
     "as_of": "2026-12-08",
     "rent_as_of": "2026-11-27"
    },
+   "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "3122 Dona Susana Dr",
+   "price": 2749000,
+   "zip": "91604",
+   "url": "https://www.rubyhome.com/idx/3122-dona-susana-dr-los-angeles-ca-91604/1806114975_spid/",
+   "size": "5 bd / 4 ba, 3,772 sf, 9,383 sf lot, built 1963, single-family, HOA N/A",
+   "sf": 3772,
+   "lot_sf": 9383,
+   "pool": {
+    "result": "pass",
+    "detail": "Heated in-ground private pool and spa (RubyHome, MLS 26107982, opened Dec 11, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Canyon and valley views listed; slope not stated"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA N/A (RubyHome)"
+   },
+   "note": "Active, 28 days on market (RubyHome page dated Dec 2, 2026; MLS 26107982). Also on homes.com North Hollywood pool page at $2,749,000; an older homes.com Studio City copy showed $2,995,000. No open house listed; private tours only.",
    "new": true
   }
  ],
