@@ -53,6 +53,12 @@
   "q": "11944 BRIARVALE LN, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
+ "1205-eagle": {
+  "lat": 34.142202,
+  "lng": -118.190005,
+  "q": "1205 EAGLE VISTA DR, LOS ANGELES, CA, 90041",
+  "src": "US Census geocoder"
+ },
  "1221-lima": {
   "lat": 34.172987,
   "lng": -118.345998,
@@ -209,6 +215,12 @@
   "q": "238 BICKNELL AVE, SANTA MONICA, CA, 90405",
   "src": "US Census geocoder"
  },
+ "2501-hermosita": {
+  "lat": 34.183048,
+  "lng": -118.233158,
+  "q": "2501 HERMOSITA DR, GLENDALE, CA, 91208",
+  "src": "US Census geocoder"
+ },
  "2566-chevy": {
   "lat": 34.161927,
   "lng": -118.210658,
@@ -321,6 +333,12 @@
   "lat": 34.179666,
   "lng": -118.197262,
   "q": "3614 E CHEVY CHASE DR, GLENDALE, CA, 91206",
+  "src": "US Census geocoder"
+ },
+ "3651-goodland": {
+  "lat": 34.136502,
+  "lng": -118.406325,
+  "q": "3651 GOODLAND DR, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
  "3671-tilden": {
