@@ -7349,6 +7349,171 @@
    },
    "note": "Active, 28 days on market (RubyHome page dated Dec 2, 2026; MLS 26107982). Also on homes.com North Hollywood pool page at $2,749,000; an older homes.com Studio City copy showed $2,995,000. No open house listed; private tours only. Still listed at $2,749,000 on the homes.com Studio City pool page opened Dec 15, 2026; the page carries no date, so confirm status.",
    "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "2501 Hermosita Dr",
+   "price": 2299000,
+   "zip": "91208",
+   "url": "https://www.rubyhome.com/idx/2501-hermosita-dr-glendale-ca-91208/426699119_spid/",
+   "size": "4 bd / 2.5 ba, 2,797 sf, 16,751 sf lot, built 1920, single-family, two stories, HOA N/A",
+   "sf": 2797,
+   "lot_sf": 16751,
+   "pool": {
+    "result": "check",
+    "detail": "No pool stated; 16,751 sf lot, room for 18x20 not confirmed (RubyHome, opened Dec 15, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Listing names Verdugo Woodlands Elementary (GreatSchools 9/10 on file from 1523 Colina Dr); assignment and distance not confirmed for this address"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing cites 'the surrounding hillside'; slope of this lot not stated"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA N/A (RubyHome)"
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 4,
+      "baths": 3.0,
+      "rent": 6892,
+      "n": 6,
+      "comps": [
+       {
+        "addr": "1269 Alameda Ave, Glendale 91201",
+        "rent": 6500,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2497,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "1801 Cielito Dr, Glendale 91207",
+        "rent": 7000,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2700,
+        "src": "hotpads.com"
+       },
+       {
+        "addr": "3170 Buckingham Rd, Glendale 91206",
+        "rent": 9950,
+        "beds": 4,
+        "baths": 2.5,
+        "sf": 2504,
+        "src": "hotpads.com"
+       },
+       {
+        "addr": "3160 Kirkham Dr, Glendale 91206",
+        "rent": 8000,
+        "beds": 4,
+        "baths": 2,
+        "sf": 2185,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "4420 Lowell Ave, Glendale 91214",
+        "rent": 5200,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2145,
+        "src": "rentspree.com"
+       },
+       {
+        "addr": "3053 Honolulu Ave, Glendale 91214",
+        "rent": 4700,
+        "beds": 4,
+        "baths": 3,
+        "sf": 2120,
+        "src": "apartments.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 1523 Colina Dr (same zip 91208; 4 bd / 3 ba against 4 bd / 2.5 ba here). Actual rental listings found Nov 27, 2026.",
+    "as_of": "2026-12-15",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "Active, 57 days on market (RubyHome, MLS 26103343, data Dec 15, 2026; The Agency, Lisa Grayson). Cut from $2,399,000 to $2,299,000 on Nov 11, 2026. 1920s Spanish, recently updated.",
+   "new": true,
+   "open_houses": [
+    {
+     "sort": 12013,
+     "label": "Sun Dec 20, 1–3 PM"
+    }
+   ]
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "3651 Goodland Dr",
+   "price": 2495000,
+   "zip": "91604",
+   "url": "https://www.zillow.com/homedetails/3651-Goodland-Dr-Studio-City-CA-91604/20032403_zpid/",
+   "size": "3 bd / 4 ba, 2,717 sf, 16,110 sf lot, built 1952, single-family, one story",
+   "sf": 2717,
+   "lot_sf": 16110,
+   "pool": {
+    "result": "check",
+    "detail": "Sources conflict: the 2025 listing text says pool permits were obtained, while its pool field says in-ground (MLS 25491815 broker pages, opened Dec 15, 2026). Ask the agent."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Century 21 lists Dixie Canyon Community Charter as assigned, 1.3 mi; GreatSchools rating not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Cul-de-sac with hillside views and a retaining wall; slope not stated"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA not stated on the pages opened"
+   },
+   "note": "Active at $2,495,000, 10 days on Zillow (Zillow 91604 page, MLS data Dec 15, 2026). House details come from its 2025 listing at $2,800,000 (MLS 25491815, The Agency); the current listing page was not opened. Skipped Dec 11 at $2.8M; now under your price cap. Rent comps not filled: no 3 bd comps on file for 91604.",
+   "new": true
+  },
+  {
+   "neighborhood": "Eagle Rock",
+   "address": "1205 Eagle Vista Dr",
+   "price": 2629000,
+   "zip": "90041",
+   "url": "https://www.neighborhoods.com/ca/los-angeles/1205-eagle-vista-dr/property/21960248",
+   "size": "5 bd / 4 ba, 3,035 sf, 20,265 sf lot, built 1954, single-family",
+   "sf": 3035,
+   "lot_sf": 20265,
+   "pool": {
+    "result": "check",
+    "detail": "Fields conflict: pool features say 'In Ground, Heated' but private pool says No (neighborhoods.com, MLS 26860637, opened Dec 15, 2026). It is on the homes.com Eagle Rock pool page."
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing calls it a 'hillside retreat perched above the street' on a hillside parcel"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: guest suite and studio listed, no ADU stated"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA not stated on the pages opened"
+   },
+   "note": "Shown for sale at $2,629,000 on homes.com and neighborhoods.com, opened Dec 15, 2026; neither page is dated, so confirm status. MLS 26860637, Nourmand & Associates (Linda Chamberlain). homes.com card shows a $330K price drop; the listing text says $390,000. Mid-century. Rent comps not filled: none on file for 90041.",
+   "new": true
   }
  ],
  "voters": [
