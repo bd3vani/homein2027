@@ -11,6 +11,12 @@
   "result": "pass",
   "walk_mi": 0.42
  },
+ "10542-moorpark": {
+  "detail": "Trader Joe's, about 0.6 mi walk (OpenStreetMap, Dec 16, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.64
+ },
  "1070-medford": {
   "detail": "Trader Joe's, about 1.1 mi walk (OpenStreetMap, Nov 30, 2026)",
   "name": "Trader Joe's",
@@ -191,6 +197,12 @@
   "result": "pass",
   "walk_mi": 0.75
  },
+ "2013-kenneth": {
+  "detail": "Ralphs, about 1.1 mi walk (OpenStreetMap, Dec 16, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 1.08
+ },
  "2018-kenneth": {
   "detail": "Smart & Final Extra!, about 0.5 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Smart & Final Extra!",
@@ -299,6 +311,12 @@
   "result": "pass",
   "walk_mi": 0.21
  },
+ "3400-brace": {
+  "detail": "Nearest full grocery is Ralphs, about 2.1 mi walk (OpenStreetMap, Dec 16, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 2.12
+ },
  "345-martel": {
   "detail": "Erewhon Market, about 0.4 mi walk (OpenStreetMap, Nov 30, 2026)",
   "name": "Erewhon Market",
@@ -334,6 +352,12 @@
   "name": "Trader Joe's",
   "result": "fail",
   "walk_mi": 1.87
+ },
+ "3644-goodland": {
+  "detail": "Ralphs, about 0.8 mi walk (OpenStreetMap, Dec 16, 2026)",
+  "name": "Ralphs",
+  "result": "pass",
+  "walk_mi": 0.8
  },
  "3651-goodland": {
   "detail": "Ralphs, about 0.8 mi walk (OpenStreetMap, Dec 15, 2026)",
@@ -520,6 +544,12 @@
   "name": "Sprouts Farmers Market",
   "result": "pass",
   "walk_mi": 0.67
+ },
+ "5315-mount": {
+  "detail": "Trader Joe's, about 0.5 mi walk (OpenStreetMap, Dec 16, 2026)",
+  "name": "Trader Joe's",
+  "result": "pass",
+  "walk_mi": 0.49
  },
  "5368-ocean": {
   "detail": "Nearest full grocery is Ralphs, about 1.1 mi walk (OpenStreetMap, Nov 29, 2026)",

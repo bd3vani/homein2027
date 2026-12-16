@@ -11,6 +11,12 @@
   "q": "1038 LA PRESA DR, PASADENA, CA, 91107",
   "src": "US Census geocoder"
  },
+ "10542-moorpark": {
+  "lat": 34.150322,
+  "lng": -118.36062,
+  "q": "10542 MOORPARK ST, NORTH HOLLYWOOD, CA, 91602",
+  "src": "US Census geocoder"
+ },
  "1070-medford": {
   "lat": 34.164838,
   "lng": -118.071599,
@@ -191,6 +197,12 @@
   "q": "2001 HOLLY HILL TER, LOS ANGELES, CA, 90068",
   "src": "US Census geocoder"
  },
+ "2013-kenneth": {
+  "lat": 34.201441,
+  "lng": -118.320062,
+  "q": "2013 N KENNETH RD, BURBANK, CA, 91504",
+  "src": "US Census geocoder"
+ },
  "2018-kenneth": {
   "lat": 34.180495,
   "lng": -118.291384,
@@ -299,6 +311,12 @@
   "q": "3305 COMMUNITY AVE, LA CRESCENTA, CA, 91214",
   "src": "US Census geocoder"
  },
+ "3400-brace": {
+  "lat": 34.213185,
+  "lng": -118.323898,
+  "q": "3400 BRACE CANYON RD, BURBANK, CA, 91504",
+  "src": "US Census geocoder"
+ },
  "345-martel": {
   "lat": 34.077091,
   "lng": -118.351161,
@@ -333,6 +351,12 @@
   "lat": 34.179666,
   "lng": -118.197262,
   "q": "3614 E CHEVY CHASE DR, GLENDALE, CA, 91206",
+  "src": "US Census geocoder"
+ },
+ "3644-goodland": {
+  "lat": 34.137031,
+  "lng": -118.405904,
+  "q": "3644 GOODLAND AVE, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
  "3651-goodland": {
@@ -525,6 +549,12 @@
   "lat": 34.08064,
   "lng": -118.339586,
   "q": "520 N CITRUS AVE, LOS ANGELES, CA, 90036",
+  "src": "US Census geocoder"
+ },
+ "5315-mount": {
+  "lat": 34.143897,
+  "lng": -118.203982,
+  "q": "5315 MOUNT ROYAL DR, LOS ANGELES, CA, 90041",
   "src": "US Census geocoder"
  },
  "5368-ocean": {
