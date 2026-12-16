@@ -2832,7 +2832,7 @@
     "as_of": "2026-11-27",
     "rent_as_of": "2026-11-27"
    },
-   "note": "Active Dec 3, 2026 (Zillow listing page and Zillow Silver Lake open houses (Sun Dec 6, 2–4 PM)). Active Dec 7, 2026 (Zillow listing page, updated Dec 3). No open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Open house Sun Dec 13, 11 AM–1 PM from homes.com Silver Lake pool page card (card shows weekday only; date taken as the coming Sun), Dec 11 evening scan. Active Dec 15, 2026 (Zillow listing page, updated Dec 14). No open house posted there; an undated homes.com card shows Sun 2–4 PM, not used.",
+   "note": "Active Dec 3, 2026 (Zillow listing page and Zillow Silver Lake open houses (Sun Dec 6, 2–4 PM)). Active Dec 7, 2026 (Zillow listing page, updated Dec 3). No open house posted. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Open house Sun Dec 13, 11 AM–1 PM from homes.com Silver Lake pool page card (card shows weekday only; date taken as the coming Sun), Dec 11 evening scan. Active Dec 15, 2026 (Zillow listing page, updated Dec 14). No open house posted there; an undated homes.com card shows Sun 2–4 PM, not used. Evening scan: the homes.com 90026 open-house page also shows Sun 2–4 PM, still undated. Confirm before going.",
    "zip": "90026"
   },
   {
@@ -6407,7 +6407,7 @@
     "as_of": "2026-12-07",
     "rent_as_of": "2026-11-27"
    },
-   "note": "NOT SINGLE-FAMILY: MLS lists it as a duplex / multi-family (3 bd / 2 ba front house + permitted 1 bd / 1 ba ADU). Active per Vanguard Properties IDX, updated Dec 7, 2026. MLS WS26237093, Pinnacle Real Estate Group (Jing Fan). Listed Nov 4, 2026 at $1,688,000, no change. Sold Feb 2021 for $1,000,000. No open house posted Dec 7–17. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Price cut Dec 15, 2026: $1,688,000 → $1,575,000 (Zillow listing page). Active. No open house posted.",
+   "note": "NOT SINGLE-FAMILY: MLS lists it as a duplex / multi-family (3 bd / 2 ba front house + permitted 1 bd / 1 ba ADU). Active per Vanguard Properties IDX, updated Dec 7, 2026. MLS WS26237093, Pinnacle Real Estate Group (Jing Fan). Listed Nov 4, 2026 at $1,688,000, no change. Sold Feb 2021 for $1,000,000. No open house posted Dec 7–17. Status not reconfirmed Dec 11, 2026 (listing pages blocked or stale); check status. Price cut Dec 15, 2026: $1,688,000 → $1,575,000 (Zillow listing page). Active. No open house posted. Evening scan: an undated homes.com card at $1,575,000 shows an open house Sat 2–4 PM. Confirm before going.",
    "new": true
   },
   {
@@ -6471,7 +6471,7 @@
     "result": "check",
     "detail": "Not checked yet: HOA not mentioned on the current page; a Feb–Mar 2025 copy of an earlier listing says 'Gated Community' (kaserealestate.com, MLS 25499689) (opened Dec 7, 2026)."
    },
-   "note": "Active at $2,249,000 (Pacific Playa Realty mirror, updated Dec 2, 2026; also on the Zillow Studio City with-pool page Dec 7, 19 days). MLS 26108578 (Andrew Dinsky). Earlier listings: Feb 2025 at $2,599,000; early 2026 at $2,349,000. No open house posted Dec 7–17. Rent comps not filled (91604 comps on file are 4 bd). Active Dec 11, 2026 (RubyHome, updated Dec 8). Open house from RubyHome, Dec 11 scan. Active Dec 15, 2026 (Zillow 91604 page, MLS data Dec 15).",
+   "note": "Active at $2,249,000 (Pacific Playa Realty mirror, updated Dec 2, 2026; also on the Zillow Studio City with-pool page Dec 7, 19 days). MLS 26108578 (Andrew Dinsky). Earlier listings: Feb 2025 at $2,599,000; early 2026 at $2,349,000. No open house posted Dec 7–17. Rent comps not filled (91604 comps on file are 4 bd). Active Dec 11, 2026 (RubyHome, updated Dec 8). Open house from RubyHome, Dec 11 scan. Active Dec 15, 2026 (Zillow 91604 page, MLS data Dec 15). Evening scan: undated homes.com cards show an open house Sun 12–3 PM. Confirm before going.",
    "new": true
   },
   {
@@ -7513,6 +7513,235 @@
     "detail": "HOA not stated on the pages opened"
    },
    "note": "Shown for sale at $2,629,000 on homes.com and neighborhoods.com, opened Dec 15, 2026; neither page is dated, so confirm status. MLS 26860637, Nourmand & Associates (Linda Chamberlain). homes.com card shows a $330K price drop; the listing text says $390,000. Mid-century. Rent comps not filled: none on file for 90041.",
+   "new": true
+  },
+  {
+   "neighborhood": "Burbank",
+   "address": "2013 N Kenneth Rd",
+   "price": 1425000,
+   "zip": "91504",
+   "url": "https://www.redfin.com/CA/Burbank/2013-N-Kenneth-Rd-91504/home/5365738",
+   "size": "3 bd / 2 ba, 1,804 sf, 6,007 sf lot, built 1951, single-family",
+   "sf": 1804,
+   "lot_sf": 6007,
+   "pool": {
+    "result": "check",
+    "detail": "Listing says only 'a charming splash pool'; size and in-ground not stated (Redfin, opened Dec 15, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Thomas Jefferson Elementary, assigned, GreatSchools 8/10, 0.2 mi (Redfin, opened Dec 15, 2026); meets your 8+ bar"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing cites a 'Burbank Hills location'; slope of this lot not stated (Redfin, opened Dec 15, 2026)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "$0 HOA (Redfin, opened Dec 15, 2026)"
+   },
+   "cf": {
+    "units": [
+     {
+      "beds": 3,
+      "baths": 2.0,
+      "rent": 4933,
+      "n": 6,
+      "comps": [
+       {
+        "addr": "849 Lima St, Burbank 91505",
+        "rent": 4500,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1500,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "1440 N Pass Ave, Burbank 91505",
+        "rent": 4650,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1500,
+        "src": "forrent.com"
+       },
+       {
+        "addr": "1527 N Screenland Dr, Burbank 91505",
+        "rent": 6000,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1477,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "2431 N Lamer St, Burbank 91504",
+        "rent": 4800,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1700,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "808 N Valley St, Burbank 91505",
+        "rent": 4900,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1589,
+        "src": "homes.com"
+       },
+       {
+        "addr": "522 E Angeleno Ave, Burbank 91501",
+        "rent": 4750,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1500,
+        "src": "rentler.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 713 Brown Dr (same zip 91504, 3 bd / 2 ba). Actual rental listings found Nov 27, 2026.",
+    "as_of": "2026-12-15",
+    "rent_as_of": "2026-11-27"
+   },
+   "note": "Active. Listed Dec 3, 2026 at $1,425,000, no change; updated Dec 15, 2026 (Redfin). MLS BB26251321, Keller Williams Realty World Media Center (Grace Miranda). Remodeled kitchen. Sold Apr 2018 for $920,000. Open house on Redfin and the Zillow Burbank open-house page.",
+   "new": true,
+   "open_houses": [
+    {
+     "sort": 12014,
+     "label": "Sun Dec 20, 2–4 PM"
+    }
+   ]
+  },
+  {
+   "neighborhood": "Burbank",
+   "address": "3400 Brace Canyon Rd",
+   "price": 1879978,
+   "zip": "91504",
+   "url": "https://www.viprealtyca.com/listing/bb26251123-3400-brace-canyon-road-burbank-ca-91504/",
+   "size": "4 bd / 2 ba, 2,146 sf, 11,300 sf lot, built 1971, single-family",
+   "sf": 2146,
+   "lot_sf": 11300,
+   "pool": {
+    "result": "pass",
+    "detail": "Pool: 'Below Ground, Private' (VIP Realty IDX, MLS BB26251123, opened Dec 15, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: no school shown on the page opened"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Cul-de-sac with mountain and city-light views; slope not stated (VIP Realty IDX, opened Dec 15, 2026)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA not shown on the page opened"
+   },
+   "note": "Active, 12 days on market, updated Dec 15, 2026 (VIP Realty IDX). Listed Dec 2, 2026; $1,879,978. MLS BB26251123, Brad Korb Real Estate Group. No open house posted. Rent comps not filled: none on file for 4 bd in 91504.",
+   "new": true
+  },
+  {
+   "neighborhood": "North Hollywood / Toluca Lake",
+   "address": "10542 Moorpark St",
+   "price": 1425000,
+   "zip": "91602",
+   "url": "https://www.redfin.com/CA/Toluca-Lake/10542-Moorpark-St-91602/home/5308606",
+   "size": "3 bd / 2 ba, 1,484 sf, 6,171 sf lot, built 1936, single-family",
+   "sf": 1484,
+   "lot_sf": 6171,
+   "pool": {
+    "result": "pass",
+    "detail": "Pool 'In Ground, Private', heated, plus spa (Compass, MLS 26111428); pool permit Oct 22, 2024 (Redfin) (opened Dec 15, 2026)"
+   },
+   "school": {
+    "result": "fail",
+    "detail": "Rio Vista Elementary, GreatSchools 7/10, 0.4 mi (Redfin and Compass, opened Dec 15, 2026); below your 8+ bar"
+   },
+   "terrain": {
+    "result": "pass",
+    "detail": "Corner lot; no hillside language (Compass, opened Dec 15, 2026)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Guest House: None; room for an ADU not stated (Compass, opened Dec 15, 2026)"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA: No (Compass, opened Dec 15, 2026)"
+   },
+   "note": "Active. Listed Dec 7, 2026 at $1,425,000; updated Dec 15, 2026 (Redfin, Compass). MLS 26111428, Compass (Craig Strong). An earlier listing at $1,510,000 was withdrawn Dec 17, 2025. Public record shows 2 bedrooms, the listing 3. Turnkey, new pool and spa. Sold Dec 2020 for $1,050,000. No open house posted. Rent comps not filled: none on file for 3 bd in 91602.",
+   "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "3644 Goodland Ave",
+   "price": 2295000,
+   "zip": "91604",
+   "url": "https://www.zillow.com/homedetails/3644-Goodland-Ave-Studio-City-CA-91604/20032256_zpid/",
+   "size": "3 bd / 3 ba, 2,433 sf, 16,553 sf lot, built 1952, single-family, HOA none",
+   "sf": 2433,
+   "lot_sf": 16553,
+   "pool": {
+    "result": "check",
+    "detail": "No pool: 'Pool features: None'. 16,553 sf lot, room for 18x20 not confirmed (Zillow, opened Dec 15, 2026)"
+   },
+   "school": {
+    "result": "pass",
+    "detail": "Dixie Canyon Community Charter, assigned, GreatSchools 8/10, 1.3 mi (Redfin, Oct 10, 2026 copy; same rating and distance on Zillow, opened Dec 15, 2026); meets your 8+ bar"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Cul-de-sac with a canyon view; slope of the lot not stated (Zillow, opened Dec 15, 2026)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "Has HOA: No (Zillow, opened Dec 15, 2026)"
+   },
+   "note": "For sale at $2,295,000, relisted Dec 8, 2026 (Zillow, updated Dec 11). MLS 26111433, Coldwell Banker Realty (Donovan Healey). First listed Oct 9, 2026 at the same price; contingent Dec 1, back on the market Dec 6. Updated kitchen and bath. Sold Jun 2018 for $1,510,000. No open house posted. Rent comps not filled (91604 comps on file are 4 bd).",
+   "new": true
+  },
+  {
+   "neighborhood": "Eagle Rock",
+   "address": "5315 Mount Royal Dr",
+   "price": 2000000,
+   "zip": "90041",
+   "url": "https://www.coldwellbankerluxury.com/properties/KNG4CD/5315-mount-royal-drive",
+   "size": "4 bd / 3 ba, 2,670 sf, 0.4793 ac lot (~20,878 sf), built 1888",
+   "sf": 2670,
+   "lot_sf": 20878,
+   "pool": {
+    "result": "check",
+    "detail": "On the homes.com Eagle Rock pool page, but the Coldwell Banker page doesn't mention a pool (opened Dec 15, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "'Situated at the top of Mount Royal Drive'; slope not stated (Coldwell Banker, opened Dec 15, 2026)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA not stated on the pages opened"
+   },
+   "note": "Active at $2,000,000 on Coldwell Banker and shown on homes.com, opened Dec 15, 2026; neither page is dated, so confirm status. MLS P1-29371, Coldwell Banker Realty, Pasadena (Laurie Turner). 1888 Queen Anne house; ask about historic limits. List date not shown. Rent comps not filled: none on file for 90041.",
    "new": true
   }
  ],
