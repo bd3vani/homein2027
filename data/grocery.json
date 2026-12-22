@@ -65,6 +65,12 @@
   "result": "pass",
   "walk_mi": 0.52
  },
+ "1210-solita": {
+  "detail": "Nearest full grocery is Vallarta, about 1.4 mi walk (OpenStreetMap, Dec 22, 2026)",
+  "name": "Vallarta",
+  "result": "fail",
+  "walk_mi": 1.39
+ },
  "1221-lima": {
   "detail": "Smart & Final, about 0.4 mi walk (OpenStreetMap, Nov 29, 2026)",
   "name": "Smart & Final",
@@ -136,6 +142,12 @@
   "name": "Trader Joe's",
   "result": "fail",
   "walk_mi": 1.69
+ },
+ "1602-golf": {
+  "detail": "Nearest full grocery is Trader Joe's, about 2.8 mi walk (OpenStreetMap, Dec 22, 2026)",
+  "name": "Trader Joe's",
+  "result": "fail",
+  "walk_mi": 2.75
  },
  "1606-glenmont": {
   "detail": "Ralphs, about 0.6 mi walk (OpenStreetMap, Nov 29, 2026)",
@@ -310,6 +322,12 @@
   "name": "Vons",
   "result": "pass",
   "walk_mi": 0.21
+ },
+ "3380-lamer": {
+  "detail": "Nearest full grocery is Ralphs, about 2.2 mi walk (OpenStreetMap, Dec 22, 2026)",
+  "name": "Ralphs",
+  "result": "fail",
+  "walk_mi": 2.16
  },
  "3400-brace": {
   "detail": "Nearest full grocery is Ralphs, about 2.1 mi walk (OpenStreetMap, Dec 16, 2026)",

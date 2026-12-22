@@ -65,6 +65,12 @@
   "q": "1205 EAGLE VISTA DR, LOS ANGELES, CA, 90041",
   "src": "US Census geocoder"
  },
+ "1210-solita": {
+  "lat": 34.16815,
+  "lng": -118.165527,
+  "q": "1210 SOLITA RD, PASADENA, CA, 91103",
+  "src": "US Census geocoder"
+ },
  "1221-lima": {
   "lat": 34.172987,
   "lng": -118.345998,
@@ -135,6 +141,12 @@
   "lat": 34.173044,
   "lng": -118.081547,
   "q": "1563 SIERRA MADRE VILLA AVE, PASADENA, CA, 91107",
+  "src": "US Census geocoder"
+ },
+ "1602-golf": {
+  "lat": 34.170668,
+  "lng": -118.205735,
+  "q": "1602 GOLF CLUB DR, GLENDALE, CA, 91206",
   "src": "US Census geocoder"
  },
  "1606-glenmont": {
@@ -309,6 +321,12 @@
   "lat": 34.228795,
   "lng": -118.25094,
   "q": "3305 COMMUNITY AVE, LA CRESCENTA, CA, 91214",
+  "src": "US Census geocoder"
+ },
+ "3380-lamer": {
+  "lat": 34.213448,
+  "lng": -118.324625,
+  "q": "3380 N LAMER ST, BURBANK, CA, 91504",
   "src": "US Census geocoder"
  },
  "3400-brace": {
