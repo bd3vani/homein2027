@@ -7726,6 +7726,101 @@
    },
    "note": "Active at $2,000,000 on Coldwell Banker and shown on homes.com, opened Dec 15, 2026; neither page is dated, so confirm status. MLS P1-29371, Coldwell Banker Realty, Pasadena (Laurie Turner). 1888 Queen Anne house; ask about historic limits. List date not shown. Rent comps not filled: none on file for 90041. Dec 17, 2026: On RubyHome's current 90041 for-sale list at $2,000,000 (Dec 16). Dec 21, 2026: status not re-confirmed (listing pages blocked or stale); check it is still active.",
    "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "1602 Golf Club Dr",
+   "price": 2395000,
+   "zip": "91206",
+   "url": "https://www.zillow.com/homedetails/1602-Golf-Club-Dr-Glendale-CA-91206/20841711_zpid",
+   "size": "4 bd / 4 ba, 3,870 sf, lot 0.45 ac per Zillow (check), built 1927, single-family, 3 levels, no HOA",
+   "sf": 3870,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground pool and spa (Zillow, opened Dec 21, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Zillow nearby list shows Glenoaks Elementary 9/10, 1.6 mi; assigned school not confirmed"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Canyon setting, 3 levels, hills view (Zillow; Coldwell Banker Jun 2026 page); slope not stated"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Lower-level guest suite with private bath described; not labeled ADU"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "Has HOA: No (Zillow, opened Dec 21, 2026)"
+   },
+   "note": "Relisted Dec 15, 2026 at $2,395,000 (Zillow, MLS 26112644, Compass: Chris Corkum, Lisa Brende). Price history: listed Jun 9, 2026 at $2,595,000, removed Aug 2; sold Jun 4, 2025 for $2,300,000. Lot size conflict: Zillow says 0.45 ac but its 104 x 127 ft dimensions give about 13,200 sf; Coldwell Banker (Jun 2026) says 19,615 sf. Confirm with county. No open house posted. Found Dec 21, 2026 on homes.com Glendale private-pool page.",
+   "new": true
+  },
+  {
+   "neighborhood": "Burbank",
+   "address": "3380 N Lamer St",
+   "price": 2195000,
+   "zip": "91504",
+   "url": "https://www.rubyhome.com/idx/3380-n-lamer-st-burbank-ca-91504/1806865350_spid/",
+   "size": "5 bd / 2 ba (4 bd + office per description), 2,346 sf, 9,567 sf lot, built 1971, single-family, 2 stories, HOA N/A",
+   "sf": 2346,
+   "lot_sf": 9567,
+   "pool": {
+    "result": "pass",
+    "detail": "Private in-ground pool and spa (RubyHome, MLS BB26174878, opened Dec 21, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Listing names Jefferson Elementary (Burbank Unified); rating not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Burbank Hills corner lot; slope not stated (RubyHome)"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA N/A (RubyHome, opened Dec 21, 2026)"
+   },
+   "note": "Active, 84 days on market, updated Dec 20, 2026 (RubyHome). MLS BB26174878, Howard Realty Group (Brett Howard). homes.com card shows a $100K price cut; prior price and date not confirmed. Bath count: 2 on RubyHome; confirm. No open house posted. Found Dec 21, 2026 on homes.com Burbank pool page.",
+   "new": true
+  },
+  {
+   "neighborhood": "Pasadena",
+   "address": "1210 Solita Rd",
+   "price": 2500000,
+   "zip": "91103",
+   "url": "https://www.zillow.com/homedetails/1210-Solita-Rd-Pasadena-CA-91103/20855166_zpid/",
+   "size": "4 bd / 3.5 ba, 3,254 sf, 8,976 sf lot, built 1927, single-family, 2 stories",
+   "sf": 3254,
+   "lot_sf": 8976,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground private pool (Zillow, opened Dec 21, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Zillow nearby list shows Washington Accelerated Elementary 5/10, 1 mi; assigned school not confirmed"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Eastern rim of the Arroyo Seco (Zillow); slope not stated"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "check",
+    "detail": "HOA field blank on Zillow; not stated as none"
+   },
+   "note": "For sale, listed Nov 6, 2026 at $2,500,000, no change; updated Nov 30, 2026 (Zillow, MLS P1-29497, eXp Realty: Evangelyn Lin). Sold Feb 2017 for $1,685,000. homes.com card tags it pre-foreclosure; not confirmed. No open house posted. Found Dec 21, 2026 on homes.com Pasadena private-pool page.",
+   "new": true
   }
  ],
  "voters": [
