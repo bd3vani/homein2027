@@ -95,6 +95,12 @@
   "result": "pass",
   "walk_mi": 0.62
  },
+ "12816-milbank": {
+  "detail": "Whole Foods Market, about 0.4 mi walk (OpenStreetMap, Dec 25, 2026)",
+  "name": "Whole Foods Market",
+  "result": "pass",
+  "walk_mi": 0.44
+ },
  "1315-beaudry": {
   "detail": "Nearest full grocery is Trader Joe's, about 1.3 mi walk (OpenStreetMap, Nov 30, 2026)",
   "name": "Trader Joe's",

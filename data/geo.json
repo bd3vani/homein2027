@@ -95,6 +95,12 @@
   "q": "12701 WESTMINSTER AVE, LOS ANGELES, CA, 90066",
   "src": "US Census geocoder"
  },
+ "12816-milbank": {
+  "lat": 34.153203,
+  "lng": -118.411993,
+  "q": "12816 MILBANK ST, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
  "1315-beaudry": {
   "lat": 34.193447,
   "lng": -118.240747,
