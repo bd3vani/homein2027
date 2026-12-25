@@ -7876,6 +7876,38 @@
    },
    "note": "Listed Dec 18, 2026 at $2,495,000 (Redfin, updated Dec 19; MLS OC26260896, Lima Real Estate Group: Mark Lima). Public record shows 1956 renovation. No open house posted. Found Dec 24, 2026 on Redfin 91604 pools search and homes.com Studio City private-pool page.",
    "new": true
+  },
+  {
+   "neighborhood": "Fairfax / Melrose",
+   "address": "542 N Detroit St",
+   "price": 1999999,
+   "zip": "90036",
+   "url": "https://www.redfin.com/CA/Los-Angeles/542-N-Detroit-St-90036/home/7102057",
+   "size": "4 bd / 3 ba, 2,000 sf, 6,426 sf lot, built 1928, single-family (listing); main house 3 bd / 2 ba plus 1 bd / 1 ba ADU",
+   "sf": 2000,
+   "lot_sf": 6426,
+   "pool": {
+    "result": "check",
+    "detail": "Description says 'an oversized saltwater pool / spa' (Redfin, opened Dec 24, 2026); in-ground and private not stated"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA $0 (Redfin payment calculator, opened Dec 24, 2026)"
+   },
+   "note": "Listed Nov 29, 2026 at $1,999,999 (Redfin, listing updated Dec 20; TheMLS 26108221, agent Thomas O'Rourke). Public record lists style as Multi-Family (2-4 Unit) and 280 finished sf: confirm single-family. No open house posted. Found Dec 24, 2026 (9 PM scan) on Redfin Melrose pools search.",
+   "new": true
   }
  ],
  "voters": [
