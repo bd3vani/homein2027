@@ -7844,6 +7844,38 @@
    },
    "note": "For sale, listed Nov 6, 2026 at $2,500,000, no change; updated Nov 30, 2026 (Zillow, MLS P1-29497, eXp Realty: Evangelyn Lin). Sold Feb 2017 for $1,685,000. homes.com card tags it pre-foreclosure; not confirmed. No open house posted. Found Dec 21, 2026 on homes.com Pasadena private-pool page. Dec 24, 2026: Not reconfirmed this week; Zillow shows $2,500,000, data about mid-December.",
    "new": true
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "12816 Milbank St",
+   "price": 2495000,
+   "zip": "91604",
+   "url": "https://www.redfin.com/CA/Studio-City/12816-Milbank-St-91604/home/5221961",
+   "size": "4 bd / 4 ba, 2,808 sf, 16,455 sf lot (0.38 ac), built 1951, single-family",
+   "sf": 2808,
+   "lot_sf": 16455,
+   "pool": {
+    "result": "check",
+    "detail": "Description says 'behind it are a pool' (Redfin, opened Dec 24, 2026); in-ground and private not stated"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "HOA $0 (Redfin, opened Dec 24, 2026)"
+   },
+   "note": "Listed Dec 18, 2026 at $2,495,000 (Redfin, updated Dec 19; MLS OC26260896, Lima Real Estate Group: Mark Lima). Public record shows 1956 renovation. No open house posted. Found Dec 24, 2026 on Redfin 91604 pools search and homes.com Studio City private-pool page.",
+   "new": true
   }
  ],
  "voters": [
