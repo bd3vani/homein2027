@@ -593,6 +593,12 @@
   "q": "5373 OCEAN VIEW BLVD, LA CANADA FLINTRIDGE, CA, 91011",
   "src": "US Census geocoder"
  },
+ "542-detroit": {
+  "lat": 34.080954,
+  "lng": -118.345076,
+  "q": "542 N DETROIT ST, LOS ANGELES, CA, 90036",
+  "src": "US Census geocoder"
+ },
  "5432-vista": {
   "lat": 34.236385,
   "lng": -118.226897,
