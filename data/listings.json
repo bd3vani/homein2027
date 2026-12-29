@@ -7873,6 +7873,331 @@
    },
    "note": "Listed Nov 29, 2026 at $1,999,999 (Redfin, listing updated Dec 20; TheMLS 26108221, agent Thomas O'Rourke). Public record lists style as Multi-Family (2-4 Unit) and 280 finished sf: confirm single-family. No open house posted. Found Dec 24, 2026 (9 PM scan) on Redfin Melrose pools search. Dec 28, 2026: Active at $1,999,999 (Zillow, updated Dec 26). No open house.",
    "new": true
+  },
+  {
+   "neighborhood": "Glendale",
+   "address": "1853 Bel Aire Dr",
+   "price": 2250000,
+   "zip": "91201",
+   "url": "https://www.rubyhome.com/idx/1853-bel-aire-dr-glendale-ca-91201/1813483691_spid/",
+   "size": "3 bd / 3.5 ba, 3,400 sf, 9,234 sf lot, built 1924, single-family",
+   "sf": 3400,
+   "lot_sf": 9234,
+   "pool": {
+    "result": "pass",
+    "detail": "Private in-ground pool and spa stated (RubyHome IDX, MLS GD26252684, opened Dec 28, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet: page names no assigned school; says across from Balboa Elementary (Glendale USD), no rating"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU or guest house stated"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA stated (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "note": "Active at $2,250,000, 16 days on market, page updated Dec 15, 2026 (RubyHome IDX, MLS GD26252684). 2012 remodel stated. No open house posted. Found Dec 28, 2026 on the homes.com Glendale private-pool search.",
+   "new": true,
+   "cf": {
+    "units": [
+     {
+      "beds": 3,
+      "baths": 2,
+      "rent": 5710,
+      "n": 5,
+      "comps": [
+       {
+        "addr": "1207 Reynolds Dr, Glendale 91205",
+        "rent": 5900,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1709,
+        "src": "forrentuniversity.com"
+       },
+       {
+        "addr": "1201 Imperial Dr, Glendale 91207",
+        "rent": 5750,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1887,
+        "src": "hotpads.com"
+       },
+       {
+        "addr": "3050 Honolulu Ave, Glendale 91214",
+        "rent": 4200,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1644,
+        "src": "hotpads.com"
+       },
+       {
+        "addr": "Address not disclosed (Rossmoyne), Glendale 91206",
+        "rent": 8900,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1600,
+        "src": "trulia.com"
+       },
+       {
+        "addr": "126 E Garfield Ave, Glendale 91205",
+        "rent": 3800,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1490,
+        "src": "apartments.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 1954 Bel Aire Dr (same zip 91201). Actual rental listings found Nov 27, 2026 (3 bd / 2 ba, Glendale).",
+    "as_of": "2026-12-28",
+    "rent_as_of": "2026-11-27"
+   }
+  },
+  {
+   "neighborhood": "Fairfax / Melrose",
+   "address": "829 N Stanley Ave",
+   "price": 2495000,
+   "zip": "90046",
+   "url": "https://www.rubyhome.com/idx/829-n-stanley-ave-los-angeles-ca-90046/420072111_spid/",
+   "size": "3 bd / 3.5 ba, 2,174 sf, 6,424 sf lot, built 1923, single-family",
+   "sf": 2174,
+   "lot_sf": 6424,
+   "pool": {
+    "result": "pass",
+    "detail": "In-ground pool stated (RubyHome IDX, MLS 26884953, opened Dec 28, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "check",
+    "detail": "Not checked yet: no ADU listed; detached garage / pool house with AC stated"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA stated (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "note": "Active at $2,495,000, cut from $2,695,000 on Oct 5, 2026; 111 days on market (RubyHome IDX, MLS data Dec 28, 2026). Not newly listed; first tracked Dec 28, 2026. One story. No open house posted.",
+   "new": true,
+   "cf": {
+    "units": [
+     {
+      "beds": 3,
+      "baths": 3.0,
+      "rent": 6247,
+      "n": 5,
+      "comps": [
+       {
+        "addr": "1350 1/2 N Fairfax Ave, West Hollywood 90046",
+        "rent": 6650,
+        "beds": 3,
+        "baths": 4,
+        "sf": 2105,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "905 1/2 N Fairfax Ave, West Hollywood 90046",
+        "rent": 8795,
+        "beds": 3,
+        "baths": 3.5,
+        "sf": 2000,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "725 N Stanley Ave, Los Angeles 90046",
+        "rent": 4695,
+        "beds": 3,
+        "baths": 3,
+        "sf": 1482,
+        "src": "redfin.com"
+       },
+       {
+        "addr": "7719 Clinton St, Los Angeles 90036",
+        "rent": 4595,
+        "beds": 3,
+        "baths": 3,
+        "sf": 1482,
+        "src": "redfin.com"
+       },
+       {
+        "addr": "822 N Fuller Ave, Los Angeles 90046",
+        "rent": 6500,
+        "beds": 3,
+        "baths": 2,
+        "sf": 1673,
+        "src": "redfin.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 737 N Fuller Ave (same zip 90046). Average of actual rental listings found Nov 27, 2026 (3 bd / 2–3.5 ba, 1,500–2,100 sf, Fairfax / Melrose; same neighborhood or zip, distance not measured)",
+    "as_of": "2026-12-28",
+    "rent_as_of": "2026-11-27"
+   }
+  },
+  {
+   "neighborhood": "Fairfax / Melrose",
+   "address": "647 N Stanley Ave",
+   "price": 2349000,
+   "zip": "90036",
+   "url": "https://www.rubyhome.com/idx/647-n-stanley-ave-los-angeles-ca-90036/428472715_spid/",
+   "size": "5 bd / 4.5 ba, 2,670 sf, 5,924 sf lot, built 1926, single-family (main house 4 bd / 3.5 ba, 2,295 sf, plus 1 bd / 1 ba 375 sf ADU)",
+   "sf": 2670,
+   "lot_sf": 5924,
+   "pool": {
+    "result": "check",
+    "detail": "Heated pool and spa stated (RubyHome IDX, opened Dec 28, 2026); in-ground not stated"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Existing 1 bd / 1 ba 375 sf ADU with own entrance and parking (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA stated (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "note": "Active at $2,349,000, cut from $2,480,000 on Oct 30, 2026; 81 days on market (RubyHome IDX, MLS 26993153; stored copy, MLS data Dec 15, 2026). Status not confirmed after Dec 15: check it is still active. Not newly listed; first tracked Dec 28, 2026. No open house after Dec 15.",
+   "new": true
+  },
+  {
+   "neighborhood": "Larchmont / Hancock Park",
+   "address": "644 N Cherokee Ave",
+   "price": 2575000,
+   "zip": "90004",
+   "url": "https://www.rubyhome.com/idx/644-n-cherokee-ave-los-angeles-ca-90004/419231752_spid/",
+   "size": "4 bd / 4 ba (1 full + 3 three-quarter), 3,130 sf, 6,466 sf lot, built 1926, single-family",
+   "sf": 3130,
+   "lot_sf": 6466,
+   "pool": {
+    "result": "check",
+    "detail": "No pool; description says 'room to add a pool' but 18x20 fit and access not confirmed (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Renovated detached guest house stated (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA stated (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "note": "Active at $2,575,000, 158 days on market, page updated Dec 14, 2026 (RubyHome IDX, MLS 26862129, MLS data Dec 28). Not newly listed; first tracked Dec 28, 2026. No open house posted.",
+   "new": true,
+   "cf": {
+    "units": [
+     {
+      "beds": 4,
+      "baths": 3.0,
+      "rent": 7975,
+      "n": 5,
+      "comps": [
+       {
+        "addr": "613 N Lucerne Blvd, Los Angeles 90004",
+        "rent": 7780,
+        "beds": 4,
+        "baths": 4,
+        "sf": 2106,
+        "src": "apartments.com"
+       },
+       {
+        "addr": "445 S Mansfield Ave, Los Angeles 90036 (incl. ADU)",
+        "rent": 8000,
+        "beds": 5,
+        "baths": 3,
+        "sf": 2228,
+        "src": "homes.com"
+       },
+       {
+        "addr": "325 N Wilton Pl, Los Angeles 90004",
+        "rent": 7995,
+        "beds": 4,
+        "baths": 4,
+        "sf": null,
+        "src": "nestseekers.com"
+       },
+       {
+        "addr": "162 N Citrus Ave, Los Angeles 90036",
+        "rent": 5700,
+        "beds": 4,
+        "baths": 3,
+        "sf": null,
+        "src": "nestseekers.com"
+       },
+       {
+        "addr": "379 N Ridgewood Pl, Los Angeles 90004",
+        "rent": 10400,
+        "beds": 3,
+        "baths": 3,
+        "sf": 2466,
+        "src": "apartments.com"
+       }
+      ]
+     }
+    ],
+    "rent_src": "Reused from 359 N Ridgewood Pl (same zip 90004). Average of actual rental listings found Nov 27, 2026 (4 bd / 3 ba, ~2,500 sf, Hancock Park / Larchmont; same neighborhood or zip, distance not measured)",
+    "as_of": "2026-12-28",
+    "rent_as_of": "2026-11-27"
+   }
+  },
+  {
+   "neighborhood": "Studio City",
+   "address": "3183 N Laurel Canyon Blvd",
+   "price": 2695000,
+   "zip": "91604",
+   "url": "https://www.rubyhome.com/idx/3183-n-laurel-canyon-blvd-studio-city-ca-91604/421587605_spid/",
+   "size": "3 bd / 3 ba (three 3/4 baths), 2,500 sf, 20,202 sf lot, built 1955, single-family",
+   "sf": 2500,
+   "lot_sf": 20202,
+   "pool": {
+    "result": "check",
+    "detail": "Private heated pool stated (RubyHome IDX, opened Dec 28, 2026); in-ground not stated"
+   },
+   "school": {
+    "result": "check",
+    "detail": "Not checked yet"
+   },
+   "terrain": {
+    "result": "check",
+    "detail": "Listing says secluded, street-level lot with a creek and hill views; slope not stated (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "va": {
+    "result": "pass",
+    "detail": "Detached guest house listed under other structures (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "hoa": {
+    "result": "pass",
+    "detail": "No HOA stated (RubyHome IDX, opened Dec 28, 2026)"
+   },
+   "note": "Active at $2,695,000, cut from $2,750,000 on Nov 17, 2026; 111 days on market (RubyHome IDX, MLS SR26196835, MLS data Dec 28). Not newly listed; first tracked Dec 28, 2026. Single story. Rent comps not filled: no 3 bd comps on file for 91604. No open house posted.",
+   "new": true
   }
  ],
  "voters": [
