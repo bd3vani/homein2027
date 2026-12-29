@@ -197,6 +197,12 @@
   "q": "1837 AYERS WAY, BURBANK, CA, 91501",
   "src": "US Census geocoder"
  },
+ "1853-bel": {
+  "lat": 34.180495,
+  "lng": -118.285597,
+  "q": "1853 BEL AIRE DR, GLENDALE, CA, 91201",
+  "src": "US Census geocoder"
+ },
  "1861-oakmont": {
   "lat": 34.177681,
   "lng": -118.222454,
@@ -309,6 +315,12 @@
   "lat": 34.128062,
   "lng": -118.374728,
   "q": "3122 DONA SUSANA DR, STUDIO CITY, CA, 91604",
+  "src": "US Census geocoder"
+ },
+ "3183-laurel": {
+  "lat": 34.13179,
+  "lng": -118.381872,
+  "q": "3183 LAUREL CANYON BLVD, STUDIO CITY, CA, 91604",
   "src": "US Census geocoder"
  },
  "3240-los": {
@@ -623,6 +635,18 @@
   "q": "640 BOHLIG RD, GLENDALE, CA, 91207",
   "src": "US Census geocoder"
  },
+ "644-cherokee": {
+  "lat": 34.082612,
+  "lng": -118.33513,
+  "q": "644 N CHEROKEE AVE, LOS ANGELES, CA, 90004",
+  "src": "US Census geocoder"
+ },
+ "647-stanley": {
+  "lat": 34.0827,
+  "lng": -118.356415,
+  "q": "647 N STANLEY AVE, LOS ANGELES, CA, 90036",
+  "src": "US Census geocoder"
+ },
  "662-dillon": {
   "lat": 34.079982,
   "lng": -118.278049,
@@ -687,6 +711,12 @@
   "lat": 34.060283,
   "lng": -118.348976,
   "q": "816 S DUNSMUIR AVE, LOS ANGELES, CA, 90036",
+  "src": "US Census geocoder"
+ },
+ "829-stanley": {
+  "lat": 34.085897,
+  "lng": -118.356421,
+  "q": "829 N STANLEY AVE, LOS ANGELES, CA, 90046",
   "src": "US Census geocoder"
  },
  "870-euclid": {
